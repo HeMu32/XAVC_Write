@@ -1,0 +1,3911 @@
+{
+  "root": "C:\\Users\\HeMu\\Desktop\\XAVC_Write\\backup\\snap_20261114T162158",
+  "saved_snapshot_mode": true,
+  "source_scope": "CAPTURED_STATE_NOT_CURRENT_CARD",
+  "database_sha256": "8bfbbd805d20db23974d5c103ba335dca979c4fb0c790311c3756c3e5ff7f14f",
+  "clip_count": 58,
+  "clips": [
+    {
+      "clip": "C0001",
+      "sources": [
+        "files",
+        "database",
+        "mediapro"
+      ],
+      "assets": [
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C0001M01.XML",
+          "bytes": 1187,
+          "last_write_time_ns": 1782271238000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C0001.MP4",
+          "bytes": 22086323,
+          "last_write_time_ns": 1782271238000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/THMBNL/C0001T01.JPG",
+          "bytes": 451310,
+          "last_write_time_ns": 1782023856000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        }
+      ],
+      "database_records": [
+        {
+          "index": 27,
+          "checksum_valid": true,
+          "flags": "0x14",
+          "content_type": 2,
+          "paths": [
+            "PRIVATE/M4ROOT/CLIP/C0001.MP4",
+            "PRIVATE/M4ROOT/CLIP/C0001M01.XML",
+            "PRIVATE/M4ROOT/THMBNL/C0001T01.JPG"
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "uri": "./CLIP/C0001.MP4",
+          "type": "MP4",
+          "videoType": "AVC_3840_2160_HP@L51",
+          "audioType": "LPCM16",
+          "fps": "29.97p",
+          "dur": "90",
+          "ch": "2",
+          "aspectRatio": "16:9",
+          "offset": "0",
+          "umid": "060A2B340101010501010D2313000000364CF25789E144238EEF373744B23884"
+        }
+      ],
+      "listing_risks": [],
+      "playback_risks": [],
+      "repair_rebuild_risks": [],
+      "camera_listing": "NOT_DETERMINED",
+      "camera_playback": "NOT_DETERMINED"
+    },
+    {
+      "clip": "C0004",
+      "sources": [
+        "files",
+        "database",
+        "mediapro"
+      ],
+      "assets": [
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C0004M01.XML",
+          "bytes": 1190,
+          "last_write_time_ns": 1782390006000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C0004.MP4",
+          "bytes": 122020558,
+          "last_write_time_ns": 1782391044000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/THMBNL/C0004T01.JPG",
+          "bytes": 158159,
+          "last_write_time_ns": 1782398940000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        }
+      ],
+      "database_records": [
+        {
+          "index": 60,
+          "checksum_valid": true,
+          "flags": "0x14",
+          "content_type": 2,
+          "paths": [
+            "PRIVATE/M4ROOT/CLIP/C0004.MP4",
+            "PRIVATE/M4ROOT/CLIP/C0004M01.XML",
+            "PRIVATE/M4ROOT/THMBNL/C0004T01.JPG"
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "uri": "./CLIP/C0004.MP4",
+          "type": "MP4",
+          "offset": "0",
+          "dur": "1182",
+          "fps": "59.94p",
+          "aspectRatio": "16:9",
+          "ch": "2",
+          "videoType": "AVC_1920_1080_HP@L42",
+          "audioType": "LPCM16",
+          "umid": "060A2B340101010501010D2313000000B56F63F367FB488DAAE53B7130A4466C",
+          "status": "none"
+        }
+      ],
+      "listing_risks": [],
+      "playback_risks": [],
+      "repair_rebuild_risks": [],
+      "camera_listing": "NOT_DETERMINED",
+      "camera_playback": "NOT_DETERMINED"
+    },
+    {
+      "clip": "C0005",
+      "sources": [
+        "files",
+        "database",
+        "mediapro"
+      ],
+      "assets": [
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C0005M01.XML",
+          "bytes": 1190,
+          "last_write_time_ns": 1782392342000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C0005.MP4",
+          "bytes": 515068578,
+          "last_write_time_ns": 1782392342000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/THMBNL/C0005T01.JPG",
+          "bytes": 154555,
+          "last_write_time_ns": 1782398940000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        }
+      ],
+      "database_records": [
+        {
+          "index": 64,
+          "checksum_valid": true,
+          "flags": "0x14",
+          "content_type": 2,
+          "paths": [
+            "PRIVATE/M4ROOT/CLIP/C0005.MP4",
+            "PRIVATE/M4ROOT/CLIP/C0005M01.XML",
+            "PRIVATE/M4ROOT/THMBNL/C0005T01.JPG"
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "uri": "./CLIP/C0005.MP4",
+          "type": "MP4",
+          "offset": "0",
+          "dur": "4988",
+          "fps": "59.94p",
+          "aspectRatio": "16:9",
+          "ch": "2",
+          "videoType": "AVC_1920_1080_HP@L42",
+          "audioType": "LPCM16",
+          "umid": "060A2B340101010501010D2313000000B6309100EC214BFE93847FAE15329C04",
+          "status": "none"
+        }
+      ],
+      "listing_risks": [],
+      "playback_risks": [],
+      "repair_rebuild_risks": [],
+      "camera_listing": "NOT_DETERMINED",
+      "camera_playback": "NOT_DETERMINED"
+    },
+    {
+      "clip": "C0007",
+      "sources": [
+        "files",
+        "database",
+        "mediapro"
+      ],
+      "assets": [
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C0007M01.XML",
+          "bytes": 1192,
+          "last_write_time_ns": 1782402346000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C0007.MP4",
+          "bytes": 1421462765,
+          "last_write_time_ns": 1782402982000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/THMBNL/C0007T01.JPG",
+          "bytes": 127146,
+          "last_write_time_ns": 1782403566000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        }
+      ],
+      "database_records": [
+        {
+          "index": 66,
+          "checksum_valid": true,
+          "flags": "0x14",
+          "content_type": 2,
+          "paths": [
+            "PRIVATE/M4ROOT/CLIP/C0007.MP4",
+            "PRIVATE/M4ROOT/CLIP/C0007M01.XML",
+            "PRIVATE/M4ROOT/THMBNL/C0007T01.JPG"
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "uri": "./CLIP/C0007.MP4",
+          "type": "MP4",
+          "offset": "0",
+          "dur": "14170",
+          "fps": "59.94p",
+          "aspectRatio": "16:9",
+          "ch": "2",
+          "videoType": "AVC_1920_1080_HP@L42",
+          "audioType": "LPCM16",
+          "umid": "060A2B340101010501010D23130000000D429B4F43AD42B0ACE7BB28181271B5",
+          "status": "none"
+        }
+      ],
+      "listing_risks": [],
+      "playback_risks": [],
+      "repair_rebuild_risks": [],
+      "camera_listing": "NOT_DETERMINED",
+      "camera_playback": "NOT_DETERMINED"
+    },
+    {
+      "clip": "C0008",
+      "sources": [
+        "files",
+        "database",
+        "mediapro"
+      ],
+      "assets": [
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C0008M01.XML",
+          "bytes": 1055,
+          "last_write_time_ns": 1794470022000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C0008.MP4",
+          "bytes": 87556543,
+          "last_write_time_ns": 1794470022000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/THMBNL/C0008T01.JPG",
+          "bytes": 432264,
+          "last_write_time_ns": 1794470022000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        }
+      ],
+      "database_records": [
+        {
+          "index": 67,
+          "checksum_valid": true,
+          "flags": "0x90",
+          "content_type": 2,
+          "paths": [
+            "PRIVATE/M4ROOT/CLIP/C0008.MP4",
+            "PRIVATE/M4ROOT/CLIP/C0008M01.XML",
+            "PRIVATE/M4ROOT/THMBNL/C0008T01.JPG"
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "uri": "./CLIP/C0008.MP4",
+          "type": "MP4",
+          "videoType": "AVC_1920_1080_HP@L42",
+          "audioType": "LPCM16",
+          "fps": "59.94p",
+          "dur": "1534",
+          "ch": "2",
+          "aspectRatio": "16:9",
+          "offset": "0",
+          "umid": "060A2B340101010501010D4313000000DFFD7A79561306D69C50D1FFFEC4F949",
+          "status": "none"
+        }
+      ],
+      "listing_risks": [],
+      "playback_risks": [],
+      "repair_rebuild_risks": [],
+      "camera_listing": "NOT_DETERMINED",
+      "camera_playback": "NOT_DETERMINED"
+    },
+    {
+      "clip": "C0009",
+      "sources": [
+        "files",
+        "database",
+        "mediapro"
+      ],
+      "assets": [
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C0009M01.XML",
+          "bytes": 1055,
+          "last_write_time_ns": 1794481082000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C0009.MP4",
+          "bytes": 87556543,
+          "last_write_time_ns": 1794481082000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/THMBNL/C0009T01.JPG",
+          "bytes": 432264,
+          "last_write_time_ns": 1794481082000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        }
+      ],
+      "database_records": [
+        {
+          "index": 70,
+          "checksum_valid": true,
+          "flags": "0x90",
+          "content_type": 2,
+          "paths": [
+            "PRIVATE/M4ROOT/CLIP/C0009.MP4",
+            "PRIVATE/M4ROOT/CLIP/C0009M01.XML",
+            "PRIVATE/M4ROOT/THMBNL/C0009T01.JPG"
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "uri": "./CLIP/C0009.MP4",
+          "type": "MP4",
+          "videoType": "AVC_1920_1080_HP@L42",
+          "audioType": "LPCM16",
+          "fps": "59.94p",
+          "dur": "1534",
+          "ch": "2",
+          "aspectRatio": "16:9",
+          "offset": "0",
+          "umid": "060A2B340101010501010D4313000000586571AC561306D69C50D1FFFEC4F949",
+          "status": "none"
+        }
+      ],
+      "listing_risks": [],
+      "playback_risks": [],
+      "repair_rebuild_risks": [],
+      "camera_listing": "NOT_DETERMINED",
+      "camera_playback": "NOT_DETERMINED"
+    },
+    {
+      "clip": "C0010",
+      "sources": [
+        "files",
+        "database",
+        "mediapro"
+      ],
+      "assets": [
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C0010M01.XML",
+          "bytes": 1375,
+          "last_write_time_ns": 1794590018000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C0010.MP4",
+          "bytes": 127259456,
+          "last_write_time_ns": 1794590018000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/THMBNL/C0010T01.JPG",
+          "bytes": 70617,
+          "last_write_time_ns": 1794590018000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        }
+      ],
+      "database_records": [
+        {
+          "index": 130,
+          "checksum_valid": true,
+          "flags": "0x14",
+          "content_type": 2,
+          "paths": [
+            "PRIVATE/M4ROOT/CLIP/C0010.MP4",
+            "PRIVATE/M4ROOT/CLIP/C0010M01.XML",
+            "PRIVATE/M4ROOT/THMBNL/C0010T01.JPG"
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "uri": "./CLIP/C0010.MP4",
+          "type": "MP4",
+          "videoType": "AVC_1920_1080_HP@L4",
+          "audioType": "LPCM16",
+          "fps": "29.97p",
+          "dur": "5276",
+          "ch": "2",
+          "aspectRatio": "16:9",
+          "offset": "0",
+          "umid": "060A2B340101010501010D23130000008A48224D696D408091A0B878C33C7194",
+          "status": "none"
+        }
+      ],
+      "listing_risks": [],
+      "playback_risks": [],
+      "repair_rebuild_risks": [],
+      "camera_listing": "NOT_DETERMINED",
+      "camera_playback": "NOT_DETERMINED"
+    },
+    {
+      "clip": "C5850",
+      "sources": [
+        "files",
+        "database",
+        "mediapro"
+      ],
+      "assets": [
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C5850M01.XML",
+          "bytes": 2353,
+          "last_write_time_ns": 1782010016000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C5850.MP4",
+          "bytes": 67253139,
+          "last_write_time_ns": 1782010016000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/THMBNL/C5850T01.JPG",
+          "bytes": 97098,
+          "last_write_time_ns": 1782010016000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        }
+      ],
+      "database_records": [
+        {
+          "index": 33,
+          "checksum_valid": true,
+          "flags": "0x14",
+          "content_type": 2,
+          "paths": [
+            "PRIVATE/M4ROOT/CLIP/C5850.MP4",
+            "PRIVATE/M4ROOT/CLIP/C5850M01.XML",
+            "PRIVATE/M4ROOT/THMBNL/C5850T01.JPG"
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "uri": "./CLIP/C5850.MP4",
+          "type": "MP4",
+          "videoType": "AVC140_3840_2160_H422P@L51",
+          "audioType": "LPCM16",
+          "fps": "29.97p",
+          "dur": "75",
+          "ch": "2",
+          "aspectRatio": "16:9",
+          "offset": "0",
+          "umid": "060A2B340101010501010D431300000052868E8E121206C59C50D1FFFEC4F949",
+          "status": "none"
+        }
+      ],
+      "listing_risks": [],
+      "playback_risks": [],
+      "repair_rebuild_risks": [],
+      "camera_listing": "NOT_DETERMINED",
+      "camera_playback": "NOT_DETERMINED"
+    },
+    {
+      "clip": "C5852",
+      "sources": [
+        "files",
+        "database",
+        "mediapro"
+      ],
+      "assets": [
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C5852M01.XML",
+          "bytes": 2353,
+          "last_write_time_ns": 1750479604000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C5852.MP4",
+          "bytes": 67252983,
+          "last_write_time_ns": 1750479604000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/THMBNL/C5852T01.JPG",
+          "bytes": 110021,
+          "last_write_time_ns": 1750479604000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        }
+      ],
+      "database_records": [
+        {
+          "index": 34,
+          "checksum_valid": true,
+          "flags": "0x14",
+          "content_type": 2,
+          "paths": [
+            "PRIVATE/M4ROOT/CLIP/C5852.MP4",
+            "PRIVATE/M4ROOT/CLIP/C5852M01.XML",
+            "PRIVATE/M4ROOT/THMBNL/C5852T01.JPG"
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "uri": "./CLIP/C5852.MP4",
+          "type": "MP4",
+          "videoType": "AVC140_3840_2160_H422P@L51",
+          "audioType": "LPCM16",
+          "fps": "29.97p",
+          "dur": "60",
+          "ch": "2",
+          "aspectRatio": "16:9",
+          "offset": "0",
+          "umid": "060A2B340101010501010D4313000000DC728EE4470806CD9C50D1FFFEC4F949",
+          "status": "none"
+        }
+      ],
+      "listing_risks": [],
+      "playback_risks": [],
+      "repair_rebuild_risks": [],
+      "camera_listing": "NOT_DETERMINED",
+      "camera_playback": "NOT_DETERMINED"
+    },
+    {
+      "clip": "C5853",
+      "sources": [
+        "files",
+        "database",
+        "mediapro"
+      ],
+      "assets": [
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C5853M01.XML",
+          "bytes": 2353,
+          "last_write_time_ns": 1779252612000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C5853.MP4",
+          "bytes": 67252523,
+          "last_write_time_ns": 1779252612000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/THMBNL/C5853T01.JPG",
+          "bytes": 64663,
+          "last_write_time_ns": 1779252612000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        }
+      ],
+      "database_records": [
+        {
+          "index": 35,
+          "checksum_valid": true,
+          "flags": "0x14",
+          "content_type": 2,
+          "paths": [
+            "PRIVATE/M4ROOT/CLIP/C5853.MP4",
+            "PRIVATE/M4ROOT/CLIP/C5853M01.XML",
+            "PRIVATE/M4ROOT/THMBNL/C5853T01.JPG"
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "uri": "./CLIP/C5853.MP4",
+          "type": "MP4",
+          "videoType": "AVC140_3840_2160_H422P@L51",
+          "audioType": "LPCM16",
+          "fps": "29.97p",
+          "dur": "15",
+          "ch": "2",
+          "aspectRatio": "16:9",
+          "offset": "0",
+          "umid": "060A2B340101010501010D4313000000A9D720D7801106C79C50D1FFFEC4F949",
+          "status": "none"
+        }
+      ],
+      "listing_risks": [],
+      "playback_risks": [],
+      "repair_rebuild_risks": [],
+      "camera_listing": "NOT_DETERMINED",
+      "camera_playback": "NOT_DETERMINED"
+    },
+    {
+      "clip": "C5854",
+      "sources": [
+        "files",
+        "database",
+        "mediapro"
+      ],
+      "assets": [
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C5854M01.XML",
+          "bytes": 2155,
+          "last_write_time_ns": 1779252634000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C5854.MP4",
+          "bytes": 67252633,
+          "last_write_time_ns": 1779252634000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/THMBNL/C5854T01.JPG",
+          "bytes": 94454,
+          "last_write_time_ns": 1779252634000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        }
+      ],
+      "database_records": [
+        {
+          "index": 36,
+          "checksum_valid": true,
+          "flags": "0x14",
+          "content_type": 2,
+          "paths": [
+            "PRIVATE/M4ROOT/CLIP/C5854.MP4",
+            "PRIVATE/M4ROOT/CLIP/C5854M01.XML",
+            "PRIVATE/M4ROOT/THMBNL/C5854T01.JPG"
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "uri": "./CLIP/C5854.MP4",
+          "type": "MP4",
+          "videoType": "AVC140_3840_2160_H422P@L51",
+          "audioType": "LPCM16",
+          "fps": "29.97p",
+          "dur": "45",
+          "ch": "2",
+          "aspectRatio": "16:9",
+          "offset": "0",
+          "umid": "060A2B340101010501010D4313000000951E1818801106DC9C50D1FFFEC4F949",
+          "status": "none"
+        }
+      ],
+      "listing_risks": [],
+      "playback_risks": [],
+      "repair_rebuild_risks": [],
+      "camera_listing": "NOT_DETERMINED",
+      "camera_playback": "NOT_DETERMINED"
+    },
+    {
+      "clip": "C5855",
+      "sources": [
+        "files",
+        "database",
+        "mediapro"
+      ],
+      "assets": [
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C5855M01.XML",
+          "bytes": 2155,
+          "last_write_time_ns": 1779252658000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C5855.MP4",
+          "bytes": 67252785,
+          "last_write_time_ns": 1779252658000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/THMBNL/C5855T01.JPG",
+          "bytes": 68296,
+          "last_write_time_ns": 1779252658000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        }
+      ],
+      "database_records": [
+        {
+          "index": 37,
+          "checksum_valid": true,
+          "flags": "0x14",
+          "content_type": 2,
+          "paths": [
+            "PRIVATE/M4ROOT/CLIP/C5855.MP4",
+            "PRIVATE/M4ROOT/CLIP/C5855M01.XML",
+            "PRIVATE/M4ROOT/THMBNL/C5855T01.JPG"
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "uri": "./CLIP/C5855.MP4",
+          "type": "MP4",
+          "videoType": "AVC140_3840_2160_H422P@L51",
+          "audioType": "LPCM16",
+          "fps": "29.97p",
+          "dur": "60",
+          "ch": "2",
+          "aspectRatio": "16:9",
+          "offset": "0",
+          "umid": "060A2B340101010501010D4313000000DB20D65B801106C49C50D1FFFEC4F949",
+          "status": "none"
+        }
+      ],
+      "listing_risks": [],
+      "playback_risks": [],
+      "repair_rebuild_risks": [],
+      "camera_listing": "NOT_DETERMINED",
+      "camera_playback": "NOT_DETERMINED"
+    },
+    {
+      "clip": "C5856",
+      "sources": [
+        "files",
+        "database",
+        "mediapro"
+      ],
+      "assets": [
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C5856M01.XML",
+          "bytes": 2155,
+          "last_write_time_ns": 1768374694000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C5856.MP4",
+          "bytes": 67253093,
+          "last_write_time_ns": 1768374694000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/THMBNL/C5856T01.JPG",
+          "bytes": 66884,
+          "last_write_time_ns": 1768374694000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        }
+      ],
+      "database_records": [
+        {
+          "index": 38,
+          "checksum_valid": true,
+          "flags": "0x14",
+          "content_type": 2,
+          "paths": [
+            "PRIVATE/M4ROOT/CLIP/C5856.MP4",
+            "PRIVATE/M4ROOT/CLIP/C5856M01.XML",
+            "PRIVATE/M4ROOT/THMBNL/C5856T01.JPG"
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "uri": "./CLIP/C5856.MP4",
+          "type": "MP4",
+          "videoType": "AVC140_3840_2160_H422P@L51",
+          "audioType": "LPCM16",
+          "fps": "29.97p",
+          "dur": "90",
+          "ch": "2",
+          "aspectRatio": "16:9",
+          "offset": "0",
+          "umid": "060A2B340101010501010D4313000000165064FB541006C79C50D1FFFEC4F949",
+          "status": "none"
+        }
+      ],
+      "listing_risks": [],
+      "playback_risks": [],
+      "repair_rebuild_risks": [],
+      "camera_listing": "NOT_DETERMINED",
+      "camera_playback": "NOT_DETERMINED"
+    },
+    {
+      "clip": "C5857",
+      "sources": [
+        "files",
+        "database",
+        "mediapro"
+      ],
+      "assets": [
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C5857M01.XML",
+          "bytes": 2155,
+          "last_write_time_ns": 1768350158000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C5857.MP4",
+          "bytes": 67252633,
+          "last_write_time_ns": 1768350158000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/THMBNL/C5857T01.JPG",
+          "bytes": 138436,
+          "last_write_time_ns": 1768350158000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        }
+      ],
+      "database_records": [
+        {
+          "index": 39,
+          "checksum_valid": true,
+          "flags": "0x14",
+          "content_type": 2,
+          "paths": [
+            "PRIVATE/M4ROOT/CLIP/C5857.MP4",
+            "PRIVATE/M4ROOT/CLIP/C5857M01.XML",
+            "PRIVATE/M4ROOT/THMBNL/C5857T01.JPG"
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "uri": "./CLIP/C5857.MP4",
+          "type": "MP4",
+          "videoType": "AVC140_3840_2160_H422P@L51",
+          "audioType": "LPCM16",
+          "fps": "29.97p",
+          "dur": "45",
+          "ch": "2",
+          "aspectRatio": "16:9",
+          "offset": "0",
+          "umid": "060A2B340101010501010D4313000000A2A4CFB0541006D39C50D1FFFEC4F949",
+          "status": "none"
+        }
+      ],
+      "listing_risks": [],
+      "playback_risks": [],
+      "repair_rebuild_risks": [],
+      "camera_listing": "NOT_DETERMINED",
+      "camera_playback": "NOT_DETERMINED"
+    },
+    {
+      "clip": "C5858",
+      "sources": [
+        "files",
+        "database",
+        "mediapro"
+      ],
+      "assets": [
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C5858M01.XML",
+          "bytes": 2155,
+          "last_write_time_ns": 1771028564000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C5858.MP4",
+          "bytes": 67252633,
+          "last_write_time_ns": 1771028564000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/THMBNL/C5858T01.JPG",
+          "bytes": 138122,
+          "last_write_time_ns": 1771028564000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        }
+      ],
+      "database_records": [
+        {
+          "index": 40,
+          "checksum_valid": true,
+          "flags": "0x14",
+          "content_type": 2,
+          "paths": [
+            "PRIVATE/M4ROOT/CLIP/C5858.MP4",
+            "PRIVATE/M4ROOT/CLIP/C5858M01.XML",
+            "PRIVATE/M4ROOT/THMBNL/C5858T01.JPG"
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "uri": "./CLIP/C5858.MP4",
+          "type": "MP4",
+          "videoType": "AVC140_3840_2160_H422P@L51",
+          "audioType": "LPCM16",
+          "fps": "29.97p",
+          "dur": "45",
+          "ch": "2",
+          "aspectRatio": "16:9",
+          "offset": "0",
+          "umid": "060A2B340101010501010D4313000000AB91F5C2851006CD9C50D1FFFEC4F949",
+          "status": "none"
+        }
+      ],
+      "listing_risks": [],
+      "playback_risks": [],
+      "repair_rebuild_risks": [],
+      "camera_listing": "NOT_DETERMINED",
+      "camera_playback": "NOT_DETERMINED"
+    },
+    {
+      "clip": "C5859",
+      "sources": [
+        "files",
+        "database",
+        "mediapro"
+      ],
+      "assets": [
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C5859M01.XML",
+          "bytes": 2155,
+          "last_write_time_ns": 1771028570000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C5859.MP4",
+          "bytes": 67252325,
+          "last_write_time_ns": 1771028570000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/THMBNL/C5859T01.JPG",
+          "bytes": 137228,
+          "last_write_time_ns": 1771028570000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        }
+      ],
+      "database_records": [
+        {
+          "index": 41,
+          "checksum_valid": true,
+          "flags": "0x14",
+          "content_type": 2,
+          "paths": [
+            "PRIVATE/M4ROOT/CLIP/C5859.MP4",
+            "PRIVATE/M4ROOT/CLIP/C5859M01.XML",
+            "PRIVATE/M4ROOT/THMBNL/C5859T01.JPG"
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "uri": "./CLIP/C5859.MP4",
+          "type": "MP4",
+          "videoType": "AVC140_3840_2160_H422P@L51",
+          "audioType": "LPCM16",
+          "fps": "29.97p",
+          "dur": "15",
+          "ch": "2",
+          "aspectRatio": "16:9",
+          "offset": "0",
+          "umid": "060A2B340101010501010D431300000001C607D7851006D09C50D1FFFEC4F949",
+          "status": "none"
+        }
+      ],
+      "listing_risks": [],
+      "playback_risks": [],
+      "repair_rebuild_risks": [],
+      "camera_listing": "NOT_DETERMINED",
+      "camera_playback": "NOT_DETERMINED"
+    },
+    {
+      "clip": "C5860",
+      "sources": [
+        "files",
+        "database",
+        "mediapro"
+      ],
+      "assets": [
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C5860M01.XML",
+          "bytes": 2155,
+          "last_write_time_ns": 1771028580000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C5860.MP4",
+          "bytes": 67252477,
+          "last_write_time_ns": 1771028580000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/THMBNL/C5860T01.JPG",
+          "bytes": 139395,
+          "last_write_time_ns": 1771028580000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        }
+      ],
+      "database_records": [
+        {
+          "index": 42,
+          "checksum_valid": true,
+          "flags": "0x14",
+          "content_type": 2,
+          "paths": [
+            "PRIVATE/M4ROOT/CLIP/C5860.MP4",
+            "PRIVATE/M4ROOT/CLIP/C5860M01.XML",
+            "PRIVATE/M4ROOT/THMBNL/C5860T01.JPG"
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "uri": "./CLIP/C5860.MP4",
+          "type": "MP4",
+          "videoType": "AVC140_3840_2160_H422P@L51",
+          "audioType": "LPCM16",
+          "fps": "29.97p",
+          "dur": "30",
+          "ch": "2",
+          "aspectRatio": "16:9",
+          "offset": "0",
+          "umid": "060A2B340101010501010D431300000037ACF3F5851006DD9C50D1FFFEC4F949",
+          "status": "none"
+        }
+      ],
+      "listing_risks": [],
+      "playback_risks": [],
+      "repair_rebuild_risks": [],
+      "camera_listing": "NOT_DETERMINED",
+      "camera_playback": "NOT_DETERMINED"
+    },
+    {
+      "clip": "C5861",
+      "sources": [
+        "files",
+        "database",
+        "mediapro"
+      ],
+      "assets": [
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C5861M01.XML",
+          "bytes": 2155,
+          "last_write_time_ns": 1786666984000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C5861.MP4",
+          "bytes": 67252477,
+          "last_write_time_ns": 1786666984000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/THMBNL/C5861T01.JPG",
+          "bytes": 137525,
+          "last_write_time_ns": 1786666984000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        }
+      ],
+      "database_records": [
+        {
+          "index": 43,
+          "checksum_valid": true,
+          "flags": "0x14",
+          "content_type": 2,
+          "paths": [
+            "PRIVATE/M4ROOT/CLIP/C5861.MP4",
+            "PRIVATE/M4ROOT/CLIP/C5861M01.XML",
+            "PRIVATE/M4ROOT/THMBNL/C5861T01.JPG"
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "uri": "./CLIP/C5861.MP4",
+          "type": "MP4",
+          "videoType": "AVC140_3840_2160_H422P@L51",
+          "audioType": "LPCM16",
+          "fps": "29.97p",
+          "dur": "30",
+          "ch": "2",
+          "aspectRatio": "16:9",
+          "offset": "0",
+          "umid": "060A2B340101010501010D4313000000AB863401661206D89C50D1FFFEC4F949",
+          "status": "none"
+        }
+      ],
+      "listing_risks": [],
+      "playback_risks": [],
+      "repair_rebuild_risks": [],
+      "camera_listing": "NOT_DETERMINED",
+      "camera_playback": "NOT_DETERMINED"
+    },
+    {
+      "clip": "C5862",
+      "sources": [
+        "files",
+        "database",
+        "mediapro"
+      ],
+      "assets": [
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C5862M01.XML",
+          "bytes": 2155,
+          "last_write_time_ns": 1789345390000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C5862.MP4",
+          "bytes": 67252477,
+          "last_write_time_ns": 1789345390000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/THMBNL/C5862T01.JPG",
+          "bytes": 138906,
+          "last_write_time_ns": 1789345390000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        }
+      ],
+      "database_records": [
+        {
+          "index": 44,
+          "checksum_valid": true,
+          "flags": "0x14",
+          "content_type": 2,
+          "paths": [
+            "PRIVATE/M4ROOT/CLIP/C5862.MP4",
+            "PRIVATE/M4ROOT/CLIP/C5862M01.XML",
+            "PRIVATE/M4ROOT/THMBNL/C5862T01.JPG"
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "uri": "./CLIP/C5862.MP4",
+          "type": "MP4",
+          "videoType": "AVC140_3840_2160_H422P@L51",
+          "audioType": "LPCM16",
+          "fps": "29.97p",
+          "dur": "30",
+          "ch": "2",
+          "aspectRatio": "16:9",
+          "offset": "0",
+          "umid": "060A2B340101010501010D43130000006579B50F971206C29C50D1FFFEC4F949",
+          "status": "none"
+        }
+      ],
+      "listing_risks": [],
+      "playback_risks": [],
+      "repair_rebuild_risks": [],
+      "camera_listing": "NOT_DETERMINED",
+      "camera_playback": "NOT_DETERMINED"
+    },
+    {
+      "clip": "C5865",
+      "sources": [
+        "files",
+        "database",
+        "mediapro"
+      ],
+      "assets": [
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C5865M01.XML",
+          "bytes": 2155,
+          "last_write_time_ns": 1797207800000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C5865.MP4",
+          "bytes": 67252325,
+          "last_write_time_ns": 1797207800000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/THMBNL/C5865T01.JPG",
+          "bytes": 136527,
+          "last_write_time_ns": 1797207800000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        }
+      ],
+      "database_records": [
+        {
+          "index": 45,
+          "checksum_valid": true,
+          "flags": "0x14",
+          "content_type": 2,
+          "paths": [
+            "PRIVATE/M4ROOT/CLIP/C5865.MP4",
+            "PRIVATE/M4ROOT/CLIP/C5865M01.XML",
+            "PRIVATE/M4ROOT/THMBNL/C5865T01.JPG"
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "uri": "./CLIP/C5865.MP4",
+          "type": "MP4",
+          "videoType": "AVC140_3840_2160_H422P@L51",
+          "audioType": "LPCM16",
+          "fps": "29.97p",
+          "dur": "15",
+          "ch": "2",
+          "aspectRatio": "16:9",
+          "offset": "0",
+          "umid": "060A2B340101010501010D4313000000FE28D132881306C79C50D1FFFEC4F949",
+          "status": "none"
+        }
+      ],
+      "listing_risks": [],
+      "playback_risks": [],
+      "repair_rebuild_risks": [],
+      "camera_listing": "NOT_DETERMINED",
+      "camera_playback": "NOT_DETERMINED"
+    },
+    {
+      "clip": "C6347",
+      "sources": [
+        "files",
+        "database",
+        "mediapro"
+      ],
+      "assets": [
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6347M01.XML",
+          "bytes": 2134,
+          "last_write_time_ns": 1782023906000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6347.MP4",
+          "bytes": 67252612,
+          "last_write_time_ns": 1782023906000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/THMBNL/C6347T01.JPG",
+          "bytes": 215189,
+          "last_write_time_ns": 1782023906000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        }
+      ],
+      "database_records": [
+        {
+          "index": 46,
+          "checksum_valid": true,
+          "flags": "0x14",
+          "content_type": 2,
+          "paths": [
+            "PRIVATE/M4ROOT/CLIP/C6347.MP4",
+            "PRIVATE/M4ROOT/CLIP/C6347M01.XML",
+            "PRIVATE/M4ROOT/THMBNL/C6347T01.JPG"
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "uri": "./CLIP/C6347.MP4",
+          "type": "MP4",
+          "videoType": "AVC140_3840_2160_H422P@L51",
+          "audioType": "LPCM16",
+          "fps": "29.97p",
+          "dur": "45",
+          "ch": "2",
+          "aspectRatio": "16:9",
+          "offset": "0",
+          "umid": "060A2B340101010501010D43130000005DEC92A6121206CF10322CFFFE7C5466",
+          "status": "none"
+        }
+      ],
+      "listing_risks": [],
+      "playback_risks": [],
+      "repair_rebuild_risks": [],
+      "camera_listing": "NOT_DETERMINED",
+      "camera_playback": "NOT_DETERMINED"
+    },
+    {
+      "clip": "C6348",
+      "sources": [
+        "files",
+        "database",
+        "mediapro"
+      ],
+      "assets": [
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6348M01.XML",
+          "bytes": 2146,
+          "last_write_time_ns": 1782023910000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6348.MP4",
+          "bytes": 67252468,
+          "last_write_time_ns": 1782023910000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/THMBNL/C6348T01.JPG",
+          "bytes": 152659,
+          "last_write_time_ns": 1782023910000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        }
+      ],
+      "database_records": [
+        {
+          "index": 47,
+          "checksum_valid": true,
+          "flags": "0x14",
+          "content_type": 2,
+          "paths": [
+            "PRIVATE/M4ROOT/CLIP/C6348.MP4",
+            "PRIVATE/M4ROOT/CLIP/C6348M01.XML",
+            "PRIVATE/M4ROOT/THMBNL/C6348T01.JPG"
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "uri": "./CLIP/C6348.MP4",
+          "type": "MP4",
+          "videoType": "AVC140_3840_2160_H422P@L51",
+          "audioType": "LPCM16",
+          "fps": "29.97p",
+          "dur": "30",
+          "ch": "2",
+          "aspectRatio": "16:9",
+          "offset": "0",
+          "umid": "060A2B340101010501010D43130000002B8D5BB4121206D210322CFFFE7C5466",
+          "status": "none"
+        }
+      ],
+      "listing_risks": [],
+      "playback_risks": [],
+      "repair_rebuild_risks": [],
+      "camera_listing": "NOT_DETERMINED",
+      "camera_playback": "NOT_DETERMINED"
+    },
+    {
+      "clip": "C6349",
+      "sources": [
+        "files",
+        "database",
+        "mediapro"
+      ],
+      "assets": [
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6349M01.XML",
+          "bytes": 2155,
+          "last_write_time_ns": 1797213296000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6349.MP4",
+          "bytes": 67252325,
+          "last_write_time_ns": 1797213296000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/THMBNL/C6349T01.JPG",
+          "bytes": 136173,
+          "last_write_time_ns": 1797213296000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        }
+      ],
+      "database_records": [
+        {
+          "index": 48,
+          "checksum_valid": true,
+          "flags": "0x14",
+          "content_type": 2,
+          "paths": [
+            "PRIVATE/M4ROOT/CLIP/C6349.MP4",
+            "PRIVATE/M4ROOT/CLIP/C6349M01.XML",
+            "PRIVATE/M4ROOT/THMBNL/C6349T01.JPG"
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "uri": "./CLIP/C6349.MP4",
+          "type": "MP4",
+          "videoType": "AVC140_3840_2160_H422P@L51",
+          "audioType": "LPCM16",
+          "fps": "29.97p",
+          "dur": "15",
+          "ch": "2",
+          "aspectRatio": "16:9",
+          "offset": "0",
+          "umid": "060A2B340101010501010D4313000000E7F3B623881306CD9C50D1FFFEC4F949",
+          "status": "none"
+        }
+      ],
+      "listing_risks": [],
+      "playback_risks": [],
+      "repair_rebuild_risks": [],
+      "camera_listing": "NOT_DETERMINED",
+      "camera_playback": "NOT_DETERMINED"
+    },
+    {
+      "clip": "C6350",
+      "sources": [
+        "files",
+        "database",
+        "mediapro"
+      ],
+      "assets": [
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6350M01.XML",
+          "bytes": 2145,
+          "last_write_time_ns": 1797213314000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6350.MP4",
+          "bytes": 67252815,
+          "last_write_time_ns": 1797213314000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/THMBNL/C6350T01.JPG",
+          "bytes": 153564,
+          "last_write_time_ns": 1797213314000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        }
+      ],
+      "database_records": [
+        {
+          "index": 49,
+          "checksum_valid": true,
+          "flags": "0x14",
+          "content_type": 2,
+          "paths": [
+            "PRIVATE/M4ROOT/CLIP/C6350.MP4",
+            "PRIVATE/M4ROOT/CLIP/C6350M01.XML",
+            "PRIVATE/M4ROOT/THMBNL/C6350T01.JPG"
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "uri": "./CLIP/C6350.MP4",
+          "type": "MP4",
+          "videoType": "AVC_1920_1080_HP@L51",
+          "audioType": "LPCM16",
+          "fps": "119.88p",
+          "dur": "60",
+          "ch": "2",
+          "aspectRatio": "16:9",
+          "offset": "0",
+          "umid": "060A2B340101010501010D4313000000E5353D54881306C79C50D1FFFEC4F949",
+          "status": "none"
+        }
+      ],
+      "listing_risks": [],
+      "playback_risks": [],
+      "repair_rebuild_risks": [],
+      "camera_listing": "NOT_DETERMINED",
+      "camera_playback": "NOT_DETERMINED"
+    },
+    {
+      "clip": "C6351",
+      "sources": [
+        "files",
+        "database",
+        "mediapro"
+      ],
+      "assets": [
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6351M01.XML",
+          "bytes": 2156,
+          "last_write_time_ns": 1797213328000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6351.MP4",
+          "bytes": 67252943,
+          "last_write_time_ns": 1797213328000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/THMBNL/C6351T01.JPG",
+          "bytes": 152723,
+          "last_write_time_ns": 1797213328000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        }
+      ],
+      "database_records": [
+        {
+          "index": 50,
+          "checksum_valid": true,
+          "flags": "0x14",
+          "content_type": 2,
+          "paths": [
+            "PRIVATE/M4ROOT/CLIP/C6351.MP4",
+            "PRIVATE/M4ROOT/CLIP/C6351M01.XML",
+            "PRIVATE/M4ROOT/THMBNL/C6351T01.JPG"
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "uri": "./CLIP/C6351.MP4",
+          "type": "MP4",
+          "videoType": "HEVC_3840_2160_M42210P@L51HT",
+          "audioType": "LPCM16",
+          "fps": "59.94p",
+          "dur": "30",
+          "ch": "2",
+          "aspectRatio": "16:9",
+          "offset": "0",
+          "umid": "060A2B340101010501010D4313000000F80F8980881306D09C50D1FFFEC4F949",
+          "status": "none"
+        }
+      ],
+      "listing_risks": [],
+      "playback_risks": [],
+      "repair_rebuild_risks": [],
+      "camera_listing": "NOT_DETERMINED",
+      "camera_playback": "NOT_DETERMINED"
+    },
+    {
+      "clip": "C6352",
+      "sources": [
+        "files",
+        "database",
+        "mediapro"
+      ],
+      "assets": [
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6352M01.XML",
+          "bytes": 2209,
+          "last_write_time_ns": 1797213346000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6352.MP4",
+          "bytes": 67252379,
+          "last_write_time_ns": 1797213346000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/SUB/C6352S03.MP4",
+          "bytes": 16921256,
+          "last_write_time_ns": 1797213346000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/THMBNL/C6352T01.JPG",
+          "bytes": 118171,
+          "last_write_time_ns": 1797213346000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        }
+      ],
+      "database_records": [
+        {
+          "index": 51,
+          "checksum_valid": true,
+          "flags": "0x14",
+          "content_type": 2,
+          "paths": [
+            "PRIVATE/M4ROOT/CLIP/C6352.MP4",
+            "PRIVATE/M4ROOT/CLIP/C6352M01.XML",
+            "PRIVATE/M4ROOT/THMBNL/C6352T01.JPG",
+            "PRIVATE/M4ROOT/SUB/C6352S03.MP4"
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "uri": "./CLIP/C6352.MP4",
+          "type": "MP4",
+          "videoType": "AVC140_3840_2160_H422P@L51",
+          "audioType": "LPCM16",
+          "fps": "29.97p",
+          "dur": "15",
+          "ch": "2",
+          "aspectRatio": "16:9",
+          "offset": "0",
+          "umid": "060A2B340101010501010D431300000030B4EEB4881306C49C50D1FFFEC4F949",
+          "status": "none"
+        }
+      ],
+      "listing_risks": [],
+      "playback_risks": [],
+      "repair_rebuild_risks": [],
+      "camera_listing": "NOT_DETERMINED",
+      "camera_playback": "NOT_DETERMINED"
+    },
+    {
+      "clip": "C6353",
+      "sources": [
+        "files",
+        "database",
+        "mediapro"
+      ],
+      "assets": [
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6353M01.XML",
+          "bytes": 2289,
+          "last_write_time_ns": 1797220800000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6353.MP4",
+          "bytes": 67254655,
+          "last_write_time_ns": 1797220800000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/THMBNL/C6353T01.JPG",
+          "bytes": 104548,
+          "last_write_time_ns": 1797220800000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        }
+      ],
+      "database_records": [
+        {
+          "index": 53,
+          "checksum_valid": true,
+          "flags": "0x14",
+          "content_type": 2,
+          "paths": [
+            "PRIVATE/M4ROOT/CLIP/C6353.MP4",
+            "PRIVATE/M4ROOT/CLIP/C6353M01.XML",
+            "PRIVATE/M4ROOT/THMBNL/C6353T01.JPG"
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "uri": "./CLIP/C6353.MP4",
+          "type": "MP4",
+          "videoType": "AVC140_3840_2160_H422P@L51",
+          "audioType": "LPCM24",
+          "fps": "29.97p",
+          "dur": "75",
+          "ch": "4",
+          "aspectRatio": "16:9",
+          "offset": "0",
+          "umid": "060A2B340101010501010D431300000053E8CF9D881306C59C50D1FFFEC4F949",
+          "status": "none"
+        }
+      ],
+      "listing_risks": [],
+      "playback_risks": [],
+      "repair_rebuild_risks": [],
+      "camera_listing": "NOT_DETERMINED",
+      "camera_playback": "NOT_DETERMINED"
+    },
+    {
+      "clip": "C6354",
+      "sources": [
+        "files",
+        "database",
+        "mediapro"
+      ],
+      "assets": [
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6354M01.XML",
+          "bytes": 2289,
+          "last_write_time_ns": 1782032908000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6354.MP4",
+          "bytes": 67253991,
+          "last_write_time_ns": 1782032908000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/THMBNL/C6354T01.JPG",
+          "bytes": 97299,
+          "last_write_time_ns": 1782032908000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        }
+      ],
+      "database_records": [
+        {
+          "index": 54,
+          "checksum_valid": true,
+          "flags": "0x14",
+          "content_type": 2,
+          "paths": [
+            "PRIVATE/M4ROOT/CLIP/C6354.MP4",
+            "PRIVATE/M4ROOT/CLIP/C6354M01.XML",
+            "PRIVATE/M4ROOT/THMBNL/C6354T01.JPG"
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "uri": "./CLIP/C6354.MP4",
+          "type": "MP4",
+          "videoType": "AVC140_3840_2160_H422P@L51",
+          "audioType": "LPCM24",
+          "fps": "29.97p",
+          "dur": "15",
+          "ch": "4",
+          "aspectRatio": "16:9",
+          "offset": "0",
+          "umid": "060A2B340101010501010D4313000000C78C17DF121206D79C50D1FFFEC4F949",
+          "status": "none"
+        }
+      ],
+      "listing_risks": [],
+      "playback_risks": [],
+      "repair_rebuild_risks": [],
+      "camera_listing": "NOT_DETERMINED",
+      "camera_playback": "NOT_DETERMINED"
+    },
+    {
+      "clip": "C6355",
+      "sources": [
+        "files",
+        "database",
+        "mediapro"
+      ],
+      "assets": [
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6355M01.XML",
+          "bytes": 2155,
+          "last_write_time_ns": 1782032914000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6355.MP4",
+          "bytes": 67252361,
+          "last_write_time_ns": 1782032914000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/THMBNL/C6355T01.JPG",
+          "bytes": 97326,
+          "last_write_time_ns": 1782032914000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        }
+      ],
+      "database_records": [
+        {
+          "index": 55,
+          "checksum_valid": true,
+          "flags": "0x14",
+          "content_type": 2,
+          "paths": [
+            "PRIVATE/M4ROOT/CLIP/C6355.MP4",
+            "PRIVATE/M4ROOT/CLIP/C6355M01.XML",
+            "PRIVATE/M4ROOT/THMBNL/C6355T01.JPG"
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "uri": "./CLIP/C6355.MP4",
+          "type": "MP4",
+          "videoType": "AVC140_3840_2160_H422P@L51",
+          "audioType": "LPCM24",
+          "fps": "29.97p",
+          "dur": "15",
+          "ch": "2",
+          "aspectRatio": "16:9",
+          "offset": "0",
+          "umid": "060A2B340101010501010D4313000000FBB489EC121206D69C50D1FFFEC4F949",
+          "status": "none"
+        }
+      ],
+      "listing_risks": [],
+      "playback_risks": [],
+      "repair_rebuild_risks": [],
+      "camera_listing": "NOT_DETERMINED",
+      "camera_playback": "NOT_DETERMINED"
+    },
+    {
+      "clip": "C6356",
+      "sources": [
+        "files",
+        "database",
+        "mediapro"
+      ],
+      "assets": [
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6356M01.XML",
+          "bytes": 2155,
+          "last_write_time_ns": 1782032918000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6356.MP4",
+          "bytes": 67252325,
+          "last_write_time_ns": 1782032918000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/THMBNL/C6356T01.JPG",
+          "bytes": 97513,
+          "last_write_time_ns": 1782032918000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        }
+      ],
+      "database_records": [
+        {
+          "index": 56,
+          "checksum_valid": true,
+          "flags": "0x14",
+          "content_type": 2,
+          "paths": [
+            "PRIVATE/M4ROOT/CLIP/C6356.MP4",
+            "PRIVATE/M4ROOT/CLIP/C6356M01.XML",
+            "PRIVATE/M4ROOT/THMBNL/C6356T01.JPG"
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "uri": "./CLIP/C6356.MP4",
+          "type": "MP4",
+          "videoType": "AVC140_3840_2160_H422P@L51",
+          "audioType": "LPCM16",
+          "fps": "29.97p",
+          "dur": "15",
+          "ch": "2",
+          "aspectRatio": "16:9",
+          "offset": "0",
+          "umid": "060A2B340101010501010D43130000009D460AFA121206D49C50D1FFFEC4F949",
+          "status": "none"
+        }
+      ],
+      "listing_risks": [],
+      "playback_risks": [],
+      "repair_rebuild_risks": [],
+      "camera_listing": "NOT_DETERMINED",
+      "camera_playback": "NOT_DETERMINED"
+    },
+    {
+      "clip": "C6357",
+      "sources": [
+        "files",
+        "database",
+        "mediapro"
+      ],
+      "assets": [
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6357M01.XML",
+          "bytes": 2161,
+          "last_write_time_ns": 1782034020000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6357.MP4",
+          "bytes": 67252331,
+          "last_write_time_ns": 1782034020000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/THMBNL/C6357T01.JPG",
+          "bytes": 103028,
+          "last_write_time_ns": 1782034020000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        }
+      ],
+      "database_records": [
+        {
+          "index": 57,
+          "checksum_valid": true,
+          "flags": "0x14",
+          "content_type": 2,
+          "paths": [
+            "PRIVATE/M4ROOT/CLIP/C6357.MP4",
+            "PRIVATE/M4ROOT/CLIP/C6357M01.XML",
+            "PRIVATE/M4ROOT/THMBNL/C6357T01.JPG"
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "uri": "./CLIP/C6357.MP4",
+          "type": "MP4",
+          "videoType": "AVC140_3840_2160_H422P@L51",
+          "audioType": "LPCM16",
+          "fps": "29.97p",
+          "dur": "15",
+          "ch": "2",
+          "aspectRatio": "16:9",
+          "offset": "0",
+          "umid": "060A2B340101010501010D4313000000D674CCB8121206D99C50D1FFFEC4F949",
+          "status": "none"
+        }
+      ],
+      "listing_risks": [],
+      "playback_risks": [],
+      "repair_rebuild_risks": [],
+      "camera_listing": "NOT_DETERMINED",
+      "camera_playback": "NOT_DETERMINED"
+    },
+    {
+      "clip": "C6358",
+      "sources": [
+        "files",
+        "database",
+        "mediapro"
+      ],
+      "assets": [
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6358M01.XML",
+          "bytes": 2155,
+          "last_write_time_ns": 1782034026000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6358.MP4",
+          "bytes": 67252633,
+          "last_write_time_ns": 1782034026000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/THMBNL/C6358T01.JPG",
+          "bytes": 103004,
+          "last_write_time_ns": 1782034026000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        }
+      ],
+      "database_records": [
+        {
+          "index": 58,
+          "checksum_valid": true,
+          "flags": "0x14",
+          "content_type": 2,
+          "paths": [
+            "PRIVATE/M4ROOT/CLIP/C6358.MP4",
+            "PRIVATE/M4ROOT/CLIP/C6358M01.XML",
+            "PRIVATE/M4ROOT/THMBNL/C6358T01.JPG"
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "uri": "./CLIP/C6358.MP4",
+          "type": "MP4",
+          "videoType": "AVC140_3840_2160_H422P@L51",
+          "audioType": "LPCM16",
+          "fps": "29.97p",
+          "dur": "45",
+          "ch": "2",
+          "aspectRatio": "16:9",
+          "offset": "0",
+          "umid": "060A2B340101010501010D431300000007DFC4CC121206D49C50D1FFFEC4F949",
+          "status": "none"
+        }
+      ],
+      "listing_risks": [],
+      "playback_risks": [],
+      "repair_rebuild_risks": [],
+      "camera_listing": "NOT_DETERMINED",
+      "camera_playback": "NOT_DETERMINED"
+    },
+    {
+      "clip": "C6359",
+      "sources": [
+        "files",
+        "database",
+        "mediapro"
+      ],
+      "assets": [
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6359M01.XML",
+          "bytes": 2148,
+          "last_write_time_ns": 1782377694000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6359.MP4",
+          "bytes": 67252458,
+          "last_write_time_ns": 1782377694000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/THMBNL/C6359T01.JPG",
+          "bytes": 124905,
+          "last_write_time_ns": 1782377694000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        }
+      ],
+      "database_records": [
+        {
+          "index": 61,
+          "checksum_valid": true,
+          "flags": "0x90",
+          "content_type": 2,
+          "paths": [
+            "PRIVATE/M4ROOT/CLIP/C6359.MP4",
+            "PRIVATE/M4ROOT/CLIP/C6359M01.XML",
+            "PRIVATE/M4ROOT/THMBNL/C6359T01.JPG"
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "uri": "./CLIP/C6359.MP4",
+          "type": "MP4",
+          "videoType": "AVC_1920_1080_HP@L42",
+          "audioType": "LPCM16",
+          "fps": "59.94p",
+          "dur": "30",
+          "ch": "2",
+          "aspectRatio": "16:9",
+          "offset": "0",
+          "umid": "060A2B340101010501010D4313000000D2F1BC1D161206DC9C50D1FFFEC4F949",
+          "status": "none"
+        }
+      ],
+      "listing_risks": [],
+      "playback_risks": [],
+      "repair_rebuild_risks": [],
+      "camera_listing": "NOT_DETERMINED",
+      "camera_playback": "NOT_DETERMINED"
+    },
+    {
+      "clip": "C6499",
+      "sources": [
+        "files",
+        "database",
+        "mediapro"
+      ],
+      "assets": [
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6499M01.XML",
+          "bytes": 2138,
+          "last_write_time_ns": 1794483863000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6499.MP4",
+          "bytes": 67252378,
+          "last_write_time_ns": 1794483863000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/THMBNL/C6499T01.JPG",
+          "bytes": 117029,
+          "last_write_time_ns": 1794483863000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        }
+      ],
+      "database_records": [
+        {
+          "index": 73,
+          "checksum_valid": true,
+          "flags": "0x90",
+          "content_type": 2,
+          "paths": [
+            "PRIVATE/M4ROOT/CLIP/C6499.MP4",
+            "PRIVATE/M4ROOT/CLIP/C6499M01.XML",
+            "PRIVATE/M4ROOT/THMBNL/C6499T01.JPG"
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "uri": "./CLIP/C6499.MP4",
+          "type": "MP4",
+          "videoType": "AVC140_3840_2160_H422P@L51",
+          "audioType": "LPCM16",
+          "fps": "29.97p",
+          "dur": "15",
+          "ch": "2",
+          "aspectRatio": "16:9",
+          "offset": "0",
+          "umid": "060A2B340101010501010D431300000057EED0CE561306C19C50D1FFFEC4F949",
+          "status": "none"
+        }
+      ],
+      "listing_risks": [],
+      "playback_risks": [],
+      "repair_rebuild_risks": [],
+      "camera_listing": "NOT_DETERMINED",
+      "camera_playback": "NOT_DETERMINED"
+    },
+    {
+      "clip": "C6500",
+      "sources": [
+        "files",
+        "database",
+        "mediapro"
+      ],
+      "assets": [
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6500M01.XML",
+          "bytes": 2143,
+          "last_write_time_ns": 1794483884000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6500.MP4",
+          "bytes": 67253041,
+          "last_write_time_ns": 1794483884000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/THMBNL/C6500T01.JPG",
+          "bytes": 90975,
+          "last_write_time_ns": 1794483884000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        }
+      ],
+      "database_records": [
+        {
+          "index": 75,
+          "checksum_valid": true,
+          "flags": "0x90",
+          "content_type": 2,
+          "paths": [
+            "PRIVATE/M4ROOT/CLIP/C6500.MP4",
+            "PRIVATE/M4ROOT/CLIP/C6500M01.XML",
+            "PRIVATE/M4ROOT/THMBNL/C6500T01.JPG"
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "uri": "./CLIP/C6500.MP4",
+          "type": "MP4",
+          "videoType": "AVC_1920_1080_HP@L42",
+          "audioType": "LPCM16",
+          "fps": "59.94p",
+          "dur": "90",
+          "ch": "2",
+          "aspectRatio": "16:9",
+          "offset": "0",
+          "umid": "060A2B340101010501010D431300000085BB9208561306C69C50D1FFFEC4F949",
+          "status": "none"
+        }
+      ],
+      "listing_risks": [],
+      "playback_risks": [],
+      "repair_rebuild_risks": [],
+      "camera_listing": "NOT_DETERMINED",
+      "camera_playback": "NOT_DETERMINED"
+    },
+    {
+      "clip": "C6501",
+      "sources": [
+        "files",
+        "database",
+        "mediapro"
+      ],
+      "assets": [
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6501M01.XML",
+          "bytes": 2143,
+          "last_write_time_ns": 1794483894000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6501.MP4",
+          "bytes": 67252773,
+          "last_write_time_ns": 1794483894000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/THMBNL/C6501T01.JPG",
+          "bytes": 83598,
+          "last_write_time_ns": 1794483894000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        }
+      ],
+      "database_records": [
+        {
+          "index": 76,
+          "checksum_valid": true,
+          "flags": "0x90",
+          "content_type": 2,
+          "paths": [
+            "PRIVATE/M4ROOT/CLIP/C6501.MP4",
+            "PRIVATE/M4ROOT/CLIP/C6501M01.XML",
+            "PRIVATE/M4ROOT/THMBNL/C6501T01.JPG"
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "uri": "./CLIP/C6501.MP4",
+          "type": "MP4",
+          "videoType": "AVC_1920_1080_HP@L4",
+          "audioType": "LPCM16",
+          "fps": "29.97p",
+          "dur": "60",
+          "ch": "2",
+          "aspectRatio": "16:9",
+          "offset": "0",
+          "umid": "060A2B340101010501010D43130000002BDF8824561306DF9C50D1FFFEC4F949",
+          "status": "none"
+        }
+      ],
+      "listing_risks": [],
+      "playback_risks": [],
+      "repair_rebuild_risks": [],
+      "camera_listing": "NOT_DETERMINED",
+      "camera_playback": "NOT_DETERMINED"
+    },
+    {
+      "clip": "C6502",
+      "sources": [
+        "files",
+        "database",
+        "mediapro"
+      ],
+      "assets": [
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6502M01.XML",
+          "bytes": 2143,
+          "last_write_time_ns": 1794483903000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6502.MP4",
+          "bytes": 67253041,
+          "last_write_time_ns": 1794483903000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/THMBNL/C6502T01.JPG",
+          "bytes": 71785,
+          "last_write_time_ns": 1794483903000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        }
+      ],
+      "database_records": [
+        {
+          "index": 78,
+          "checksum_valid": true,
+          "flags": "0x90",
+          "content_type": 2,
+          "paths": [
+            "PRIVATE/M4ROOT/CLIP/C6502.MP4",
+            "PRIVATE/M4ROOT/CLIP/C6502M01.XML",
+            "PRIVATE/M4ROOT/THMBNL/C6502T01.JPG"
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "uri": "./CLIP/C6502.MP4",
+          "type": "MP4",
+          "videoType": "AVC_1920_1080_HP@L42",
+          "audioType": "LPCM16",
+          "fps": "59.94p",
+          "dur": "90",
+          "ch": "2",
+          "aspectRatio": "16:9",
+          "offset": "0",
+          "umid": "060A2B340101010501010D431300000007F42B41561306D59C50D1FFFEC4F949",
+          "status": "none"
+        }
+      ],
+      "listing_risks": [],
+      "playback_risks": [],
+      "repair_rebuild_risks": [],
+      "camera_listing": "NOT_DETERMINED",
+      "camera_playback": "NOT_DETERMINED"
+    },
+    {
+      "clip": "C6503",
+      "sources": [
+        "files",
+        "database",
+        "mediapro"
+      ],
+      "assets": [
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6503M01.XML",
+          "bytes": 2131,
+          "last_write_time_ns": 1794483918000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6503.MP4",
+          "bytes": 67253045,
+          "last_write_time_ns": 1794483918000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/THMBNL/C6503T01.JPG",
+          "bytes": 158152,
+          "last_write_time_ns": 1794483918000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        }
+      ],
+      "database_records": [
+        {
+          "index": 80,
+          "checksum_valid": true,
+          "flags": "0x90",
+          "content_type": 2,
+          "paths": [
+            "PRIVATE/M4ROOT/CLIP/C6503.MP4",
+            "PRIVATE/M4ROOT/CLIP/C6503M01.XML",
+            "PRIVATE/M4ROOT/THMBNL/C6503T01.JPG"
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "uri": "./CLIP/C6503.MP4",
+          "type": "MP4",
+          "videoType": "AVC_1920_1080_HP@L42",
+          "audioType": "LPCM16",
+          "fps": "59.94p",
+          "dur": "90",
+          "ch": "2",
+          "aspectRatio": "16:9",
+          "offset": "0",
+          "umid": "060A2B340101010501010D431300000009BD666E561306CF9C50D1FFFEC4F949",
+          "status": "none"
+        }
+      ],
+      "listing_risks": [],
+      "playback_risks": [],
+      "repair_rebuild_risks": [],
+      "camera_listing": "NOT_DETERMINED",
+      "camera_playback": "NOT_DETERMINED"
+    },
+    {
+      "clip": "C6504",
+      "sources": [
+        "files",
+        "database",
+        "mediapro"
+      ],
+      "assets": [
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6504M01.XML",
+          "bytes": 2136,
+          "last_write_time_ns": 1794483946000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6504.MP4",
+          "bytes": 67252836,
+          "last_write_time_ns": 1794483946000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/THMBNL/C6504T01.JPG",
+          "bytes": 118189,
+          "last_write_time_ns": 1794483946000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        }
+      ],
+      "database_records": [
+        {
+          "index": 82,
+          "checksum_valid": true,
+          "flags": "0x90",
+          "content_type": 2,
+          "paths": [
+            "PRIVATE/M4ROOT/CLIP/C6504.MP4",
+            "PRIVATE/M4ROOT/CLIP/C6504M01.XML",
+            "PRIVATE/M4ROOT/THMBNL/C6504T01.JPG"
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "uri": "./CLIP/C6504.MP4",
+          "type": "MP4",
+          "videoType": "AVC50_1920_1080_H422P@L42",
+          "audioType": "LPCM16",
+          "fps": "59.94p",
+          "dur": "60",
+          "ch": "2",
+          "aspectRatio": "16:9",
+          "offset": "0",
+          "umid": "060A2B340101010501010D4313000000DCB8DFC3561306C89C50D1FFFEC4F949",
+          "status": "none"
+        }
+      ],
+      "listing_risks": [],
+      "playback_risks": [],
+      "repair_rebuild_risks": [],
+      "camera_listing": "NOT_DETERMINED",
+      "camera_playback": "NOT_DETERMINED"
+    },
+    {
+      "clip": "C6505",
+      "sources": [
+        "files",
+        "database",
+        "mediapro"
+      ],
+      "assets": [
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6505M01.XML",
+          "bytes": 2147,
+          "last_write_time_ns": 1794483959000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6505.MP4",
+          "bytes": 67252934,
+          "last_write_time_ns": 1794483959000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/THMBNL/C6505T01.JPG",
+          "bytes": 114576,
+          "last_write_time_ns": 1794483959000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        }
+      ],
+      "database_records": [
+        {
+          "index": 84,
+          "checksum_valid": true,
+          "flags": "0x90",
+          "content_type": 2,
+          "paths": [
+            "PRIVATE/M4ROOT/CLIP/C6505.MP4",
+            "PRIVATE/M4ROOT/CLIP/C6505M01.XML",
+            "PRIVATE/M4ROOT/THMBNL/C6505T01.JPG"
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "uri": "./CLIP/C6505.MP4",
+          "type": "MP4",
+          "videoType": "HEVC_3840_2160_M42210P@L51HT",
+          "audioType": "LPCM16",
+          "fps": "59.94p",
+          "dur": "30",
+          "ch": "2",
+          "aspectRatio": "16:9",
+          "offset": "0",
+          "umid": "060A2B340101010501010D4313000000B372D2EC561306C910322CFFFE7C5466",
+          "status": "none"
+        }
+      ],
+      "listing_risks": [],
+      "playback_risks": [],
+      "repair_rebuild_risks": [],
+      "camera_listing": "NOT_DETERMINED",
+      "camera_playback": "NOT_DETERMINED"
+    },
+    {
+      "clip": "C6506",
+      "sources": [
+        "files",
+        "database",
+        "mediapro"
+      ],
+      "assets": [
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6506M01.XML",
+          "bytes": 2650,
+          "last_write_time_ns": 1794483973000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6506.MP4",
+          "bytes": 67254868,
+          "last_write_time_ns": 1794483973000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/THMBNL/C6506T01.JPG",
+          "bytes": 109389,
+          "last_write_time_ns": 1794483973000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        }
+      ],
+      "database_records": [
+        {
+          "index": 86,
+          "checksum_valid": true,
+          "flags": "0x90",
+          "content_type": 2,
+          "paths": [
+            "PRIVATE/M4ROOT/CLIP/C6506.MP4",
+            "PRIVATE/M4ROOT/CLIP/C6506M01.XML",
+            "PRIVATE/M4ROOT/THMBNL/C6506T01.JPG"
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "uri": "./CLIP/C6506.MP4",
+          "type": "MP4",
+          "videoType": "AVC_1920_1080_HP@L51",
+          "audioType": "LPCM16",
+          "fps": "119.88p",
+          "dur": "180",
+          "ch": "2",
+          "aspectRatio": "16:9",
+          "offset": "0",
+          "umid": "060A2B340101010501010D4313000000EF9DEC13561306C810322CFFFE7C5466",
+          "status": "none"
+        }
+      ],
+      "listing_risks": [],
+      "playback_risks": [],
+      "repair_rebuild_risks": [],
+      "camera_listing": "NOT_DETERMINED",
+      "camera_playback": "NOT_DETERMINED"
+    },
+    {
+      "clip": "C6507",
+      "sources": [
+        "files",
+        "database",
+        "mediapro"
+      ],
+      "assets": [
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6507M01.XML",
+          "bytes": 2047,
+          "last_write_time_ns": 1794488176000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6507.MP4",
+          "bytes": 67252960,
+          "last_write_time_ns": 1794488176000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/THMBNL/C6507T01.JPG",
+          "bytes": 158152,
+          "last_write_time_ns": 1794488176000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        }
+      ],
+      "database_records": [
+        {
+          "index": 88,
+          "checksum_valid": true,
+          "flags": "0x90",
+          "content_type": 2,
+          "paths": [
+            "PRIVATE/M4ROOT/CLIP/C6507.MP4",
+            "PRIVATE/M4ROOT/CLIP/C6507M01.XML",
+            "PRIVATE/M4ROOT/THMBNL/C6507T01.JPG"
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "uri": "./CLIP/C6507.MP4",
+          "type": "MP4",
+          "videoType": "AVC_1920_1080_HP@L42",
+          "audioType": "LPCM16",
+          "fps": "59.94p",
+          "dur": "90",
+          "ch": "2",
+          "aspectRatio": "16:9",
+          "offset": "0",
+          "umid": "060A2B340101010501010D4313000000B7772504561306D59C50D1FFFEC4F949",
+          "status": "none"
+        }
+      ],
+      "listing_risks": [],
+      "playback_risks": [],
+      "repair_rebuild_risks": [],
+      "camera_listing": "NOT_DETERMINED",
+      "camera_playback": "NOT_DETERMINED"
+    },
+    {
+      "clip": "C6508",
+      "sources": [
+        "files",
+        "database",
+        "mediapro"
+      ],
+      "assets": [
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6508M01.XML",
+          "bytes": 1375,
+          "last_write_time_ns": 1794488860000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6508.MP4",
+          "bytes": 87550884,
+          "last_write_time_ns": 1794488860000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/THMBNL/C6508T01.JPG",
+          "bytes": 446670,
+          "last_write_time_ns": 1794488860000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        }
+      ],
+      "database_records": [
+        {
+          "index": 89,
+          "checksum_valid": true,
+          "flags": "0x90",
+          "content_type": 2,
+          "paths": [
+            "PRIVATE/M4ROOT/CLIP/C6508.MP4",
+            "PRIVATE/M4ROOT/CLIP/C6508M01.XML",
+            "PRIVATE/M4ROOT/THMBNL/C6508T01.JPG"
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "uri": "./CLIP/C6508.MP4",
+          "type": "MP4",
+          "videoType": "AVC_1920_1080_HP@L42",
+          "audioType": "LPCM16",
+          "fps": "59.94p",
+          "dur": "1534",
+          "ch": "2",
+          "aspectRatio": "16:9",
+          "offset": "0",
+          "umid": "060A2B340101010501010D431300000083D6679F561306D79C50D1FFFEC4F949",
+          "status": "none"
+        }
+      ],
+      "listing_risks": [],
+      "playback_risks": [],
+      "repair_rebuild_risks": [],
+      "camera_listing": "NOT_DETERMINED",
+      "camera_playback": "NOT_DETERMINED"
+    },
+    {
+      "clip": "C6509",
+      "sources": [
+        "files",
+        "database",
+        "mediapro"
+      ],
+      "assets": [
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6509M01.XML",
+          "bytes": 2047,
+          "last_write_time_ns": 1794497166000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6509.MP4",
+          "bytes": 67252960,
+          "last_write_time_ns": 1794497166000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/THMBNL/C6509T01.JPG",
+          "bytes": 158152,
+          "last_write_time_ns": 1794497166000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        }
+      ],
+      "database_records": [
+        {
+          "index": 90,
+          "checksum_valid": true,
+          "flags": "0x14",
+          "content_type": 2,
+          "paths": [
+            "PRIVATE/M4ROOT/CLIP/C6509.MP4",
+            "PRIVATE/M4ROOT/CLIP/C6509M01.XML",
+            "PRIVATE/M4ROOT/THMBNL/C6509T01.JPG"
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "uri": "./CLIP/C6509.MP4",
+          "type": "MP4",
+          "videoType": "AVC_1920_1080_HP@L42",
+          "audioType": "LPCM16",
+          "fps": "59.94p",
+          "dur": "90",
+          "ch": "2",
+          "aspectRatio": "16:9",
+          "offset": "0",
+          "umid": "060A2B340101010501010D43130000009234713C561306D59C50D1FFFEC4F949",
+          "status": "none"
+        }
+      ],
+      "listing_risks": [],
+      "playback_risks": [],
+      "repair_rebuild_risks": [],
+      "camera_listing": "NOT_DETERMINED",
+      "camera_playback": "NOT_DETERMINED"
+    },
+    {
+      "clip": "C6510",
+      "sources": [
+        "files",
+        "database",
+        "mediapro"
+      ],
+      "assets": [
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6510M01.XML",
+          "bytes": 1375,
+          "last_write_time_ns": 1794497286000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6510.MP4",
+          "bytes": 87550884,
+          "last_write_time_ns": 1794497286000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/THMBNL/C6510T01.JPG",
+          "bytes": 446670,
+          "last_write_time_ns": 1794497286000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        }
+      ],
+      "database_records": [
+        {
+          "index": 91,
+          "checksum_valid": true,
+          "flags": "0x14",
+          "content_type": 2,
+          "paths": [
+            "PRIVATE/M4ROOT/CLIP/C6510.MP4",
+            "PRIVATE/M4ROOT/CLIP/C6510M01.XML",
+            "PRIVATE/M4ROOT/THMBNL/C6510T01.JPG"
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "uri": "./CLIP/C6510.MP4",
+          "type": "MP4",
+          "videoType": "AVC_1920_1080_HP@L42",
+          "audioType": "LPCM16",
+          "fps": "59.94p",
+          "dur": "1534",
+          "ch": "2",
+          "aspectRatio": "16:9",
+          "offset": "0",
+          "umid": "060A2B340101010501010D43130000004FB9673F561306DC9C50D1FFFEC4F949",
+          "status": "none"
+        }
+      ],
+      "listing_risks": [],
+      "playback_risks": [],
+      "repair_rebuild_risks": [],
+      "camera_listing": "NOT_DETERMINED",
+      "camera_playback": "NOT_DETERMINED"
+    },
+    {
+      "clip": "C6511",
+      "sources": [
+        "files",
+        "database",
+        "mediapro"
+      ],
+      "assets": [
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6511M01.XML",
+          "bytes": 1192,
+          "last_write_time_ns": 1794504086000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6511.MP4",
+          "bytes": 1421462765,
+          "last_write_time_ns": 1794504084000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/THMBNL/C6511T01.JPG",
+          "bytes": 127146,
+          "last_write_time_ns": 1794504086000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        }
+      ],
+      "database_records": [
+        {
+          "index": 92,
+          "checksum_valid": true,
+          "flags": "0x14",
+          "content_type": 2,
+          "paths": [
+            "PRIVATE/M4ROOT/CLIP/C6511.MP4",
+            "PRIVATE/M4ROOT/CLIP/C6511M01.XML",
+            "PRIVATE/M4ROOT/THMBNL/C6511T01.JPG"
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "uri": "./CLIP/C6511.MP4",
+          "type": "MP4",
+          "videoType": "AVC_1920_1080_HP@L42",
+          "audioType": "LPCM16",
+          "fps": "59.94p",
+          "dur": "14170",
+          "ch": "2",
+          "aspectRatio": "16:9",
+          "offset": "0",
+          "umid": "060A2B340101010501010D23130000002953129334374B50B35B86927B6B9776",
+          "status": "none"
+        }
+      ],
+      "listing_risks": [],
+      "playback_risks": [],
+      "repair_rebuild_risks": [],
+      "camera_listing": "NOT_DETERMINED",
+      "camera_playback": "NOT_DETERMINED"
+    },
+    {
+      "clip": "C6512",
+      "sources": [
+        "files",
+        "database",
+        "mediapro"
+      ],
+      "assets": [
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6512M01.XML",
+          "bytes": 1375,
+          "last_write_time_ns": 1794504262000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6512.MP4",
+          "bytes": 87420004,
+          "last_write_time_ns": 1794504260000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/THMBNL/C6512T01.JPG",
+          "bytes": 446670,
+          "last_write_time_ns": 1794504262000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        }
+      ],
+      "database_records": [
+        {
+          "index": 93,
+          "checksum_valid": true,
+          "flags": "0x14",
+          "content_type": 2,
+          "paths": [
+            "PRIVATE/M4ROOT/CLIP/C6512.MP4",
+            "PRIVATE/M4ROOT/CLIP/C6512M01.XML",
+            "PRIVATE/M4ROOT/THMBNL/C6512T01.JPG"
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "uri": "./CLIP/C6512.MP4",
+          "type": "MP4",
+          "videoType": "AVC_1920_1080_HP@L42",
+          "audioType": "LPCM16",
+          "fps": "59.94p",
+          "dur": "1534",
+          "ch": "2",
+          "aspectRatio": "16:9",
+          "offset": "0",
+          "umid": "060A2B340101010501010D2313000000D1C59DD8E320434994D5E2742196B89B",
+          "status": "none"
+        }
+      ],
+      "listing_risks": [],
+      "playback_risks": [],
+      "repair_rebuild_risks": [],
+      "camera_listing": "NOT_DETERMINED",
+      "camera_playback": "NOT_DETERMINED"
+    },
+    {
+      "clip": "C6513",
+      "sources": [
+        "files",
+        "database",
+        "mediapro"
+      ],
+      "assets": [
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6513M01.XML",
+          "bytes": 1375,
+          "last_write_time_ns": 1794505002000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6513.MP4",
+          "bytes": 87550884,
+          "last_write_time_ns": 1794505002000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/THMBNL/C6513T01.JPG",
+          "bytes": 446670,
+          "last_write_time_ns": 1794505002000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        }
+      ],
+      "database_records": [
+        {
+          "index": 94,
+          "checksum_valid": true,
+          "flags": "0x14",
+          "content_type": 2,
+          "paths": [
+            "PRIVATE/M4ROOT/CLIP/C6513.MP4",
+            "PRIVATE/M4ROOT/CLIP/C6513M01.XML",
+            "PRIVATE/M4ROOT/THMBNL/C6513T01.JPG"
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "uri": "./CLIP/C6513.MP4",
+          "type": "MP4",
+          "videoType": "AVC_1920_1080_HP@L42",
+          "audioType": "LPCM16",
+          "fps": "59.94p",
+          "dur": "1534",
+          "ch": "2",
+          "aspectRatio": "16:9",
+          "offset": "0",
+          "umid": "060A2B340101010501010D2313000000CBDEFB412BDD4D9F81E0AD859A8BEECA",
+          "status": "none"
+        }
+      ],
+      "listing_risks": [],
+      "playback_risks": [],
+      "repair_rebuild_risks": [],
+      "camera_listing": "NOT_DETERMINED",
+      "camera_playback": "NOT_DETERMINED"
+    },
+    {
+      "clip": "C6514",
+      "sources": [
+        "files",
+        "database",
+        "mediapro"
+      ],
+      "assets": [
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6514M01.XML",
+          "bytes": 1375,
+          "last_write_time_ns": 1794505158000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6514.MP4",
+          "bytes": 87560141,
+          "last_write_time_ns": 1794505158000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/THMBNL/C6514T01.JPG",
+          "bytes": 446670,
+          "last_write_time_ns": 1794505158000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        }
+      ],
+      "database_records": [
+        {
+          "index": 95,
+          "checksum_valid": true,
+          "flags": "0x14",
+          "content_type": 2,
+          "paths": [
+            "PRIVATE/M4ROOT/CLIP/C6514.MP4",
+            "PRIVATE/M4ROOT/CLIP/C6514M01.XML",
+            "PRIVATE/M4ROOT/THMBNL/C6514T01.JPG"
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "uri": "./CLIP/C6514.MP4",
+          "type": "MP4",
+          "videoType": "AVC_1920_1080_HP@L42",
+          "audioType": "LPCM16",
+          "fps": "59.94p",
+          "dur": "1534",
+          "ch": "2",
+          "aspectRatio": "16:9",
+          "offset": "0",
+          "umid": "060A2B340101010501010D2313000000DB8BB91073214E56A123EE46033FE98C",
+          "status": "none"
+        }
+      ],
+      "listing_risks": [],
+      "playback_risks": [],
+      "repair_rebuild_risks": [],
+      "camera_listing": "NOT_DETERMINED",
+      "camera_playback": "NOT_DETERMINED"
+    },
+    {
+      "clip": "C6515",
+      "sources": [
+        "files",
+        "database",
+        "mediapro"
+      ],
+      "assets": [
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6515M01.XML",
+          "bytes": 1375,
+          "last_write_time_ns": 1794505314000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6515.MP4",
+          "bytes": 87429261,
+          "last_write_time_ns": 1794505314000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/THMBNL/C6515T01.JPG",
+          "bytes": 446670,
+          "last_write_time_ns": 1794505314000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        }
+      ],
+      "database_records": [
+        {
+          "index": 96,
+          "checksum_valid": true,
+          "flags": "0x14",
+          "content_type": 2,
+          "paths": [
+            "PRIVATE/M4ROOT/CLIP/C6515.MP4",
+            "PRIVATE/M4ROOT/CLIP/C6515M01.XML",
+            "PRIVATE/M4ROOT/THMBNL/C6515T01.JPG"
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "uri": "./CLIP/C6515.MP4",
+          "type": "MP4",
+          "videoType": "AVC_1920_1080_HP@L42",
+          "audioType": "LPCM16",
+          "fps": "59.94p",
+          "dur": "1534",
+          "ch": "2",
+          "aspectRatio": "16:9",
+          "offset": "0",
+          "umid": "060A2B340101010501010D2313000000F14F9DB87D6D406E90E6BF52328E49D8",
+          "status": "none"
+        }
+      ],
+      "listing_risks": [],
+      "playback_risks": [],
+      "repair_rebuild_risks": [],
+      "camera_listing": "NOT_DETERMINED",
+      "camera_playback": "NOT_DETERMINED"
+    },
+    {
+      "clip": "C6517",
+      "sources": [
+        "files",
+        "database",
+        "mediapro"
+      ],
+      "assets": [
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6517M01.XML",
+          "bytes": 1375,
+          "last_write_time_ns": 1794548290000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6517.MP4",
+          "bytes": 168260154,
+          "last_write_time_ns": 1794548290000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/THMBNL/C6517T01.JPG",
+          "bytes": 447320,
+          "last_write_time_ns": 1794548290000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        }
+      ],
+      "database_records": [
+        {
+          "index": 97,
+          "checksum_valid": true,
+          "flags": "0x14",
+          "content_type": 2,
+          "paths": [
+            "PRIVATE/M4ROOT/CLIP/C6517.MP4",
+            "PRIVATE/M4ROOT/CLIP/C6517M01.XML",
+            "PRIVATE/M4ROOT/THMBNL/C6517T01.JPG"
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "uri": "./CLIP/C6517.MP4",
+          "type": "MP4",
+          "videoType": "AVC_1920_1080_HP@L42",
+          "audioType": "LPCM16",
+          "fps": "59.94p",
+          "dur": "1534",
+          "ch": "2",
+          "aspectRatio": "16:9",
+          "offset": "0",
+          "umid": "060A2B340101010501010D2313000000E7F79A5053694E74AECC43DD7D2E1DB6",
+          "status": "none"
+        }
+      ],
+      "listing_risks": [],
+      "playback_risks": [],
+      "repair_rebuild_risks": [],
+      "camera_listing": "NOT_DETERMINED",
+      "camera_playback": "NOT_DETERMINED"
+    },
+    {
+      "clip": "C6518",
+      "sources": [
+        "files",
+        "database",
+        "mediapro"
+      ],
+      "assets": [
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6518M01.XML",
+          "bytes": 1374,
+          "last_write_time_ns": 1794548446000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6518.MP4",
+          "bytes": 199413413,
+          "last_write_time_ns": 1794548444000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/THMBNL/C6518T01.JPG",
+          "bytes": 447381,
+          "last_write_time_ns": 1794548446000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        }
+      ],
+      "database_records": [
+        {
+          "index": 98,
+          "checksum_valid": true,
+          "flags": "0x14",
+          "content_type": 2,
+          "paths": [
+            "PRIVATE/M4ROOT/CLIP/C6518.MP4",
+            "PRIVATE/M4ROOT/CLIP/C6518M01.XML",
+            "PRIVATE/M4ROOT/THMBNL/C6518T01.JPG"
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "uri": "./CLIP/C6518.MP4",
+          "type": "MP4",
+          "videoType": "AVC_3840_2160_HP@L51",
+          "audioType": "LPCM16",
+          "fps": "29.97p",
+          "dur": "767",
+          "ch": "2",
+          "aspectRatio": "16:9",
+          "offset": "0",
+          "umid": "060A2B340101010501010D2313000000E2ECD3C256AA44B5AA4D2FF11446D4F6",
+          "status": "none"
+        }
+      ],
+      "listing_risks": [],
+      "playback_risks": [],
+      "repair_rebuild_risks": [],
+      "camera_listing": "NOT_DETERMINED",
+      "camera_playback": "NOT_DETERMINED"
+    },
+    {
+      "clip": "C6519",
+      "sources": [
+        "files",
+        "database",
+        "mediapro"
+      ],
+      "assets": [
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6519M01.XML",
+          "bytes": 1374,
+          "last_write_time_ns": 1794555142000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6519.MP4",
+          "bytes": 166235485,
+          "last_write_time_ns": 1794555142000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/THMBNL/C6519T01.JPG",
+          "bytes": 447123,
+          "last_write_time_ns": 1794555142000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        }
+      ],
+      "database_records": [
+        {
+          "index": 118,
+          "checksum_valid": true,
+          "flags": "0x14",
+          "content_type": 2,
+          "paths": [
+            "PRIVATE/M4ROOT/CLIP/C6519.MP4",
+            "PRIVATE/M4ROOT/CLIP/C6519M01.XML",
+            "PRIVATE/M4ROOT/THMBNL/C6519T01.JPG"
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "uri": "./CLIP/C6519.MP4",
+          "type": "MP4",
+          "videoType": "AVC_1920_1080_HP@L41",
+          "audioType": "LPCM16",
+          "fps": "29.97p",
+          "dur": "767",
+          "ch": "2",
+          "aspectRatio": "16:9",
+          "offset": "0",
+          "umid": "060A2B340101010501010D23130000002B851631DD8442A0ABC51116088F4404",
+          "status": "none"
+        }
+      ],
+      "listing_risks": [],
+      "playback_risks": [],
+      "repair_rebuild_risks": [],
+      "camera_listing": "NOT_DETERMINED",
+      "camera_playback": "NOT_DETERMINED"
+    },
+    {
+      "clip": "C6520",
+      "sources": [
+        "files",
+        "database",
+        "mediapro"
+      ],
+      "assets": [
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6520M01.XML",
+          "bytes": 1374,
+          "last_write_time_ns": 1794586908000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6520.MP4",
+          "bytes": 56943086,
+          "last_write_time_ns": 1794586908000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/THMBNL/C6520T01.JPG",
+          "bytes": 443088,
+          "last_write_time_ns": 1794555412000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        }
+      ],
+      "database_records": [
+        {
+          "index": 127,
+          "checksum_valid": true,
+          "flags": "0x14",
+          "content_type": 2,
+          "paths": [
+            "PRIVATE/M4ROOT/CLIP/C6520.MP4",
+            "PRIVATE/M4ROOT/CLIP/C6520M01.XML",
+            "PRIVATE/M4ROOT/THMBNL/C6520T01.JPG"
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "uri": "./CLIP/C6520.MP4",
+          "type": "MP4",
+          "videoType": "AVC_1920_1080_HP@L4",
+          "audioType": "LPCM16",
+          "fps": "29.97p",
+          "dur": "767",
+          "ch": "2",
+          "aspectRatio": "16:9",
+          "offset": "0",
+          "umid": "060A2B340101010501010D23130000001D37AED16AC14FD8B2C68AFA6B9D7A04",
+          "status": "none"
+        }
+      ],
+      "listing_risks": [],
+      "playback_risks": [],
+      "repair_rebuild_risks": [],
+      "camera_listing": "NOT_DETERMINED",
+      "camera_playback": "NOT_DETERMINED"
+    },
+    {
+      "clip": "C6521",
+      "sources": [
+        "files",
+        "database",
+        "mediapro"
+      ],
+      "assets": [
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6521M01.XML",
+          "bytes": 1374,
+          "last_write_time_ns": 1794587312000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6521.MP4",
+          "bytes": 18577164,
+          "last_write_time_ns": 1794587312000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/THMBNL/C6521T01.JPG",
+          "bytes": 426330,
+          "last_write_time_ns": 1794561446000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        }
+      ],
+      "database_records": [
+        {
+          "index": 128,
+          "checksum_valid": true,
+          "flags": "0x14",
+          "content_type": 2,
+          "paths": [
+            "PRIVATE/M4ROOT/CLIP/C6521.MP4",
+            "PRIVATE/M4ROOT/CLIP/C6521M01.XML",
+            "PRIVATE/M4ROOT/THMBNL/C6521T01.JPG"
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "uri": "./CLIP/C6521.MP4",
+          "type": "MP4",
+          "videoType": "AVC_1920_1080_HP@L4",
+          "audioType": "LPCM16",
+          "fps": "29.97p",
+          "dur": "767",
+          "ch": "2",
+          "aspectRatio": "16:9",
+          "offset": "0",
+          "umid": "060A2B340101010501010D2313000000088BBA7E193442568D61A8EF88AB2838",
+          "status": "none"
+        }
+      ],
+      "listing_risks": [],
+      "playback_risks": [],
+      "repair_rebuild_risks": [],
+      "camera_listing": "NOT_DETERMINED",
+      "camera_playback": "NOT_DETERMINED"
+    },
+    {
+      "clip": "C6522",
+      "sources": [
+        "files",
+        "database",
+        "mediapro"
+      ],
+      "assets": [
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6522M01.XML",
+          "bytes": 1374,
+          "last_write_time_ns": 1794561624000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6522.MP4",
+          "bytes": 18577164,
+          "last_write_time_ns": 1794561624000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/THMBNL/C6522T01.JPG",
+          "bytes": 426330,
+          "last_write_time_ns": 1794561624000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        }
+      ],
+      "database_records": [
+        {
+          "index": 132,
+          "checksum_valid": true,
+          "flags": "0x18",
+          "content_type": 2,
+          "paths": [
+            "PRIVATE/M4ROOT/CLIP/C6522.MP4",
+            "PRIVATE/M4ROOT/CLIP/C6522M01.XML",
+            "PRIVATE/M4ROOT/THMBNL/C6522T01.JPG"
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "uri": "./CLIP/C6522.MP4",
+          "type": "MP4",
+          "videoType": "AVC_1920_1080_HP@L40",
+          "audioType": "LPCM16",
+          "fps": "29.97p",
+          "dur": "767",
+          "ch": "2",
+          "aspectRatio": "16:9",
+          "offset": "0",
+          "umid": "060A2B340101010501010D23130000001246E30B8CC54FAC8547270B536BBEB1",
+          "status": "none"
+        }
+      ],
+      "listing_risks": [],
+      "playback_risks": [],
+      "repair_rebuild_risks": [
+        "KNOWN_NONCANONICAL_L40_NAME_EXPECT_L4"
+      ],
+      "camera_listing": "NOT_DETERMINED",
+      "camera_playback": "NOT_DETERMINED"
+    },
+    {
+      "clip": "C6523",
+      "sources": [
+        "files",
+        "database",
+        "mediapro"
+      ],
+      "assets": [
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6523M01.XML",
+          "bytes": 1375,
+          "last_write_time_ns": 1794561842000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6523.MP4",
+          "bytes": 19457503,
+          "last_write_time_ns": 1794561842000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/THMBNL/C6523T01.JPG",
+          "bytes": 417443,
+          "last_write_time_ns": 1794561842000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        }
+      ],
+      "database_records": [
+        {
+          "index": 122,
+          "checksum_valid": true,
+          "flags": "0x14",
+          "content_type": 2,
+          "paths": [
+            "PRIVATE/M4ROOT/CLIP/C6523.MP4",
+            "PRIVATE/M4ROOT/CLIP/C6523M01.XML",
+            "PRIVATE/M4ROOT/THMBNL/C6523T01.JPG"
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "uri": "./CLIP/C6523.MP4",
+          "type": "MP4",
+          "videoType": "AVC_1920_1080_HP@L42",
+          "audioType": "LPCM16",
+          "fps": "59.94p",
+          "dur": "1534",
+          "ch": "2",
+          "aspectRatio": "16:9",
+          "offset": "0",
+          "umid": "060A2B340101010501010D2313000000DFB44F596E774D88819C6F9EAA3B4DC1",
+          "status": "none"
+        }
+      ],
+      "listing_risks": [],
+      "playback_risks": [],
+      "repair_rebuild_risks": [],
+      "camera_listing": "NOT_DETERMINED",
+      "camera_playback": "NOT_DETERMINED"
+    },
+    {
+      "clip": "C6524",
+      "sources": [
+        "files",
+        "database",
+        "mediapro"
+      ],
+      "assets": [
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6524M01.XML",
+          "bytes": 1375,
+          "last_write_time_ns": 1794562028000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/CLIP/C6524.MP4",
+          "bytes": 19457503,
+          "last_write_time_ns": 1794562028000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        },
+        {
+          "path": "PRIVATE/M4ROOT/THMBNL/C6524T01.JPG",
+          "bytes": 417443,
+          "last_write_time_ns": 1794562028000000000,
+          "presence_basis": "SAVED_CAPTURE_NOT_CURRENT_CARD",
+          "captured_or_present": true,
+          "association": "filename_number_association_not_deletion_authority"
+        }
+      ],
+      "database_records": [
+        {
+          "index": 123,
+          "checksum_valid": true,
+          "flags": "0x14",
+          "content_type": 2,
+          "paths": [
+            "PRIVATE/M4ROOT/CLIP/C6524.MP4",
+            "PRIVATE/M4ROOT/CLIP/C6524M01.XML",
+            "PRIVATE/M4ROOT/THMBNL/C6524T01.JPG"
+          ]
+        }
+      ],
+      "materials": [
+        {
+          "uri": "./CLIP/C6524.MP4",
+          "type": "MP4",
+          "videoType": "AVC_1920_1080_HP@L42",
+          "audioType": "LPCM16",
+          "fps": "59.94p",
+          "dur": "1534",
+          "ch": "2",
+          "aspectRatio": "16:9",
+          "offset": "0",
+          "umid": "060A2B340101010501010D2313000000E1061E4056E14786A4010905C75397C3",
+          "status": "none"
+        }
+      ],
+      "listing_risks": [],
+      "playback_risks": [],
+      "repair_rebuild_risks": [],
+      "camera_listing": "NOT_DETERMINED",
+      "camera_playback": "NOT_DETERMINED"
+    }
+  ],
+  "global_diagnostics": [],
+  "unassigned_media": [],
+  "card_writes": false,
+  "validation_policy": "UNION_WITH_WARNINGS_NEVER_HIDE_FAILED_ENTRIES",
+  "warnings_are_not_physical_camera_verdicts": true,
+  "fresh_pre_read_snapshot": null
+}

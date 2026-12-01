@@ -1,0 +1,447 @@
+{
+  "research": "0034",
+  "preceding_requested_commit": "fd22a67",
+  "offline_snapshot": "backup/snap_20261114T013129",
+  "fresh_card_snapshot_available": false,
+  "card_drive_F_unavailable_at_start": true,
+  "card_access": false,
+  "real_card_writes": false,
+  "real_card_files_deleted": [],
+  "firmware_sha256": "1a7a8007828810f948eb4fb95b9a269176355553a69977f6d8f2ae59516f5532",
+  "checks": {
+    "original_delete_and_controls_pass": true,
+    "three_post_delete_plans_pass": true,
+    "local_resource_and_catalog_exercise_pass": true,
+    "all_24_assembly_exports_match_original_firmware": true,
+    "all_four_critical_symbols_exported_completely": true,
+    "full_regression_completed": true,
+    "no_real_card_writes": true
+  },
+  "passed": true,
+  "enumerated_candidates": 58,
+  "rebuild_risk_candidates": [
+    "C6522"
+  ],
+  "original_delete_positive_cases": 8,
+  "original_delete_shared_array_sequence": 4,
+  "original_delete_negative_controls": 3,
+  "offline_plans": [
+    {
+      "plan": "output/delete-0034-C0010-v2/delete-plan.json",
+      "clip": "C0010",
+      "phase": "OFFLINE_PREPARED_NOT_APPLIED",
+      "checks": {
+        "entire_database_equals_original_delete": true,
+        "original_deletion_executable_bytes_unchanged": true,
+        "only_target_movie_removed": true,
+        "all_remaining_original_conversions_and_nested_readers_succeed": true,
+        "original_mediapro_load_succeeds": true,
+        "remaining_profile_and_database_movie_sets_match": true,
+        "all_remaining_original_profile_queries_succeed": true,
+        "profile_original_executable_bytes_unchanged": true
+      },
+      "passed": true,
+      "resource_candidates": [
+        "PRIVATE/M4ROOT/CLIP/C0010.MP4",
+        "PRIVATE/M4ROOT/CLIP/C0010M01.XML",
+        "PRIVATE/M4ROOT/THMBNL/C0010T01.JPG"
+      ],
+      "remaining_original_conversions": 57,
+      "remaining_original_profile_materials": 57,
+      "catalog_hashes": {
+        "database_before": "8bfbbd805d20db23974d5c103ba335dca979c4fb0c790311c3756c3e5ff7f14f",
+        "database_after": "2d80bd469de8f68b3f77045f8dd2f6905b144aa64884aaa81add0c74f782f58e",
+        "mediapro_before": "bae2366459a97ee9f7f64698432a1997ab4a0cc219163c76abde85599958cb95",
+        "mediapro_after": "61a12d5739bcb91141cccb517552bbe815d3d1c6083ec2b095464abe54573e2e"
+      },
+      "real_card_writes": false
+    },
+    {
+      "plan": "output/delete-0034-C6352-proxy/delete-plan.json",
+      "clip": "C6352",
+      "phase": "OFFLINE_PREPARED_NOT_APPLIED",
+      "checks": {
+        "entire_database_equals_original_delete": true,
+        "original_deletion_executable_bytes_unchanged": true,
+        "only_target_movie_removed": true,
+        "all_remaining_original_conversions_and_nested_readers_succeed": true,
+        "original_mediapro_load_succeeds": true,
+        "remaining_profile_and_database_movie_sets_match": true,
+        "all_remaining_original_profile_queries_succeed": true,
+        "profile_original_executable_bytes_unchanged": true
+      },
+      "passed": true,
+      "resource_candidates": [
+        "PRIVATE/M4ROOT/CLIP/C6352.MP4",
+        "PRIVATE/M4ROOT/CLIP/C6352M01.XML",
+        "PRIVATE/M4ROOT/SUB/C6352S03.MP4",
+        "PRIVATE/M4ROOT/THMBNL/C6352T01.JPG"
+      ],
+      "remaining_original_conversions": 57,
+      "remaining_original_profile_materials": 57,
+      "catalog_hashes": {
+        "database_before": "8bfbbd805d20db23974d5c103ba335dca979c4fb0c790311c3756c3e5ff7f14f",
+        "database_after": "a3403b1a547e82cfcd0b89d7d98604c4f61c5776de687b2db5c9b5db0ae37d21",
+        "mediapro_before": "bae2366459a97ee9f7f64698432a1997ab4a0cc219163c76abde85599958cb95",
+        "mediapro_after": "9d623684467efdc978176a313f371dbb60fa686b0d1f8dc8e19122b152480ace"
+      },
+      "real_card_writes": false
+    },
+    {
+      "plan": "output/delete-0034-C6522/delete-plan.json",
+      "clip": "C6522",
+      "phase": "OFFLINE_PREPARED_NOT_APPLIED",
+      "checks": {
+        "entire_database_equals_original_delete": true,
+        "original_deletion_executable_bytes_unchanged": true,
+        "only_target_movie_removed": true,
+        "all_remaining_original_conversions_and_nested_readers_succeed": true,
+        "original_mediapro_load_succeeds": true,
+        "remaining_profile_and_database_movie_sets_match": true,
+        "all_remaining_original_profile_queries_succeed": true,
+        "profile_original_executable_bytes_unchanged": true
+      },
+      "passed": true,
+      "resource_candidates": [
+        "PRIVATE/M4ROOT/CLIP/C6522.MP4",
+        "PRIVATE/M4ROOT/CLIP/C6522M01.XML",
+        "PRIVATE/M4ROOT/THMBNL/C6522T01.JPG"
+      ],
+      "remaining_original_conversions": 57,
+      "remaining_original_profile_materials": 57,
+      "catalog_hashes": {
+        "database_before": "8bfbbd805d20db23974d5c103ba335dca979c4fb0c790311c3756c3e5ff7f14f",
+        "database_after": "6f734ca64f6839130d34d1697765b49f1de7d1f5592328c01989f4910653a9ae",
+        "mediapro_before": "bae2366459a97ee9f7f64698432a1997ab4a0cc219163c76abde85599958cb95",
+        "mediapro_after": "1f57d0fa13d82488545ca71f474faa46ff3394434d26ce9e3f5134ac16ec6a76"
+      },
+      "real_card_writes": false
+    }
+  ],
+  "local_sandbox_exercise": {
+    "local_sandbox_only": true,
+    "card_access": false,
+    "real_card_writes": false,
+    "snapshot": "C:\\Users\\HeMu\\Desktop\\XAVC_Write\\backup\\snap_20261114T013129",
+    "plan_sha256": "cc956c2dc4f72832f14bdefc831b6a507a4f175ae1da12d7cb0092c85350eb24",
+    "source_assets": {
+      "PRIVATE/M4ROOT/CLIP/C0010.MP4": {
+        "path": "C:\\Users\\HeMu\\Desktop\\XAVC_Write\\output\\mux-0032-29\\A\\C0010.MP4",
+        "sha256": "5c30633d67fafab81af53c366df9d7194b558ac7a866933505862c3dc032bff5"
+      },
+      "PRIVATE/M4ROOT/CLIP/C0010M01.XML": {
+        "path": "C:\\Users\\HeMu\\Desktop\\XAVC_Write\\output\\mux-0032-29\\A\\C0010M01.XML",
+        "sha256": "52ce07efe08d6931b37782d183e7ef1a0d6db1791dcce0ad28dda6c26fe96d8f"
+      },
+      "PRIVATE/M4ROOT/THMBNL/C0010T01.JPG": {
+        "path": "C:\\Users\\HeMu\\Desktop\\XAVC_Write\\output\\mux-0032-29\\A\\C0010T01.JPG",
+        "sha256": "b6026eb9129c33119cc90c921c27559ab1ac5dbf70e3484cafe5e1dcce539f1c"
+      }
+    },
+    "operations": [
+      {
+        "operation": "unlink_private_sandbox_file",
+        "path": "PRIVATE/M4ROOT/CLIP/C0010.MP4"
+      },
+      {
+        "operation": "unlink_private_sandbox_file",
+        "path": "PRIVATE/M4ROOT/CLIP/C0010M01.XML"
+      },
+      {
+        "operation": "unlink_private_sandbox_file",
+        "path": "PRIVATE/M4ROOT/THMBNL/C0010T01.JPG"
+      },
+      {
+        "operation": "write_private_sandbox_catalog",
+        "path": "PRIVATE/DATABASE/DATABASE.BIN"
+      },
+      {
+        "operation": "write_private_sandbox_catalog",
+        "path": "PRIVATE/M4ROOT/MEDIAPRO.XML"
+      }
+    ],
+    "scope": "Metadata plus selected-media copy, not a complete card mirror or camera test",
+    "checks": {
+      "only_declared_files_removed": true,
+      "no_files_added": true,
+      "only_two_catalogs_changed": true,
+      "all_original_package_assets_unchanged": true
+    },
+    "passed": true,
+    "removed_files": [
+      "PRIVATE/M4ROOT/CLIP/C0010.MP4",
+      "PRIVATE/M4ROOT/CLIP/C0010M01.XML",
+      "PRIVATE/M4ROOT/THMBNL/C0010T01.JPG"
+    ],
+    "changed_files": [
+      "PRIVATE/DATABASE/DATABASE.BIN",
+      "PRIVATE/M4ROOT/MEDIAPRO.XML"
+    ]
+  },
+  "static_assembly_checks": [
+    {
+      "path": "analysis/deletion-0034/static/00194dd8_FUN_00194dd8.asm",
+      "elf_vma": "0x94dd8",
+      "instruction_count": 24,
+      "all_instruction_bytes_match_firmware": true,
+      "critical_core": false,
+      "complete_core_symbol_size_matches": null
+    },
+    {
+      "path": "analysis/deletion-0034/static/001aa364_FUN_001aa364.asm",
+      "elf_vma": "0xaa364",
+      "instruction_count": 37,
+      "all_instruction_bytes_match_firmware": true,
+      "critical_core": false,
+      "complete_core_symbol_size_matches": null
+    },
+    {
+      "path": "analysis/deletion-0034/static/001aa3f8_FUN_001aa3f8.asm",
+      "elf_vma": "0xaa3f8",
+      "instruction_count": 74,
+      "all_instruction_bytes_match_firmware": true,
+      "critical_core": false,
+      "complete_core_symbol_size_matches": null
+    },
+    {
+      "path": "analysis/deletion-0034/static/001ac06c_FUN_001ac06c.asm",
+      "elf_vma": "0xac06c",
+      "instruction_count": 38,
+      "all_instruction_bytes_match_firmware": true,
+      "critical_core": false,
+      "complete_core_symbol_size_matches": null
+    },
+    {
+      "path": "analysis/deletion-0034/static/001ac758_Delete.asm",
+      "elf_vma": "0xac758",
+      "instruction_count": 92,
+      "all_instruction_bytes_match_firmware": true,
+      "critical_core": false,
+      "complete_core_symbol_size_matches": null
+    },
+    {
+      "path": "analysis/deletion-0034/static/001ae1ac_FUN_001ae1ac.asm",
+      "elf_vma": "0xae1ac",
+      "instruction_count": 117,
+      "all_instruction_bytes_match_firmware": true,
+      "critical_core": false,
+      "complete_core_symbol_size_matches": null
+    },
+    {
+      "path": "analysis/deletion-0034/static/001ae380_DeleteMediaProfileClip.asm",
+      "elf_vma": "0xae380",
+      "instruction_count": 26,
+      "all_instruction_bytes_match_firmware": true,
+      "critical_core": false,
+      "complete_core_symbol_size_matches": null
+    },
+    {
+      "path": "analysis/deletion-0034/static/001b0740_FUN_001b0740.asm",
+      "elf_vma": "0xb0740",
+      "instruction_count": 62,
+      "all_instruction_bytes_match_firmware": true,
+      "critical_core": false,
+      "complete_core_symbol_size_matches": null
+    },
+    {
+      "path": "analysis/deletion-0034/static/001b076c_DeleteStill.asm",
+      "elf_vma": "0xb076c",
+      "instruction_count": 248,
+      "all_instruction_bytes_match_firmware": true,
+      "critical_core": false,
+      "complete_core_symbol_size_matches": null
+    },
+    {
+      "path": "analysis/deletion-0034/static/001b0b4c_DeleteMovie.asm",
+      "elf_vma": "0xb0b4c",
+      "instruction_count": 207,
+      "all_instruction_bytes_match_firmware": true,
+      "critical_core": true,
+      "complete_core_symbol_size_matches": true
+    },
+    {
+      "path": "analysis/deletion-0034/static/00224594_FUN_00224594.asm",
+      "elf_vma": "0x124594",
+      "instruction_count": 118,
+      "all_instruction_bytes_match_firmware": true,
+      "critical_core": false,
+      "complete_core_symbol_size_matches": null
+    },
+    {
+      "path": "analysis/deletion-0034/static/002269dc_FUN_002269dc.asm",
+      "elf_vma": "0x1269dc",
+      "instruction_count": 47,
+      "all_instruction_bytes_match_firmware": true,
+      "critical_core": false,
+      "complete_core_symbol_size_matches": null
+    },
+    {
+      "path": "analysis/deletion-0034/static/00226a98_FUN_00226a98.asm",
+      "elf_vma": "0x126a98",
+      "instruction_count": 57,
+      "all_instruction_bytes_match_firmware": true,
+      "critical_core": false,
+      "complete_core_symbol_size_matches": null
+    },
+    {
+      "path": "analysis/deletion-0034/static/00281260_FUN_00281260.asm",
+      "elf_vma": "0x181260",
+      "instruction_count": 74,
+      "all_instruction_bytes_match_firmware": true,
+      "critical_core": false,
+      "complete_core_symbol_size_matches": null
+    },
+    {
+      "path": "analysis/deletion-0034/static/00281388_FUN_00281388.asm",
+      "elf_vma": "0x181388",
+      "instruction_count": 27,
+      "all_instruction_bytes_match_firmware": true,
+      "critical_core": false,
+      "complete_core_symbol_size_matches": null
+    },
+    {
+      "path": "analysis/deletion-0034/static/0028223c_FUN_0028223c.asm",
+      "elf_vma": "0x18223c",
+      "instruction_count": 64,
+      "all_instruction_bytes_match_firmware": true,
+      "critical_core": false,
+      "complete_core_symbol_size_matches": null
+    },
+    {
+      "path": "analysis/deletion-0034/static/0028233c_FUN_0028233c.asm",
+      "elf_vma": "0x18233c",
+      "instruction_count": 61,
+      "all_instruction_bytes_match_firmware": true,
+      "critical_core": false,
+      "complete_core_symbol_size_matches": null
+    },
+    {
+      "path": "analysis/deletion-0034/static/002872f0_FUN_002872f0.asm",
+      "elf_vma": "0x1872f0",
+      "instruction_count": 180,
+      "all_instruction_bytes_match_firmware": true,
+      "critical_core": false,
+      "complete_core_symbol_size_matches": null
+    },
+    {
+      "path": "analysis/deletion-0034/static/002875c0_FUN_002875c0.asm",
+      "elf_vma": "0x1875c0",
+      "instruction_count": 10,
+      "all_instruction_bytes_match_firmware": true,
+      "critical_core": false,
+      "complete_core_symbol_size_matches": null
+    },
+    {
+      "path": "analysis/deletion-0034/static/0028e55c_FUN_0028e55c.asm",
+      "elf_vma": "0x18e55c",
+      "instruction_count": 19,
+      "all_instruction_bytes_match_firmware": true,
+      "critical_core": false,
+      "complete_core_symbol_size_matches": null
+    },
+    {
+      "path": "analysis/deletion-0034/static/003896c0_FUN_003896c0.asm",
+      "elf_vma": "0x2896c0",
+      "instruction_count": 74,
+      "all_instruction_bytes_match_firmware": true,
+      "critical_core": false,
+      "complete_core_symbol_size_matches": null
+    },
+    {
+      "path": "analysis/deletion-0034/static/0038b7ec_DecrementContentNum.asm",
+      "elf_vma": "0x28b7ec",
+      "instruction_count": 21,
+      "all_instruction_bytes_match_firmware": true,
+      "critical_core": true,
+      "complete_core_symbol_size_matches": true
+    },
+    {
+      "path": "analysis/deletion-0034/static/00391718_DecrementArrayBinaryRecordRefCount.asm",
+      "elf_vma": "0x291718",
+      "instruction_count": 71,
+      "all_instruction_bytes_match_firmware": true,
+      "critical_core": true,
+      "complete_core_symbol_size_matches": true
+    },
+    {
+      "path": "analysis/deletion-0034/static/00391834_Delete.asm",
+      "elf_vma": "0x291834",
+      "instruction_count": 253,
+      "all_instruction_bytes_match_firmware": true,
+      "critical_core": true,
+      "complete_core_symbol_size_matches": true
+    }
+  ],
+  "static_export_hashes": {
+    "analysis/deletion-0034/static/00194dd8_FUN_00194dd8.asm": "192bd63d6a16d72c1576558d88268c794d1bfa5fce2c843a5befe5094e9c9a14",
+    "analysis/deletion-0034/static/00194dd8_FUN_00194dd8.c": "214968fe5c23952fa7b34831ba37f98df92e74464db5757f0c961af410ef38d9",
+    "analysis/deletion-0034/static/001aa364_FUN_001aa364.asm": "dfa38f3f212df60dc3898459fdeaa1cae7e8708b042cf6b353498319f281255f",
+    "analysis/deletion-0034/static/001aa364_FUN_001aa364.c": "4630b67c52c294148658d8d303d4e51470523fa61b1b994c86dab8b27ef70eeb",
+    "analysis/deletion-0034/static/001aa3f8_FUN_001aa3f8.asm": "fc7245e4ec4cbb0366fb41cbec11494a5f256aa15a483fae33deadb6c0721102",
+    "analysis/deletion-0034/static/001aa3f8_FUN_001aa3f8.c": "b3cde20e93810f157b54e363a5ec683268fbac64d2947a39c55a37ef2f10dc73",
+    "analysis/deletion-0034/static/001ac06c_FUN_001ac06c.asm": "09b11ea116c4c579dd3c5c77ab029593e8911b894c6b84ee6baf6e2d5e5509ea",
+    "analysis/deletion-0034/static/001ac06c_FUN_001ac06c.c": "dfc1341c19433edea007a44c09f6fcec6b9d386675e3ee24d78a485ba8249565",
+    "analysis/deletion-0034/static/001ac758_Delete.asm": "1bbf638227dce174a8319d8d5cf38408ec4667542ba1529cfab35a7e5fe075fb",
+    "analysis/deletion-0034/static/001ac758_Delete.c": "03d1a7a158a0ffbcaf759c09989556159a1880caab36b592628ab0b49b9128ab",
+    "analysis/deletion-0034/static/001ae1ac_FUN_001ae1ac.asm": "b457d68bffad81f1561a09def8e19f7973c566c503b33e08f5f7f157f4cc5f1d",
+    "analysis/deletion-0034/static/001ae1ac_FUN_001ae1ac.c": "f7bd7fd8c0a51525529176083f8edc9c09a833ef722c8ecaff55acbbd6bae2e8",
+    "analysis/deletion-0034/static/001ae380_DeleteMediaProfileClip.asm": "13bac64ea8111cda85c4ae2af5d721fd400ad8575688c546ffea52d5fb9b53a3",
+    "analysis/deletion-0034/static/001ae380_DeleteMediaProfileClip.c": "5e351d8e1404457fb58b044eb68cb15a11b73f29b531e803d734578e86fda58c",
+    "analysis/deletion-0034/static/001b0740_FUN_001b0740.asm": "3522138b8f7dd78a2229d97fe7f66e0ac5d1e9dfd56696aeb5a18aaaab4d00bb",
+    "analysis/deletion-0034/static/001b0740_FUN_001b0740.c": "9815541f8a37322870fe6409e960b1a00d186c3da330207cf9d3f0d0c646eb92",
+    "analysis/deletion-0034/static/001b076c_DeleteStill.asm": "2990cf4081216db6e1e3a53af31bfbbc9c1550010eeb66d0d5a959e9efd110b4",
+    "analysis/deletion-0034/static/001b076c_DeleteStill.c": "0fec7ea4e57392eae56a3b23fd7da516806f0ece3111beffc372ee395301820a",
+    "analysis/deletion-0034/static/001b0b4c_DeleteMovie.asm": "ff511dac4f302bdbb8462091d35097806f45589dff0351c664d6c994cdc747f8",
+    "analysis/deletion-0034/static/001b0b4c_DeleteMovie.c": "e774c1eace6324b13c116b224e8512ae4a305954ab11a02ae18cb647a47a1edc",
+    "analysis/deletion-0034/static/00224594_FUN_00224594.asm": "ae3f892e58a8501917e4cfd8be2f0e1c3b840984f3a2a107a51efe3a2a06fa14",
+    "analysis/deletion-0034/static/00224594_FUN_00224594.c": "973fe4a6775e45c938ff74b72c25354ff110da61664f6697bed82ddbe54c2437",
+    "analysis/deletion-0034/static/002269dc_FUN_002269dc.asm": "f68677b32acd13a051406587efc8f21e1699ceb5ccc099fa10e3650cb453a68d",
+    "analysis/deletion-0034/static/002269dc_FUN_002269dc.c": "33a4f695c00a0421b2f5f041316291fea15af0a9265ca40488c2211ed9bfcfad",
+    "analysis/deletion-0034/static/00226a98_FUN_00226a98.asm": "97a2d78f3669ed3a9acba02e8174e41a292a0b0b8b7a7de931fe18600e40e528",
+    "analysis/deletion-0034/static/00226a98_FUN_00226a98.c": "60e0c3ffc6542c4922abc507eadbcb1831ae11a1c852534be5572e48da524f21",
+    "analysis/deletion-0034/static/00281260_FUN_00281260.asm": "c7cfecd903d472ec95448cd0b4eff25fa8e345d3ffac3de7404c16f1a1f9fab7",
+    "analysis/deletion-0034/static/00281260_FUN_00281260.c": "02d76f307fb4092f26acf11b659927bc082798f47e7b0890b92cee22c77889f1",
+    "analysis/deletion-0034/static/00281388_FUN_00281388.asm": "4357f9d834ae621802a34343cc06a4a8a4f12bad5a6aefc31fcbb5b148f95737",
+    "analysis/deletion-0034/static/00281388_FUN_00281388.c": "f04d1851dda791525c4c82e928fa7ef871a9356bdc4c6d01d1c1683a7be8850f",
+    "analysis/deletion-0034/static/0028223c_FUN_0028223c.asm": "3b2ca4222878443847bb003918f2460741a3293cf07b4a3e0d559393f863d883",
+    "analysis/deletion-0034/static/0028223c_FUN_0028223c.c": "f67098544ed9ab810fc9fc43583d3a008513bb93530610f74418c473438e4e0f",
+    "analysis/deletion-0034/static/0028233c_FUN_0028233c.asm": "2c96e463a6def68eb832764fcc0336f6f87f2db2bd5d8cf6ba8a5f63997e1e5a",
+    "analysis/deletion-0034/static/0028233c_FUN_0028233c.c": "577f97183e5739d5c5e3804ab0d5239eaebc3374d7f3b7f16ca0f198b58fd320",
+    "analysis/deletion-0034/static/002872f0_FUN_002872f0.asm": "4aa57f1b492349f8a2825ae431ac80e8230fbc9b370c5d7620e7e8c6fdccccb8",
+    "analysis/deletion-0034/static/002872f0_FUN_002872f0.c": "cf783f8cd7a49edb70cf0ca7615c4a6788011d1c6b63684a668cac1ca937231e",
+    "analysis/deletion-0034/static/002875c0_FUN_002875c0.asm": "efd68405ec512f062b924bde8e6aea01af9c4d8d88d06cedf580213424bfe4f8",
+    "analysis/deletion-0034/static/002875c0_FUN_002875c0.c": "49e980a82c1dde84e105cedb4c48c6e0adf18b65432b1b9dae7208d48f412629",
+    "analysis/deletion-0034/static/0028e55c_FUN_0028e55c.asm": "1a73aa0782b06c0f1f1eac0e3a9e58ecca52fd790a8f4d30ab180bfe0fcd6ddf",
+    "analysis/deletion-0034/static/0028e55c_FUN_0028e55c.c": "597753b77cc9eeef2a6c41bd09799b3326d8bb5fd197ce9d772cc769de064a09",
+    "analysis/deletion-0034/static/003896c0_FUN_003896c0.asm": "d4222007d778d6a3a5a70c72b4e433f85b54d687b733b74718cf2ad6ec0bbdc2",
+    "analysis/deletion-0034/static/003896c0_FUN_003896c0.c": "b671d29bab02d4dd64501425e76b2d985fe6c1ca109271034a02420e2b28834a",
+    "analysis/deletion-0034/static/0038b7ec_DecrementContentNum.asm": "71e6de34d0686cbb652594f4aa854d31c149b350be3995c9493aeedb274e71cd",
+    "analysis/deletion-0034/static/0038b7ec_DecrementContentNum.c": "337cbdd17845071c29880dcd1c115ba799e3f7d48e00e8b7f3fbe17936518289",
+    "analysis/deletion-0034/static/00391718_DecrementArrayBinaryRecordRefCount.asm": "fc86c1d0ebc58b6054ada4cf6b8afee183ca5b5a481035fcf9a379cb676b9c57",
+    "analysis/deletion-0034/static/00391718_DecrementArrayBinaryRecordRefCount.c": "b97e0af3a192bfa511f570dddd0c56ba400b4820e637582739507601ee1d424d",
+    "analysis/deletion-0034/static/00391834_Delete.asm": "5abbd6b34327defca90dd27dce9eb22b6f7e61fbf9a6adaa9637f0a2619d8962",
+    "analysis/deletion-0034/static/00391834_Delete.c": "1db5121f2c46f5e71d59ceb523dd0c2b55a494cfa58804d207191f55c16cc8f2",
+    "analysis/deletion-0034/static/index.tsv": "85f80e93b10354d477ac714d22ad13d662edae68e739260546caac58c49f149e"
+  },
+  "regression": {
+    "tests": 335,
+    "seconds": 237.271,
+    "passed": true
+  },
+  "bound_reports_sha256": {
+    "analysis/0034-original-delete-v2.json": "607c3380bbddb3766ad0377435ffb808e0d801ffdf715b03cb29fc3e0812e8a7",
+    "analysis/0034-clip-inventory-v2.json": "203e38368dbf247f504289991c5a3f1bb43cbb4f9e43d7ad0706911e19ba28b4",
+    "output/delete-0034-sandbox-C0010/sandbox-audit.json": "67bec8120b6b18b7dec79aa3c09333d7ec6a4769210d01be3ef6ab0ea66f77af",
+    "output/delete-0034-C0010-v2/delete-plan.json": "cc956c2dc4f72832f14bdefc831b6a507a4f175ae1da12d7cb0092c85350eb24",
+    "output/delete-0034-C6352-proxy/delete-plan.json": "4b3cfd705ddbdf45afdb12076ba457ed0437fbf1ad1cb1c4068fe3d158ddee48",
+    "output/delete-0034-C6522/delete-plan.json": "6858a425163f03957b2f6f1e2602ebfe1de0de8b32d9240e463f3c2cd1762e0a",
+    "analysis/0034-regression.log": "9e368f0918bd334a92279d1f684b3293c0cb07a037dba1e557f72692da64b380"
+  },
+  "limits": [
+    "No complete firmware DeleteMovie queue/Fsys execution or real-camera deletion test",
+    "No live deletion apply entrypoint, no production interruption recovery",
+    "Enumeration diagnostics are not complete hardware admission predictions",
+    "Automatic orphan/duplicate/corrupt/grouped-take deletion remains unimplemented",
+    "Local sandbox is a partial copy, not a full-card media mirror"
+  ]
+}

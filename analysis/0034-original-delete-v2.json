@@ -1,0 +1,1839 @@
+{
+  "firmware_sha256": "1a7a8007828810f948eb4fb95b9a269176355553a69977f6d8f2ae59516f5532",
+  "snapshot": "C:\\Users\\HeMu\\Desktop\\XAVC_Write\\backup\\snap_20261114T013129",
+  "database_sha256": "8bfbbd805d20db23974d5c103ba335dca979c4fb0c790311c3756c3e5ff7f14f",
+  "entry_elf_vma": "0x291834",
+  "card_access": false,
+  "card_writes": false,
+  "clock": "2026-11-14T02:00:00+08:00",
+  "cases": [
+    {
+      "clip": "C0007",
+      "record": 66,
+      "identity_array_reference": 111,
+      "modified_or_cleared_record_indices": [
+        66,
+        111
+      ],
+      "deactivated_record_indices": [
+        66
+      ],
+      "shared_array_slot_cleared": false,
+      "path_and_video_supports_garbage_collected": false,
+      "allocation_cursors_changed": false,
+      "runtime_flush_and_events_modeled": false,
+      "return_u32": 0,
+      "original_executable_sections_unchanged": true,
+      "modeled_boundaries": [
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "osal_thread_id"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb21evtRecordChangedParamC1Ev",
+          "target": "0x28a4d4"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb22GetMediaIdFromUniqueIdEjPj",
+          "target": "0x28d6b4"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb26GetDriveLetterFromUniqueIdEjPc",
+          "target": "0x28d2d4"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN3mpr8msidconv25GetMediaIDFromDriveLetterEc",
+          "target": "0x28a520"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN3mpr8msidconv9GetSlotIDEj",
+          "target": "0x9ad68"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread10normalLock4lockEv"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread10normalLock6unlockEv"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread6rwLock6wrlockEv"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZNK4sidb15headerStructure12IsTrueBitmapEj",
+          "target": "0x28a8a4"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr4time6GetLTMEPN9DefStruct9LocalTimeE"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb33ConvDefStructLocalTime2SiDBUInt64ERKN9DefStruct9LocalTimeE",
+          "target": "0xaa87c"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+          "target": "0x28b45c"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb34DecrementArrayBinaryRecordRefCountEjPNS_13fileStructureEj",
+          "target": "0x291718"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+          "target": "0x28b45c"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN4sidb12SetFlushAreaEjj"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb19DecrementContentNumEjNS_19ContentTypeInternalE",
+          "target": "0x28b7ec"
+        },
+        {
+          "kind": "modeled_libc",
+          "symbol": "memset"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+          "target": "0x28b45c"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+          "target": "0x28b45c"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN4sidb18SetFlushAreaHeaderEj"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN4sidb12SetFlushAreaEjj"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread6rwLock6unlockEv"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread10normalLock4lockEv"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread10normalLock6unlockEv"
+        }
+      ],
+      "original_record_mutation_and_checksum_instructions_executed": true,
+      "host_model_entire_database_equals_original_delete": true,
+      "result_sha256": "56bc1dfe338eace0becdc44cda9e0189195b89dff3e3ea7af4fe44dcda992358"
+    },
+    {
+      "clip": "C0010",
+      "record": 130,
+      "identity_array_reference": 126,
+      "modified_or_cleared_record_indices": [
+        126,
+        130
+      ],
+      "deactivated_record_indices": [
+        130
+      ],
+      "shared_array_slot_cleared": false,
+      "path_and_video_supports_garbage_collected": false,
+      "allocation_cursors_changed": false,
+      "runtime_flush_and_events_modeled": false,
+      "return_u32": 0,
+      "original_executable_sections_unchanged": true,
+      "modeled_boundaries": [
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "osal_thread_id"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb21evtRecordChangedParamC1Ev",
+          "target": "0x28a4d4"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb22GetMediaIdFromUniqueIdEjPj",
+          "target": "0x28d6b4"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb26GetDriveLetterFromUniqueIdEjPc",
+          "target": "0x28d2d4"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN3mpr8msidconv25GetMediaIDFromDriveLetterEc",
+          "target": "0x28a520"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN3mpr8msidconv9GetSlotIDEj",
+          "target": "0x9ad68"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread10normalLock4lockEv"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread10normalLock6unlockEv"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread6rwLock6wrlockEv"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZNK4sidb15headerStructure12IsTrueBitmapEj",
+          "target": "0x28a8a4"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr4time6GetLTMEPN9DefStruct9LocalTimeE"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb33ConvDefStructLocalTime2SiDBUInt64ERKN9DefStruct9LocalTimeE",
+          "target": "0xaa87c"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+          "target": "0x28b45c"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb34DecrementArrayBinaryRecordRefCountEjPNS_13fileStructureEj",
+          "target": "0x291718"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+          "target": "0x28b45c"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN4sidb12SetFlushAreaEjj"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb19DecrementContentNumEjNS_19ContentTypeInternalE",
+          "target": "0x28b7ec"
+        },
+        {
+          "kind": "modeled_libc",
+          "symbol": "memset"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+          "target": "0x28b45c"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+          "target": "0x28b45c"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN4sidb18SetFlushAreaHeaderEj"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN4sidb12SetFlushAreaEjj"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread6rwLock6unlockEv"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread10normalLock4lockEv"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread10normalLock6unlockEv"
+        }
+      ],
+      "original_record_mutation_and_checksum_instructions_executed": true,
+      "host_model_entire_database_equals_original_delete": true,
+      "result_sha256": "9a3f0a04946d35e96cc0a06cbbc9d0c468d7851cce0b64f63d4e366918f6c094"
+    },
+    {
+      "clip": "C6519",
+      "record": 118,
+      "identity_array_reference": 114,
+      "modified_or_cleared_record_indices": [
+        114,
+        118
+      ],
+      "deactivated_record_indices": [
+        118
+      ],
+      "shared_array_slot_cleared": false,
+      "path_and_video_supports_garbage_collected": false,
+      "allocation_cursors_changed": false,
+      "runtime_flush_and_events_modeled": false,
+      "return_u32": 0,
+      "original_executable_sections_unchanged": true,
+      "modeled_boundaries": [
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "osal_thread_id"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb21evtRecordChangedParamC1Ev",
+          "target": "0x28a4d4"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb22GetMediaIdFromUniqueIdEjPj",
+          "target": "0x28d6b4"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb26GetDriveLetterFromUniqueIdEjPc",
+          "target": "0x28d2d4"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN3mpr8msidconv25GetMediaIDFromDriveLetterEc",
+          "target": "0x28a520"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN3mpr8msidconv9GetSlotIDEj",
+          "target": "0x9ad68"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread10normalLock4lockEv"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread10normalLock6unlockEv"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread6rwLock6wrlockEv"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZNK4sidb15headerStructure12IsTrueBitmapEj",
+          "target": "0x28a8a4"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr4time6GetLTMEPN9DefStruct9LocalTimeE"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb33ConvDefStructLocalTime2SiDBUInt64ERKN9DefStruct9LocalTimeE",
+          "target": "0xaa87c"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+          "target": "0x28b45c"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb34DecrementArrayBinaryRecordRefCountEjPNS_13fileStructureEj",
+          "target": "0x291718"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+          "target": "0x28b45c"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN4sidb12SetFlushAreaEjj"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb19DecrementContentNumEjNS_19ContentTypeInternalE",
+          "target": "0x28b7ec"
+        },
+        {
+          "kind": "modeled_libc",
+          "symbol": "memset"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+          "target": "0x28b45c"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+          "target": "0x28b45c"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN4sidb18SetFlushAreaHeaderEj"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN4sidb12SetFlushAreaEjj"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread6rwLock6unlockEv"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread10normalLock4lockEv"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread10normalLock6unlockEv"
+        }
+      ],
+      "original_record_mutation_and_checksum_instructions_executed": true,
+      "host_model_entire_database_equals_original_delete": true,
+      "result_sha256": "3b924cfdf1aec9991f5ad29f64fa09a1d1aaa8d61e412526a96be3424c645fe9"
+    },
+    {
+      "clip": "C6520",
+      "record": 127,
+      "identity_array_reference": 126,
+      "modified_or_cleared_record_indices": [
+        126,
+        127
+      ],
+      "deactivated_record_indices": [
+        127
+      ],
+      "shared_array_slot_cleared": false,
+      "path_and_video_supports_garbage_collected": false,
+      "allocation_cursors_changed": false,
+      "runtime_flush_and_events_modeled": false,
+      "return_u32": 0,
+      "original_executable_sections_unchanged": true,
+      "modeled_boundaries": [
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "osal_thread_id"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb21evtRecordChangedParamC1Ev",
+          "target": "0x28a4d4"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb22GetMediaIdFromUniqueIdEjPj",
+          "target": "0x28d6b4"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb26GetDriveLetterFromUniqueIdEjPc",
+          "target": "0x28d2d4"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN3mpr8msidconv25GetMediaIDFromDriveLetterEc",
+          "target": "0x28a520"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN3mpr8msidconv9GetSlotIDEj",
+          "target": "0x9ad68"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread10normalLock4lockEv"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread10normalLock6unlockEv"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread6rwLock6wrlockEv"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZNK4sidb15headerStructure12IsTrueBitmapEj",
+          "target": "0x28a8a4"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr4time6GetLTMEPN9DefStruct9LocalTimeE"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb33ConvDefStructLocalTime2SiDBUInt64ERKN9DefStruct9LocalTimeE",
+          "target": "0xaa87c"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+          "target": "0x28b45c"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb34DecrementArrayBinaryRecordRefCountEjPNS_13fileStructureEj",
+          "target": "0x291718"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+          "target": "0x28b45c"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN4sidb12SetFlushAreaEjj"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb19DecrementContentNumEjNS_19ContentTypeInternalE",
+          "target": "0x28b7ec"
+        },
+        {
+          "kind": "modeled_libc",
+          "symbol": "memset"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+          "target": "0x28b45c"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+          "target": "0x28b45c"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN4sidb18SetFlushAreaHeaderEj"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN4sidb12SetFlushAreaEjj"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread6rwLock6unlockEv"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread10normalLock4lockEv"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread10normalLock6unlockEv"
+        }
+      ],
+      "original_record_mutation_and_checksum_instructions_executed": true,
+      "host_model_entire_database_equals_original_delete": true,
+      "result_sha256": "e08f2dddb2a706a3817ca522234739e49d597b016708c7f76f9f2337f2c17d7f"
+    },
+    {
+      "clip": "C6521",
+      "record": 128,
+      "identity_array_reference": 126,
+      "modified_or_cleared_record_indices": [
+        126,
+        128
+      ],
+      "deactivated_record_indices": [
+        128
+      ],
+      "shared_array_slot_cleared": false,
+      "path_and_video_supports_garbage_collected": false,
+      "allocation_cursors_changed": false,
+      "runtime_flush_and_events_modeled": false,
+      "return_u32": 0,
+      "original_executable_sections_unchanged": true,
+      "modeled_boundaries": [
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "osal_thread_id"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb21evtRecordChangedParamC1Ev",
+          "target": "0x28a4d4"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb22GetMediaIdFromUniqueIdEjPj",
+          "target": "0x28d6b4"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb26GetDriveLetterFromUniqueIdEjPc",
+          "target": "0x28d2d4"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN3mpr8msidconv25GetMediaIDFromDriveLetterEc",
+          "target": "0x28a520"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN3mpr8msidconv9GetSlotIDEj",
+          "target": "0x9ad68"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread10normalLock4lockEv"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread10normalLock6unlockEv"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread6rwLock6wrlockEv"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZNK4sidb15headerStructure12IsTrueBitmapEj",
+          "target": "0x28a8a4"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr4time6GetLTMEPN9DefStruct9LocalTimeE"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb33ConvDefStructLocalTime2SiDBUInt64ERKN9DefStruct9LocalTimeE",
+          "target": "0xaa87c"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+          "target": "0x28b45c"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb34DecrementArrayBinaryRecordRefCountEjPNS_13fileStructureEj",
+          "target": "0x291718"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+          "target": "0x28b45c"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN4sidb12SetFlushAreaEjj"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb19DecrementContentNumEjNS_19ContentTypeInternalE",
+          "target": "0x28b7ec"
+        },
+        {
+          "kind": "modeled_libc",
+          "symbol": "memset"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+          "target": "0x28b45c"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+          "target": "0x28b45c"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN4sidb18SetFlushAreaHeaderEj"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN4sidb12SetFlushAreaEjj"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread6rwLock6unlockEv"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread10normalLock4lockEv"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread10normalLock6unlockEv"
+        }
+      ],
+      "original_record_mutation_and_checksum_instructions_executed": true,
+      "host_model_entire_database_equals_original_delete": true,
+      "result_sha256": "210c736cebbf006bbefed8bccd0c2f077ce7ee5fc46ea0d3ad7b9d91e2fd5540"
+    },
+    {
+      "clip": "C6522",
+      "record": 132,
+      "identity_array_reference": 0,
+      "modified_or_cleared_record_indices": [
+        132
+      ],
+      "deactivated_record_indices": [
+        132
+      ],
+      "shared_array_slot_cleared": false,
+      "path_and_video_supports_garbage_collected": false,
+      "allocation_cursors_changed": false,
+      "runtime_flush_and_events_modeled": false,
+      "return_u32": 0,
+      "original_executable_sections_unchanged": true,
+      "modeled_boundaries": [
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "osal_thread_id"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb21evtRecordChangedParamC1Ev",
+          "target": "0x28a4d4"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb22GetMediaIdFromUniqueIdEjPj",
+          "target": "0x28d6b4"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb26GetDriveLetterFromUniqueIdEjPc",
+          "target": "0x28d2d4"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN3mpr8msidconv25GetMediaIDFromDriveLetterEc",
+          "target": "0x28a520"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN3mpr8msidconv9GetSlotIDEj",
+          "target": "0x9ad68"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread10normalLock4lockEv"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread10normalLock6unlockEv"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread6rwLock6wrlockEv"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZNK4sidb15headerStructure12IsTrueBitmapEj",
+          "target": "0x28a8a4"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr4time6GetLTMEPN9DefStruct9LocalTimeE"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb33ConvDefStructLocalTime2SiDBUInt64ERKN9DefStruct9LocalTimeE",
+          "target": "0xaa87c"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+          "target": "0x28b45c"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb19DecrementContentNumEjNS_19ContentTypeInternalE",
+          "target": "0x28b7ec"
+        },
+        {
+          "kind": "modeled_libc",
+          "symbol": "memset"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+          "target": "0x28b45c"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+          "target": "0x28b45c"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN4sidb18SetFlushAreaHeaderEj"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN4sidb12SetFlushAreaEjj"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread6rwLock6unlockEv"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread10normalLock4lockEv"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread10normalLock6unlockEv"
+        }
+      ],
+      "original_record_mutation_and_checksum_instructions_executed": true,
+      "host_model_entire_database_equals_original_delete": true,
+      "result_sha256": "7c8af2721cb87eade707bb3be4294bf229dba5f98b772a7b927fe5f656ed217b"
+    },
+    {
+      "clip": "C6523",
+      "record": 122,
+      "identity_array_reference": 114,
+      "modified_or_cleared_record_indices": [
+        114,
+        122
+      ],
+      "deactivated_record_indices": [
+        122
+      ],
+      "shared_array_slot_cleared": false,
+      "path_and_video_supports_garbage_collected": false,
+      "allocation_cursors_changed": false,
+      "runtime_flush_and_events_modeled": false,
+      "return_u32": 0,
+      "original_executable_sections_unchanged": true,
+      "modeled_boundaries": [
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "osal_thread_id"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb21evtRecordChangedParamC1Ev",
+          "target": "0x28a4d4"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb22GetMediaIdFromUniqueIdEjPj",
+          "target": "0x28d6b4"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb26GetDriveLetterFromUniqueIdEjPc",
+          "target": "0x28d2d4"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN3mpr8msidconv25GetMediaIDFromDriveLetterEc",
+          "target": "0x28a520"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN3mpr8msidconv9GetSlotIDEj",
+          "target": "0x9ad68"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread10normalLock4lockEv"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread10normalLock6unlockEv"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread6rwLock6wrlockEv"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZNK4sidb15headerStructure12IsTrueBitmapEj",
+          "target": "0x28a8a4"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr4time6GetLTMEPN9DefStruct9LocalTimeE"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb33ConvDefStructLocalTime2SiDBUInt64ERKN9DefStruct9LocalTimeE",
+          "target": "0xaa87c"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+          "target": "0x28b45c"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb34DecrementArrayBinaryRecordRefCountEjPNS_13fileStructureEj",
+          "target": "0x291718"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+          "target": "0x28b45c"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN4sidb12SetFlushAreaEjj"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb19DecrementContentNumEjNS_19ContentTypeInternalE",
+          "target": "0x28b7ec"
+        },
+        {
+          "kind": "modeled_libc",
+          "symbol": "memset"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+          "target": "0x28b45c"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+          "target": "0x28b45c"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN4sidb18SetFlushAreaHeaderEj"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN4sidb12SetFlushAreaEjj"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread6rwLock6unlockEv"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread10normalLock4lockEv"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread10normalLock6unlockEv"
+        }
+      ],
+      "original_record_mutation_and_checksum_instructions_executed": true,
+      "host_model_entire_database_equals_original_delete": true,
+      "result_sha256": "ca8a9e55a38677fdbc0af119ddee4ff5a40b3338a17bec9254ce256bbc6a932e"
+    },
+    {
+      "clip": "C6524",
+      "record": 123,
+      "identity_array_reference": 126,
+      "modified_or_cleared_record_indices": [
+        123,
+        126
+      ],
+      "deactivated_record_indices": [
+        123
+      ],
+      "shared_array_slot_cleared": false,
+      "path_and_video_supports_garbage_collected": false,
+      "allocation_cursors_changed": false,
+      "runtime_flush_and_events_modeled": false,
+      "return_u32": 0,
+      "original_executable_sections_unchanged": true,
+      "modeled_boundaries": [
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "osal_thread_id"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb21evtRecordChangedParamC1Ev",
+          "target": "0x28a4d4"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb22GetMediaIdFromUniqueIdEjPj",
+          "target": "0x28d6b4"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb26GetDriveLetterFromUniqueIdEjPc",
+          "target": "0x28d2d4"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN3mpr8msidconv25GetMediaIDFromDriveLetterEc",
+          "target": "0x28a520"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN3mpr8msidconv9GetSlotIDEj",
+          "target": "0x9ad68"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread10normalLock4lockEv"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread10normalLock6unlockEv"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread6rwLock6wrlockEv"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZNK4sidb15headerStructure12IsTrueBitmapEj",
+          "target": "0x28a8a4"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr4time6GetLTMEPN9DefStruct9LocalTimeE"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb33ConvDefStructLocalTime2SiDBUInt64ERKN9DefStruct9LocalTimeE",
+          "target": "0xaa87c"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+          "target": "0x28b45c"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb34DecrementArrayBinaryRecordRefCountEjPNS_13fileStructureEj",
+          "target": "0x291718"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+          "target": "0x28b45c"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN4sidb12SetFlushAreaEjj"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb19DecrementContentNumEjNS_19ContentTypeInternalE",
+          "target": "0x28b7ec"
+        },
+        {
+          "kind": "modeled_libc",
+          "symbol": "memset"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+          "target": "0x28b45c"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+          "target": "0x28b45c"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN4sidb18SetFlushAreaHeaderEj"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN4sidb12SetFlushAreaEjj"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread6rwLock6unlockEv"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread10normalLock4lockEv"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread10normalLock6unlockEv"
+        }
+      ],
+      "original_record_mutation_and_checksum_instructions_executed": true,
+      "host_model_entire_database_equals_original_delete": true,
+      "result_sha256": "b5bc0058315cfc321ba1162590d8daa3ed6b710917dc6ff44b06a0f12e654727"
+    }
+  ],
+  "shared_array_sequence": [
+    {
+      "clip": "C6524",
+      "record": 123,
+      "identity_array_reference": 126,
+      "modified_or_cleared_record_indices": [
+        123,
+        126
+      ],
+      "deactivated_record_indices": [
+        123
+      ],
+      "shared_array_slot_cleared": false,
+      "path_and_video_supports_garbage_collected": false,
+      "allocation_cursors_changed": false,
+      "runtime_flush_and_events_modeled": false,
+      "return_u32": 0,
+      "original_executable_sections_unchanged": true,
+      "modeled_boundaries": [
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "osal_thread_id"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb21evtRecordChangedParamC1Ev",
+          "target": "0x28a4d4"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb22GetMediaIdFromUniqueIdEjPj",
+          "target": "0x28d6b4"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb26GetDriveLetterFromUniqueIdEjPc",
+          "target": "0x28d2d4"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN3mpr8msidconv25GetMediaIDFromDriveLetterEc",
+          "target": "0x28a520"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN3mpr8msidconv9GetSlotIDEj",
+          "target": "0x9ad68"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread10normalLock4lockEv"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread10normalLock6unlockEv"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread6rwLock6wrlockEv"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZNK4sidb15headerStructure12IsTrueBitmapEj",
+          "target": "0x28a8a4"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr4time6GetLTMEPN9DefStruct9LocalTimeE"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb33ConvDefStructLocalTime2SiDBUInt64ERKN9DefStruct9LocalTimeE",
+          "target": "0xaa87c"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+          "target": "0x28b45c"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb34DecrementArrayBinaryRecordRefCountEjPNS_13fileStructureEj",
+          "target": "0x291718"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+          "target": "0x28b45c"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN4sidb12SetFlushAreaEjj"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb19DecrementContentNumEjNS_19ContentTypeInternalE",
+          "target": "0x28b7ec"
+        },
+        {
+          "kind": "modeled_libc",
+          "symbol": "memset"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+          "target": "0x28b45c"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+          "target": "0x28b45c"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN4sidb18SetFlushAreaHeaderEj"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN4sidb12SetFlushAreaEjj"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread6rwLock6unlockEv"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread10normalLock4lockEv"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread10normalLock6unlockEv"
+        }
+      ],
+      "original_record_mutation_and_checksum_instructions_executed": true,
+      "host_model_entire_database_equals_original_delete": true
+    },
+    {
+      "clip": "C6520",
+      "record": 127,
+      "identity_array_reference": 126,
+      "modified_or_cleared_record_indices": [
+        126,
+        127
+      ],
+      "deactivated_record_indices": [
+        127
+      ],
+      "shared_array_slot_cleared": false,
+      "path_and_video_supports_garbage_collected": false,
+      "allocation_cursors_changed": false,
+      "runtime_flush_and_events_modeled": false,
+      "return_u32": 0,
+      "original_executable_sections_unchanged": true,
+      "modeled_boundaries": [
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "osal_thread_id"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb21evtRecordChangedParamC1Ev",
+          "target": "0x28a4d4"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb22GetMediaIdFromUniqueIdEjPj",
+          "target": "0x28d6b4"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb26GetDriveLetterFromUniqueIdEjPc",
+          "target": "0x28d2d4"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN3mpr8msidconv25GetMediaIDFromDriveLetterEc",
+          "target": "0x28a520"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN3mpr8msidconv9GetSlotIDEj",
+          "target": "0x9ad68"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread10normalLock4lockEv"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread10normalLock6unlockEv"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread6rwLock6wrlockEv"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZNK4sidb15headerStructure12IsTrueBitmapEj",
+          "target": "0x28a8a4"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr4time6GetLTMEPN9DefStruct9LocalTimeE"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb33ConvDefStructLocalTime2SiDBUInt64ERKN9DefStruct9LocalTimeE",
+          "target": "0xaa87c"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+          "target": "0x28b45c"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb34DecrementArrayBinaryRecordRefCountEjPNS_13fileStructureEj",
+          "target": "0x291718"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+          "target": "0x28b45c"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN4sidb12SetFlushAreaEjj"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb19DecrementContentNumEjNS_19ContentTypeInternalE",
+          "target": "0x28b7ec"
+        },
+        {
+          "kind": "modeled_libc",
+          "symbol": "memset"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+          "target": "0x28b45c"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+          "target": "0x28b45c"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN4sidb18SetFlushAreaHeaderEj"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN4sidb12SetFlushAreaEjj"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread6rwLock6unlockEv"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread10normalLock4lockEv"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread10normalLock6unlockEv"
+        }
+      ],
+      "original_record_mutation_and_checksum_instructions_executed": true,
+      "host_model_entire_database_equals_original_delete": true
+    },
+    {
+      "clip": "C6521",
+      "record": 128,
+      "identity_array_reference": 126,
+      "modified_or_cleared_record_indices": [
+        126,
+        128
+      ],
+      "deactivated_record_indices": [
+        128
+      ],
+      "shared_array_slot_cleared": false,
+      "path_and_video_supports_garbage_collected": false,
+      "allocation_cursors_changed": false,
+      "runtime_flush_and_events_modeled": false,
+      "return_u32": 0,
+      "original_executable_sections_unchanged": true,
+      "modeled_boundaries": [
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "osal_thread_id"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb21evtRecordChangedParamC1Ev",
+          "target": "0x28a4d4"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb22GetMediaIdFromUniqueIdEjPj",
+          "target": "0x28d6b4"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb26GetDriveLetterFromUniqueIdEjPc",
+          "target": "0x28d2d4"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN3mpr8msidconv25GetMediaIDFromDriveLetterEc",
+          "target": "0x28a520"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN3mpr8msidconv9GetSlotIDEj",
+          "target": "0x9ad68"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread10normalLock4lockEv"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread10normalLock6unlockEv"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread6rwLock6wrlockEv"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZNK4sidb15headerStructure12IsTrueBitmapEj",
+          "target": "0x28a8a4"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr4time6GetLTMEPN9DefStruct9LocalTimeE"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb33ConvDefStructLocalTime2SiDBUInt64ERKN9DefStruct9LocalTimeE",
+          "target": "0xaa87c"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+          "target": "0x28b45c"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb34DecrementArrayBinaryRecordRefCountEjPNS_13fileStructureEj",
+          "target": "0x291718"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+          "target": "0x28b45c"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN4sidb12SetFlushAreaEjj"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb19DecrementContentNumEjNS_19ContentTypeInternalE",
+          "target": "0x28b7ec"
+        },
+        {
+          "kind": "modeled_libc",
+          "symbol": "memset"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+          "target": "0x28b45c"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+          "target": "0x28b45c"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN4sidb18SetFlushAreaHeaderEj"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN4sidb12SetFlushAreaEjj"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread6rwLock6unlockEv"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread10normalLock4lockEv"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread10normalLock6unlockEv"
+        }
+      ],
+      "original_record_mutation_and_checksum_instructions_executed": true,
+      "host_model_entire_database_equals_original_delete": true
+    },
+    {
+      "clip": "C0010",
+      "record": 130,
+      "identity_array_reference": 126,
+      "modified_or_cleared_record_indices": [
+        126,
+        130
+      ],
+      "deactivated_record_indices": [
+        126,
+        130
+      ],
+      "shared_array_slot_cleared": false,
+      "path_and_video_supports_garbage_collected": false,
+      "allocation_cursors_changed": false,
+      "runtime_flush_and_events_modeled": false,
+      "return_u32": 0,
+      "original_executable_sections_unchanged": true,
+      "modeled_boundaries": [
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "osal_thread_id"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb21evtRecordChangedParamC1Ev",
+          "target": "0x28a4d4"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb22GetMediaIdFromUniqueIdEjPj",
+          "target": "0x28d6b4"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb26GetDriveLetterFromUniqueIdEjPc",
+          "target": "0x28d2d4"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN3mpr8msidconv25GetMediaIDFromDriveLetterEc",
+          "target": "0x28a520"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN3mpr8msidconv9GetSlotIDEj",
+          "target": "0x9ad68"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread10normalLock4lockEv"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread10normalLock6unlockEv"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread6rwLock6wrlockEv"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZNK4sidb15headerStructure12IsTrueBitmapEj",
+          "target": "0x28a8a4"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr4time6GetLTMEPN9DefStruct9LocalTimeE"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb33ConvDefStructLocalTime2SiDBUInt64ERKN9DefStruct9LocalTimeE",
+          "target": "0xaa87c"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+          "target": "0x28b45c"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb34DecrementArrayBinaryRecordRefCountEjPNS_13fileStructureEj",
+          "target": "0x291718"
+        },
+        {
+          "kind": "modeled_libc",
+          "symbol": "memset"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+          "target": "0x28b45c"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+          "target": "0x28b45c"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+          "target": "0x28b45c"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN4sidb12SetFlushAreaEjj"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb19DecrementContentNumEjNS_19ContentTypeInternalE",
+          "target": "0x28b7ec"
+        },
+        {
+          "kind": "modeled_libc",
+          "symbol": "memset"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+          "target": "0x28b45c"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+          "target": "0x28b45c"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN4sidb18SetFlushAreaHeaderEj"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN4sidb12SetFlushAreaEjj"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread6rwLock6unlockEv"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread10normalLock4lockEv"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread10normalLock6unlockEv"
+        }
+      ],
+      "original_record_mutation_and_checksum_instructions_executed": true,
+      "host_model_entire_database_equals_original_delete": true
+    }
+  ],
+  "negative_controls": [
+    {
+      "case": "already_deleted",
+      "return_u32": 1027,
+      "original_executable_sections_unchanged": true,
+      "modeled_boundaries": [
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "osal_thread_id"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb21evtRecordChangedParamC1Ev",
+          "target": "0x28a4d4"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb22GetMediaIdFromUniqueIdEjPj",
+          "target": "0x28d6b4"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb26GetDriveLetterFromUniqueIdEjPc",
+          "target": "0x28d2d4"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN3mpr8msidconv25GetMediaIDFromDriveLetterEc",
+          "target": "0x28a520"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN3mpr8msidconv9GetSlotIDEj",
+          "target": "0x9ad68"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread10normalLock4lockEv"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread10normalLock6unlockEv"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread6rwLock6wrlockEv"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZNK4sidb15headerStructure12IsTrueBitmapEj",
+          "target": "0x28a8a4"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread6rwLock6unlockEv"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread10normalLock4lockEv"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread10normalLock6unlockEv"
+        }
+      ],
+      "original_record_mutation_and_checksum_instructions_executed": true,
+      "expected_status": 1027,
+      "entire_database_unchanged": true
+    },
+    {
+      "case": "write_protected_runtime",
+      "return_u32": 1032,
+      "original_executable_sections_unchanged": true,
+      "modeled_boundaries": [
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "osal_thread_id"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb21evtRecordChangedParamC1Ev",
+          "target": "0x28a4d4"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb22GetMediaIdFromUniqueIdEjPj",
+          "target": "0x28d6b4"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb26GetDriveLetterFromUniqueIdEjPc",
+          "target": "0x28d2d4"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN3mpr8msidconv25GetMediaIDFromDriveLetterEc",
+          "target": "0x28a520"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN3mpr8msidconv9GetSlotIDEj",
+          "target": "0x9ad68"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread10normalLock4lockEv"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread10normalLock6unlockEv"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread6rwLock6wrlockEv"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread6rwLock6unlockEv"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread10normalLock4lockEv"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread10normalLock6unlockEv"
+        }
+      ],
+      "original_record_mutation_and_checksum_instructions_executed": true,
+      "expected_status": 1032,
+      "entire_database_unchanged": true
+    },
+    {
+      "case": "not_loaded_runtime",
+      "return_u32": 1033,
+      "original_executable_sections_unchanged": true,
+      "modeled_boundaries": [
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "osal_thread_id"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb21evtRecordChangedParamC1Ev",
+          "target": "0x28a4d4"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb22GetMediaIdFromUniqueIdEjPj",
+          "target": "0x28d6b4"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN4sidb26GetDriveLetterFromUniqueIdEjPc",
+          "target": "0x28d2d4"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN3mpr8msidconv25GetMediaIDFromDriveLetterEc",
+          "target": "0x28a520"
+        },
+        {
+          "kind": "original_internal_plt",
+          "symbol": "_ZN3mpr8msidconv9GetSlotIDEj",
+          "target": "0x9ad68"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread10normalLock4lockEv"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread10normalLock6unlockEv"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread6rwLock6wrlockEv"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread6rwLock6unlockEv"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread10normalLock4lockEv"
+        },
+        {
+          "kind": "modeled_runtime_only",
+          "symbol": "_ZN3mpr6thread10normalLock6unlockEv"
+        }
+      ],
+      "original_record_mutation_and_checksum_instructions_executed": true,
+      "expected_status": 1033,
+      "entire_database_unchanged": true
+    }
+  ],
+  "passed": true,
+  "scope": "Original persisted database mutation only; runtime locks/clock/dirty queues modeled, no filesystem removal or physical camera validation"
+}

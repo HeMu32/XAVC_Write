@@ -1,0 +1,63 @@
+[0.009s][warning][cds] Archived non-system classes are disabled because the java.system.class.loader property is specified (value = "ghidra.GhidraClassLoader"). To use archived non-system classes, this property must not be set
+INFO  Using log config file: jar:file:/E:/Program%20Files/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: C:\Users\HeMu\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\application.log (LoggingInitialization)  
+INFO  Loading user preferences: C:\Users\HeMu\AppData\Roaming\ghidra\ghidra_12.1.4_PUBLIC\preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (856 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: SHA1PRNG (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (DefaultTrustManagerFactory)  
+INFO  Starting cache cleanup: C:\Users\HeMu\AppData\Local\ghidra\fscache2 (FileCacheMaintenanceDaemon)  
+INFO  Finished cache cleanup, estimated storage used: 0 (FileCacheMaintenanceDaemon)  
+INFO  Headless startup complete (1953 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 60 extension points (20 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    E:\Program Files\ghidra_12.1.4_PUBLIC\Ghidra\Features\Base\ghidra_scripts
+    E:\Program Files\ghidra_12.1.4_PUBLIC\Ghidra\Features\VersionTracking\ghidra_scripts
+    E:\Program Files\ghidra_12.1.4_PUBLIC\Ghidra\Features\FileFormats\ghidra_scripts
+    E:\Program Files\ghidra_12.1.4_PUBLIC\Ghidra\Features\BytePatterns\ghidra_scripts
+    E:\Program Files\ghidra_12.1.4_PUBLIC\Ghidra\Features\GnuDemangler\ghidra_scripts
+    E:\Program Files\ghidra_12.1.4_PUBLIC\Ghidra\Features\SystemEmulation\ghidra_scripts
+    E:\Program Files\ghidra_12.1.4_PUBLIC\Ghidra\Processors\Atmel\ghidra_scripts
+    E:\Program Files\ghidra_12.1.4_PUBLIC\Ghidra\Features\MicrosoftCodeAnalyzer\ghidra_scripts
+    C:\Users\HeMu\Desktop\XAVC_Write\tools
+    E:\Program Files\ghidra_12.1.4_PUBLIC\Ghidra\Debug\Debugger-rmi-trace\ghidra_scripts
+    E:\Program Files\ghidra_12.1.4_PUBLIC\Ghidra\Features\DecompilerDependent\ghidra_scripts
+    E:\Program Files\ghidra_12.1.4_PUBLIC\Ghidra\Features\PyGhidra\ghidra_scripts
+    E:\Program Files\ghidra_12.1.4_PUBLIC\Ghidra\Features\BSim\ghidra_scripts
+    E:\Program Files\ghidra_12.1.4_PUBLIC\Ghidra\Features\Decompiler\ghidra_scripts
+    E:\Program Files\ghidra_12.1.4_PUBLIC\Ghidra\Features\PDB\ghidra_scripts
+    E:\Program Files\ghidra_12.1.4_PUBLIC\Ghidra\Processors\JVM\ghidra_scripts
+    E:\Program Files\ghidra_12.1.4_PUBLIC\Ghidra\Features\FunctionID\ghidra_scripts
+    E:\Program Files\ghidra_12.1.4_PUBLIC\Ghidra\Processors\PIC\ghidra_scripts
+    E:\Program Files\ghidra_12.1.4_PUBLIC\Ghidra\Features\SwiftDemangler\ghidra_scripts
+    E:\Program Files\ghidra_12.1.4_PUBLIC\Ghidra\Processors\8051\ghidra_scripts
+    E:\Program Files\ghidra_12.1.4_PUBLIC\Ghidra\Features\WildcardAssembler\ghidra_scripts
+    E:\Program Files\ghidra_12.1.4_PUBLIC\Ghidra\Debug\Debugger\ghidra_scripts
+    E:\Program Files\ghidra_12.1.4_PUBLIC\Ghidra\Processors\DATA\ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: C:\Users\HeMu\Desktop\XAVC_Write\analysis\ghidra\mpr (HeadlessAnalyzer)  
+INFO  Opening project: C:\Users\HeMu\Desktop\XAVC_Write\analysis\ghidra\mpr (HeadlessProject)  
+INFO  REPORT: Processing read-only project file: /libmpr.so (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: FocusXavc.java 'C:\Users\HeMu\Desktop\XAVC_Write\analysis\decompile-mpr' '^$'  (HeadlessAnalyzer)  
+INFO  SCRIPT: C:\Users\HeMu\Desktop\XAVC_Write\tools\FocusXavc.java (HeadlessAnalyzer)  
+INFO  FocusXavc.java> EXPORTED COUNT 0 (GhidraScript)  
+INFO  REPORT: Execute script: TraceSdDeleteLifecycle.java  (HeadlessAnalyzer)  
+INFO  SCRIPT: C:\Users\HeMu\Desktop\XAVC_Write\tools\TraceSdDeleteLifecycle.java (HeadlessAnalyzer)  
+INFO  TraceSdDeleteLifecycle.java> SD_LIFECYCLE_EXPORT 001ac624 mpr::EditEnqueue (GhidraScript)  
+INFO  TraceSdDeleteLifecycle.java> SD_LIFECYCLE_EXPORT 001ac758 mpr::Delete (GhidraScript)  
+INFO  TraceSdDeleteLifecycle.java> SD_LIFECYCLE_EXPORT 001acd98 mpr::Edit (GhidraScript)  
+INFO  TraceSdDeleteLifecycle.java> SD_LIFECYCLE_EXPORT 001b4120 mpr::EditMovie (GhidraScript)  
+INFO  TraceSdDeleteLifecycle.java> SD_LIFECYCLE_EXPORT 001b1f8c mpr::EditStill (GhidraScript)  
+INFO  TraceSdDeleteLifecycle.java> SD_LIFECYCLE_EXPORT 001b0b4c mpr::DeleteMovie (GhidraScript)  
+INFO  TraceSdDeleteLifecycle.java> SD_LIFECYCLE_EXPORT 001aa594 mpr::SidbFlush (GhidraScript)  
+INFO  TraceSdDeleteLifecycle.java> SD_LIFECYCLE_EXPORT 00390bc4 sidb::SetHeaderParam<unsigned_long> (GhidraScript)  
+INFO  TraceSdDeleteLifecycle.java> SD_LIFECYCLE_EXPORT 003a8760 sidb::GetRootSet (GhidraScript)  
+INFO  TraceSdDeleteLifecycle.java> SD_LIFECYCLE_EXPORT 00394924 sidb::GetValue<sidb::ForDateViewValue> (GhidraScript)  
+INFO  TraceSdDeleteLifecycle.java> SD_LIFECYCLE_EXPORT 00395070 sidb::InsertUniqueIdBasedOnValue<sidb::ForDateViewValue> (GhidraScript)  
+INFO  TraceSdDeleteLifecycle.java> SD_LIFECYCLE_EXPORT 003949fc sidb::FindPosFromSortedSet<sidb::ForDateViewValue> (GhidraScript)  
+INFO  TraceSdDeleteLifecycle.java> SD_LIFECYCLE_EXPORT 0038a9a4 sidb::ForDateViewValue::operator< (GhidraScript)  
+INFO  TraceSdDeleteLifecycle.java> SD_LIFECYCLE_EXPORT 0038f550 sidb::Select (GhidraScript)  
+INFO  TraceSdDeleteLifecycle.java> SD_LIFECYCLE_EXPORT 001aa87c sidb::ConvDefStructLocalTime2SiDBUInt64 (GhidraScript)  
+INFO  TraceSdDeleteLifecycle.java> SD_LIFECYCLE_EXPORT_COUNT 15 (GhidraScript)  

@@ -1,0 +1,6728 @@
+{
+  "firmware_sha256": "1a7a8007828810f948eb4fb95b9a269176355553a69977f6d8f2ae59516f5532",
+  "before": "C:\\Users\\HeMu\\Desktop\\XAVC_Write\\backup\\snap_20261114T162158",
+  "after": "C:\\Users\\HeMu\\Desktop\\XAVC_Write\\backup\\snap_20261114T164015",
+  "snapshot_integrity": [
+    {
+      "snapshot": "C:\\Users\\HeMu\\Desktop\\XAVC_Write\\backup\\snap_20261114T162158",
+      "metadata_files_checked": 78,
+      "errors": [],
+      "passed": true
+    },
+    {
+      "snapshot": "C:\\Users\\HeMu\\Desktop\\XAVC_Write\\backup\\snap_20261114T164015",
+      "metadata_files_checked": 72,
+      "errors": [],
+      "passed": true
+    }
+  ],
+  "card_access": false,
+  "card_writes": false,
+  "scope": "Original ordinary-delete date postlude plus original sidb deletion. Not full mpr worker/queue/filesystem/flush execution or a physical trace.",
+  "supplied_final_deletion_clock": "2026-11-14T16:39:03.654000+08:00",
+  "actual_order_not_known_replay_order": [
+    "C6352",
+    "C6511",
+    "C6514",
+    "C6517",
+    "C6519",
+    "C6522"
+  ],
+  "runtime_onmem_flags_not_recovered_from_camera": true,
+  "steps": [
+    {
+      "clip": "C6352",
+      "original_delete": {
+        "return_u32": 0,
+        "original_executable_sections_unchanged": true,
+        "modeled_boundaries": [
+          {
+            "kind": "modeled_runtime_only",
+            "symbol": "osal_thread_id"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN4sidb21evtRecordChangedParamC1Ev",
+            "target": "0x28a4d4"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN4sidb22GetMediaIdFromUniqueIdEjPj",
+            "target": "0x28d6b4"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN4sidb26GetDriveLetterFromUniqueIdEjPc",
+            "target": "0x28d2d4"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN3mpr8msidconv25GetMediaIDFromDriveLetterEc",
+            "target": "0x28a520"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN3mpr8msidconv9GetSlotIDEj",
+            "target": "0x9ad68"
+          },
+          {
+            "kind": "modeled_runtime_only",
+            "symbol": "_ZN3mpr6thread10normalLock4lockEv"
+          },
+          {
+            "kind": "modeled_runtime_only",
+            "symbol": "_ZN3mpr6thread10normalLock6unlockEv"
+          },
+          {
+            "kind": "modeled_runtime_only",
+            "symbol": "_ZN3mpr6thread6rwLock6wrlockEv"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZNK4sidb15headerStructure12IsTrueBitmapEj",
+            "target": "0x28a8a4"
+          },
+          {
+            "kind": "modeled_runtime_only",
+            "symbol": "_ZN3mpr4time6GetLTMEPN9DefStruct9LocalTimeE"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN4sidb33ConvDefStructLocalTime2SiDBUInt64ERKN9DefStruct9LocalTimeE",
+            "target": "0xaa87c"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+            "target": "0x28b45c"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN4sidb34DecrementArrayBinaryRecordRefCountEjPNS_13fileStructureEj",
+            "target": "0x291718"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+            "target": "0x28b45c"
+          },
+          {
+            "kind": "modeled_runtime_only",
+            "symbol": "_ZN4sidb12SetFlushAreaEjj"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN4sidb19DecrementContentNumEjNS_19ContentTypeInternalE",
+            "target": "0x28b7ec"
+          },
+          {
+            "kind": "modeled_libc",
+            "symbol": "memset"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+            "target": "0x28b45c"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+            "target": "0x28b45c"
+          },
+          {
+            "kind": "modeled_runtime_only",
+            "symbol": "_ZN4sidb18SetFlushAreaHeaderEj"
+          },
+          {
+            "kind": "modeled_runtime_only",
+            "symbol": "_ZN4sidb12SetFlushAreaEjj"
+          },
+          {
+            "kind": "modeled_runtime_only",
+            "symbol": "_ZN3mpr6thread6rwLock6unlockEv"
+          },
+          {
+            "kind": "modeled_runtime_only",
+            "symbol": "_ZN3mpr6thread10normalLock4lockEv"
+          },
+          {
+            "kind": "modeled_runtime_only",
+            "symbol": "_ZN3mpr6thread10normalLock6unlockEv"
+          }
+        ],
+        "original_record_mutation_and_checksum_instructions_executed": true
+      },
+      "postlude": {
+        "entry_elf_vma": "0xad3a0",
+        "stop_elf_vma": "0xad414",
+        "ordered_remaining_content": [
+          {
+            "unique_id": "0x41020001",
+            "record": 1,
+            "content_type": 1,
+            "number": 1
+          },
+          {
+            "unique_id": "0x41020004",
+            "record": 4,
+            "content_type": 1,
+            "number": 2
+          },
+          {
+            "unique_id": "0x41020005",
+            "record": 5,
+            "content_type": 1,
+            "number": 3
+          },
+          {
+            "unique_id": "0x41020006",
+            "record": 6,
+            "content_type": 1,
+            "number": 4
+          },
+          {
+            "unique_id": "0x41020007",
+            "record": 7,
+            "content_type": 1,
+            "number": 5
+          },
+          {
+            "unique_id": "0x41020008",
+            "record": 8,
+            "content_type": 1,
+            "number": 6
+          },
+          {
+            "unique_id": "0x41020009",
+            "record": 9,
+            "content_type": 1,
+            "number": 7
+          },
+          {
+            "unique_id": "0x4102000a",
+            "record": 10,
+            "content_type": 1,
+            "number": 8
+          },
+          {
+            "unique_id": "0x4102000c",
+            "record": 12,
+            "content_type": 1,
+            "number": 9
+          },
+          {
+            "unique_id": "0x4102000d",
+            "record": 13,
+            "content_type": 1,
+            "number": 10
+          },
+          {
+            "unique_id": "0x4102000e",
+            "record": 14,
+            "content_type": 1,
+            "number": 11
+          },
+          {
+            "unique_id": "0x4102000f",
+            "record": 15,
+            "content_type": 1,
+            "number": 12
+          },
+          {
+            "unique_id": "0x41020010",
+            "record": 16,
+            "content_type": 1,
+            "number": 13
+          },
+          {
+            "unique_id": "0x41020011",
+            "record": 17,
+            "content_type": 1,
+            "number": 14
+          },
+          {
+            "unique_id": "0x41020012",
+            "record": 18,
+            "content_type": 1,
+            "number": 15
+          },
+          {
+            "unique_id": "0x41020013",
+            "record": 19,
+            "content_type": 1,
+            "number": 16
+          },
+          {
+            "unique_id": "0x41020014",
+            "record": 20,
+            "content_type": 1,
+            "number": 17
+          },
+          {
+            "unique_id": "0x41020015",
+            "record": 21,
+            "content_type": 1,
+            "number": 18
+          },
+          {
+            "unique_id": "0x41020016",
+            "record": 22,
+            "content_type": 1,
+            "number": 19
+          },
+          {
+            "unique_id": "0x41020022",
+            "record": 34,
+            "content_type": 2,
+            "number": 5852
+          },
+          {
+            "unique_id": "0x41020017",
+            "record": 23,
+            "content_type": 1,
+            "number": 20
+          },
+          {
+            "unique_id": "0x41020027",
+            "record": 39,
+            "content_type": 2,
+            "number": 5857
+          },
+          {
+            "unique_id": "0x41020026",
+            "record": 38,
+            "content_type": 2,
+            "number": 5856
+          },
+          {
+            "unique_id": "0x41020028",
+            "record": 40,
+            "content_type": 2,
+            "number": 5858
+          },
+          {
+            "unique_id": "0x41020029",
+            "record": 41,
+            "content_type": 2,
+            "number": 5859
+          },
+          {
+            "unique_id": "0x4102002a",
+            "record": 42,
+            "content_type": 2,
+            "number": 5860
+          },
+          {
+            "unique_id": "0x41020023",
+            "record": 35,
+            "content_type": 2,
+            "number": 5853
+          },
+          {
+            "unique_id": "0x41020024",
+            "record": 36,
+            "content_type": 2,
+            "number": 5854
+          },
+          {
+            "unique_id": "0x41020025",
+            "record": 37,
+            "content_type": 2,
+            "number": 5855
+          },
+          {
+            "unique_id": "0x41020021",
+            "record": 33,
+            "content_type": 2,
+            "number": 5850
+          },
+          {
+            "unique_id": "0x4102002e",
+            "record": 46,
+            "content_type": 2,
+            "number": 6347
+          },
+          {
+            "unique_id": "0x4102002f",
+            "record": 47,
+            "content_type": 2,
+            "number": 6348
+          },
+          {
+            "unique_id": "0x41020036",
+            "record": 54,
+            "content_type": 2,
+            "number": 6354
+          },
+          {
+            "unique_id": "0x41020037",
+            "record": 55,
+            "content_type": 2,
+            "number": 6355
+          },
+          {
+            "unique_id": "0x41020038",
+            "record": 56,
+            "content_type": 2,
+            "number": 6356
+          },
+          {
+            "unique_id": "0x41020039",
+            "record": 57,
+            "content_type": 2,
+            "number": 6357
+          },
+          {
+            "unique_id": "0x4102003a",
+            "record": 58,
+            "content_type": 2,
+            "number": 6358
+          },
+          {
+            "unique_id": "0x41020018",
+            "record": 24,
+            "content_type": 1,
+            "number": 1
+          },
+          {
+            "unique_id": "0x41020019",
+            "record": 25,
+            "content_type": 1,
+            "number": 2
+          },
+          {
+            "unique_id": "0x4102001a",
+            "record": 26,
+            "content_type": 1,
+            "number": 3
+          },
+          {
+            "unique_id": "0x4102001b",
+            "record": 27,
+            "content_type": 2,
+            "number": 1
+          },
+          {
+            "unique_id": "0x4102003c",
+            "record": 60,
+            "content_type": 2,
+            "number": 4
+          },
+          {
+            "unique_id": "0x4102003d",
+            "record": 61,
+            "content_type": 2,
+            "number": 6359
+          },
+          {
+            "unique_id": "0x41020040",
+            "record": 64,
+            "content_type": 2,
+            "number": 5
+          },
+          {
+            "unique_id": "0x41020042",
+            "record": 66,
+            "content_type": 2,
+            "number": 7
+          },
+          {
+            "unique_id": "0x4102002b",
+            "record": 43,
+            "content_type": 2,
+            "number": 5861
+          },
+          {
+            "unique_id": "0x4102002c",
+            "record": 44,
+            "content_type": 2,
+            "number": 5862
+          },
+          {
+            "unique_id": "0x41020043",
+            "record": 67,
+            "content_type": 2,
+            "number": 8
+          },
+          {
+            "unique_id": "0x41020046",
+            "record": 70,
+            "content_type": 2,
+            "number": 9
+          },
+          {
+            "unique_id": "0x41020049",
+            "record": 73,
+            "content_type": 2,
+            "number": 6499
+          },
+          {
+            "unique_id": "0x4102004b",
+            "record": 75,
+            "content_type": 2,
+            "number": 6500
+          },
+          {
+            "unique_id": "0x4102004c",
+            "record": 76,
+            "content_type": 2,
+            "number": 6501
+          },
+          {
+            "unique_id": "0x4102004e",
+            "record": 78,
+            "content_type": 2,
+            "number": 6502
+          },
+          {
+            "unique_id": "0x41020050",
+            "record": 80,
+            "content_type": 2,
+            "number": 6503
+          },
+          {
+            "unique_id": "0x41020052",
+            "record": 82,
+            "content_type": 2,
+            "number": 6504
+          },
+          {
+            "unique_id": "0x41020054",
+            "record": 84,
+            "content_type": 2,
+            "number": 6505
+          },
+          {
+            "unique_id": "0x41020056",
+            "record": 86,
+            "content_type": 2,
+            "number": 6506
+          },
+          {
+            "unique_id": "0x41020058",
+            "record": 88,
+            "content_type": 2,
+            "number": 6507
+          },
+          {
+            "unique_id": "0x41020059",
+            "record": 89,
+            "content_type": 2,
+            "number": 6508
+          },
+          {
+            "unique_id": "0x4102005a",
+            "record": 90,
+            "content_type": 2,
+            "number": 6509
+          },
+          {
+            "unique_id": "0x4102005b",
+            "record": 91,
+            "content_type": 2,
+            "number": 6510
+          },
+          {
+            "unique_id": "0x4102005d",
+            "record": 93,
+            "content_type": 2,
+            "number": 6512
+          },
+          {
+            "unique_id": "0x4102005e",
+            "record": 94,
+            "content_type": 2,
+            "number": 6513
+          },
+          {
+            "unique_id": "0x4102005f",
+            "record": 95,
+            "content_type": 2,
+            "number": 6514
+          },
+          {
+            "unique_id": "0x41020060",
+            "record": 96,
+            "content_type": 2,
+            "number": 6515
+          },
+          {
+            "unique_id": "0x4102005c",
+            "record": 92,
+            "content_type": 2,
+            "number": 6511
+          },
+          {
+            "unique_id": "0x41020061",
+            "record": 97,
+            "content_type": 2,
+            "number": 6517
+          },
+          {
+            "unique_id": "0x41020062",
+            "record": 98,
+            "content_type": 2,
+            "number": 6518
+          },
+          {
+            "unique_id": "0x41020076",
+            "record": 118,
+            "content_type": 2,
+            "number": 6519
+          },
+          {
+            "unique_id": "0x4102007f",
+            "record": 127,
+            "content_type": 2,
+            "number": 6520
+          },
+          {
+            "unique_id": "0x41020080",
+            "record": 128,
+            "content_type": 2,
+            "number": 6521
+          },
+          {
+            "unique_id": "0x4102007a",
+            "record": 122,
+            "content_type": 2,
+            "number": 6523
+          },
+          {
+            "unique_id": "0x4102007b",
+            "record": 123,
+            "content_type": 2,
+            "number": 6524
+          },
+          {
+            "unique_id": "0x41020084",
+            "record": 132,
+            "content_type": 2,
+            "number": 6522
+          },
+          {
+            "unique_id": "0x41020082",
+            "record": 130,
+            "content_type": 2,
+            "number": 10
+          },
+          {
+            "unique_id": "0x4102002d",
+            "record": 45,
+            "content_type": 2,
+            "number": 5865
+          },
+          {
+            "unique_id": "0x41020030",
+            "record": 48,
+            "content_type": 2,
+            "number": 6349
+          },
+          {
+            "unique_id": "0x41020031",
+            "record": 49,
+            "content_type": 2,
+            "number": 6350
+          },
+          {
+            "unique_id": "0x41020032",
+            "record": 50,
+            "content_type": 2,
+            "number": 6351
+          },
+          {
+            "unique_id": "0x41020035",
+            "record": 53,
+            "content_type": 2,
+            "number": 6353
+          }
+        ],
+        "selected_last": {
+          "unique_id": "0x41020035",
+          "record": 53,
+          "content_type": 2,
+          "number": 6353
+        },
+        "header_before": {
+          "raw": "0x707eb704d954a",
+          "year": 2026,
+          "month": 11,
+          "day": 14,
+          "hour": 1,
+          "minute": 13,
+          "second": 37,
+          "millisecond": 330,
+          "timezone_minutes": 480
+        },
+        "header_after": {
+          "raw": "0x667ec72fbdc00",
+          "year": 2026,
+          "month": 12,
+          "day": 14,
+          "hour": 11,
+          "minute": 59,
+          "second": 55,
+          "millisecond": 0,
+          "timezone_minutes": 180
+        },
+        "original_key_calls": [
+          {
+            "symbol": "_ZN4sidb10GetRootSetEjPjNS_13ROOT_SET_TYPEEbbbPNS_3setE",
+            "call_elf_vma": "0xad3c4",
+            "arguments": [
+              "0x1",
+              "0x20001000",
+              "0x1",
+              "0x0"
+            ]
+          },
+          {
+            "symbol": "_ZN4sidb6SelectEjjPNS_10recordInfoEb",
+            "call_elf_vma": "0xad3f8",
+            "arguments": [
+              "0xffffffff",
+              "0x41020035",
+              "0x3000a000",
+              "0x1"
+            ]
+          },
+          {
+            "symbol": "_ZN4sidb14SetHeaderParamImEEijNS_9HEADER_IDET_",
+            "call_elf_vma": "0xad410",
+            "arguments": [
+              "0x1",
+              "0x3",
+              "0x667ec72fbdc00",
+              "0x6600000000000"
+            ]
+          }
+        ],
+        "original_nested_reader_returns": [
+          {
+            "symbol": "_ZN4sidb21RestorateBinaryRecordEPKNS_13fileStructureEjPhjPj",
+            "entry_vma": "0x28e298",
+            "return_vma": "0x28ed78",
+            "arguments": [
+              "0x10000000",
+              "0x6b",
+              "0x3000ef58",
+              "0x28",
+              "0x3000ef50",
+              "0xc"
+            ],
+            "return_u32": 0
+          },
+          {
+            "symbol": "_ZN4sidb17RestorateFilePathEPKNS_13fileStructureEcjPcj",
+            "entry_vma": "0x28dcdc",
+            "return_vma": "0x28e05c",
+            "arguments": [
+              "0x10000000",
+              "0x41",
+              "0x1f",
+              "0x3000dee0",
+              "0x106",
+              "0x3000a00c"
+            ],
+            "return_u32": 0
+          },
+          {
+            "symbol": "_ZN4sidb17RestorateFilePathEPKNS_13fileStructureEcjPcj",
+            "entry_vma": "0x28dcdc",
+            "return_vma": "0x28e05c",
+            "arguments": [
+              "0x10000000",
+              "0x41",
+              "0x1e",
+              "0x3000dee0",
+              "0x106",
+              "0x3000a00c"
+            ],
+            "return_u32": 0
+          },
+          {
+            "symbol": "_ZN4sidb17RestorateFilePathEPKNS_13fileStructureEcjPcj",
+            "entry_vma": "0x28dcdc",
+            "return_vma": "0x28e05c",
+            "arguments": [
+              "0x10000000",
+              "0x41",
+              "0x1d",
+              "0x3000dee0",
+              "0x106",
+              "0x3000a00c"
+            ],
+            "return_u32": 0
+          },
+          {
+            "symbol": "_ZN4sidb26RestorateArrayBinaryRecordEPKNS_13fileStructureENS_16BinaryRecordTypeEjjPhj",
+            "entry_vma": "0x28e5ac",
+            "return_vma": "0x28f3b8",
+            "arguments": [
+              "0x10000000",
+              "0x2",
+              "0x68",
+              "0x1",
+              "0x3000a4f8",
+              "0x20"
+            ],
+            "return_u32": 0
+          }
+        ],
+        "original_executable_sections_unchanged": true,
+        "executed_original_entrypoints": [
+          {
+            "elf_vma": "0x99338",
+            "symbol": "_ZN4sidb10recordInfo5clearEv"
+          },
+          {
+            "elf_vma": "0xaa87c",
+            "symbol": "_ZN4sidb33ConvDefStructLocalTime2SiDBUInt64ERKN9DefStruct9LocalTimeE"
+          },
+          {
+            "elf_vma": "0x28a360",
+            "symbol": "_ZN4sidb33ConvSiDBUInt642DefStructLocalTimeEmaPN9DefStruct9LocalTimeE"
+          },
+          {
+            "elf_vma": "0x28a8a4",
+            "symbol": "_ZNK4sidb15headerStructure12IsTrueBitmapEj"
+          },
+          {
+            "elf_vma": "0x28a960",
+            "symbol": "_ZNK4sidb16ForDateViewValueeqERKS0_"
+          },
+          {
+            "elf_vma": "0x28a9a4",
+            "symbol": "_ZNK4sidb16ForDateViewValueltERKS0_"
+          },
+          {
+            "elf_vma": "0x28ab6c",
+            "symbol": "_ZN4sidb31ContentTypeInternal2ContentTypeENS_19ContentTypeInternalE"
+          },
+          {
+            "elf_vma": "0x28b144",
+            "symbol": "_ZN4sidb27sidb2defStruct_GopStructureENS_12GopStructureE"
+          },
+          {
+            "elf_vma": "0x28b164",
+            "symbol": "_ZN4sidb29sidb2defStruct_ColorPrimariesENS_14ColorPrimariesE"
+          },
+          {
+            "elf_vma": "0x28b1c4",
+            "symbol": "_ZN4sidb30sidb2defStruct_CodingEquationsENS_15CodingEquationsE"
+          },
+          {
+            "elf_vma": "0x28b21c",
+            "symbol": "_ZN4sidb25sidb2defStruct_AudioCodecENS_10AudioCodecE"
+          },
+          {
+            "elf_vma": "0x28b23c",
+            "symbol": "_ZN4sidb29sidb2defStruct_AudioBitLengthENS_14AudioBitLengthE"
+          },
+          {
+            "elf_vma": "0x28b25c",
+            "symbol": "_ZN4sidb32sidb2defStruct_AudioSamplingRateENS_17AudioSamplingRateE"
+          },
+          {
+            "elf_vma": "0x28b45c",
+            "symbol": "_ZN4sidb12CalcChecksumEPKhj"
+          },
+          {
+            "elf_vma": "0x28d2d4",
+            "symbol": "_ZN4sidb26GetDriveLetterFromUniqueIdEjPc"
+          },
+          {
+            "elf_vma": "0x28dcdc",
+            "symbol": "_ZN4sidb17RestorateFilePathEPKNS_13fileStructureEcjPcj"
+          },
+          {
+            "elf_vma": "0x28e298",
+            "symbol": "_ZN4sidb21RestorateBinaryRecordEPKNS_13fileStructureEjPhjPj"
+          },
+          {
+            "elf_vma": "0x28e5ac",
+            "symbol": "_ZN4sidb26RestorateArrayBinaryRecordEPKNS_13fileStructureENS_16BinaryRecordTypeEjjPhj"
+          },
+          {
+            "elf_vma": "0x28e698",
+            "symbol": "_ZN4sidb13RestorateUMIDEPhRKN9DefStruct9LocalTimeEPKhh"
+          },
+          {
+            "elf_vma": "0x28e754",
+            "symbol": "_ZN4sidb30ConvRecordStructure2RecordInfoEPKNS_13fileStructureEcjPKNS_15recordStructureEPNS_10recordInfoE"
+          },
+          {
+            "elf_vma": "0x28f550",
+            "symbol": "_ZN4sidb6SelectEjjPNS_10recordInfoEb"
+          },
+          {
+            "elf_vma": "0x290bc4",
+            "symbol": "_ZN4sidb14SetHeaderParamImEEijNS_9HEADER_IDET_"
+          },
+          {
+            "elf_vma": "0x294924",
+            "symbol": "_ZN4sidb8GetValueINS_16ForDateViewValueEEEijNS_6COL_IDEjPT_"
+          },
+          {
+            "elf_vma": "0x2949fc",
+            "symbol": "_ZN4sidb20FindPosFromSortedSetINS_16ForDateViewValueEEEiPNS_3setENS_6COL_IDET_bbPj"
+          },
+          {
+            "elf_vma": "0x295070",
+            "symbol": "_ZN4sidb26InsertUniqueIdBasedOnValueINS_16ForDateViewValueEEEvPNS_3setEjNS_6COL_IDEj"
+          },
+          {
+            "elf_vma": "0x2a8760",
+            "symbol": "_ZN4sidb10GetRootSetEjPjNS_13ROOT_SET_TYPEEbbbPNS_3setE"
+          }
+        ],
+        "modeled_boundaries": [
+          "_ZN3mpr6thread6rwLock6rdlockEv",
+          "_ZN3mpr6thread6rwLock6unlockEv",
+          "_ZN3mpr6thread6rwLock6wrlockEv",
+          "_ZN4sidb12EqualToMultiINS_19ContentTypeInternalEE12SetConditionEPS1_j",
+          "_ZN4sidb18SetFlushAreaHeaderEj",
+          "_ZN4sidb3set5clearEv",
+          "_ZN4sidb3set6insertEjj",
+          "_ZN4sidb3set9push_backEj",
+          "_ZN4sidb7refererD1Ev",
+          "_ZNK4sidb3set2atEj",
+          "_ZNK4sidb3set4sizeEv",
+          "_ZdlPv",
+          "_ZdlPvm",
+          "_Znwm",
+          "memcpy",
+          "osal_thread_id",
+          "pthread_mutex_init",
+          "pthread_mutexattr_init",
+          "pthread_mutexattr_settype",
+          "sidb_debug_logging_0x2896c0",
+          "snprintf",
+          "strncpy",
+          "strnlen",
+          "strstr"
+        ],
+        "guest_database_changed_ranges": [
+          {
+            "start": 32784,
+            "end_exclusive": 32791,
+            "before_hex": "4a954d70eb0707",
+            "after_hex": "00dcfb72ec6706"
+          },
+          {
+            "start": 49148,
+            "end_exclusive": 49152,
+            "before_hex": "0bf50f4e",
+            "after_hex": "c61bbb50"
+          }
+        ],
+        "modeled_set_storage_not_modeled_selection_or_comparator": true,
+        "runtime_onmem_flags_initialized_zero": true,
+        "header_8010_was_not_copied_from_observed_after_database": true
+      },
+      "database_sha256": "3a60b07744d5bb9f82d8f55c886c3e04036e33c5966dc4a4dc4003fb3a2fc5ed"
+    },
+    {
+      "clip": "C6511",
+      "original_delete": {
+        "return_u32": 0,
+        "original_executable_sections_unchanged": true,
+        "modeled_boundaries": [
+          {
+            "kind": "modeled_runtime_only",
+            "symbol": "osal_thread_id"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN4sidb21evtRecordChangedParamC1Ev",
+            "target": "0x28a4d4"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN4sidb22GetMediaIdFromUniqueIdEjPj",
+            "target": "0x28d6b4"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN4sidb26GetDriveLetterFromUniqueIdEjPc",
+            "target": "0x28d2d4"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN3mpr8msidconv25GetMediaIDFromDriveLetterEc",
+            "target": "0x28a520"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN3mpr8msidconv9GetSlotIDEj",
+            "target": "0x9ad68"
+          },
+          {
+            "kind": "modeled_runtime_only",
+            "symbol": "_ZN3mpr6thread10normalLock4lockEv"
+          },
+          {
+            "kind": "modeled_runtime_only",
+            "symbol": "_ZN3mpr6thread10normalLock6unlockEv"
+          },
+          {
+            "kind": "modeled_runtime_only",
+            "symbol": "_ZN3mpr6thread6rwLock6wrlockEv"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZNK4sidb15headerStructure12IsTrueBitmapEj",
+            "target": "0x28a8a4"
+          },
+          {
+            "kind": "modeled_runtime_only",
+            "symbol": "_ZN3mpr4time6GetLTMEPN9DefStruct9LocalTimeE"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN4sidb33ConvDefStructLocalTime2SiDBUInt64ERKN9DefStruct9LocalTimeE",
+            "target": "0xaa87c"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+            "target": "0x28b45c"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN4sidb34DecrementArrayBinaryRecordRefCountEjPNS_13fileStructureEj",
+            "target": "0x291718"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+            "target": "0x28b45c"
+          },
+          {
+            "kind": "modeled_runtime_only",
+            "symbol": "_ZN4sidb12SetFlushAreaEjj"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN4sidb19DecrementContentNumEjNS_19ContentTypeInternalE",
+            "target": "0x28b7ec"
+          },
+          {
+            "kind": "modeled_libc",
+            "symbol": "memset"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+            "target": "0x28b45c"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+            "target": "0x28b45c"
+          },
+          {
+            "kind": "modeled_runtime_only",
+            "symbol": "_ZN4sidb18SetFlushAreaHeaderEj"
+          },
+          {
+            "kind": "modeled_runtime_only",
+            "symbol": "_ZN4sidb12SetFlushAreaEjj"
+          },
+          {
+            "kind": "modeled_runtime_only",
+            "symbol": "_ZN3mpr6thread6rwLock6unlockEv"
+          },
+          {
+            "kind": "modeled_runtime_only",
+            "symbol": "_ZN3mpr6thread10normalLock4lockEv"
+          },
+          {
+            "kind": "modeled_runtime_only",
+            "symbol": "_ZN3mpr6thread10normalLock6unlockEv"
+          }
+        ],
+        "original_record_mutation_and_checksum_instructions_executed": true
+      },
+      "postlude": {
+        "entry_elf_vma": "0xad3a0",
+        "stop_elf_vma": "0xad414",
+        "ordered_remaining_content": [
+          {
+            "unique_id": "0x41020001",
+            "record": 1,
+            "content_type": 1,
+            "number": 1
+          },
+          {
+            "unique_id": "0x41020004",
+            "record": 4,
+            "content_type": 1,
+            "number": 2
+          },
+          {
+            "unique_id": "0x41020005",
+            "record": 5,
+            "content_type": 1,
+            "number": 3
+          },
+          {
+            "unique_id": "0x41020006",
+            "record": 6,
+            "content_type": 1,
+            "number": 4
+          },
+          {
+            "unique_id": "0x41020007",
+            "record": 7,
+            "content_type": 1,
+            "number": 5
+          },
+          {
+            "unique_id": "0x41020008",
+            "record": 8,
+            "content_type": 1,
+            "number": 6
+          },
+          {
+            "unique_id": "0x41020009",
+            "record": 9,
+            "content_type": 1,
+            "number": 7
+          },
+          {
+            "unique_id": "0x4102000a",
+            "record": 10,
+            "content_type": 1,
+            "number": 8
+          },
+          {
+            "unique_id": "0x4102000c",
+            "record": 12,
+            "content_type": 1,
+            "number": 9
+          },
+          {
+            "unique_id": "0x4102000d",
+            "record": 13,
+            "content_type": 1,
+            "number": 10
+          },
+          {
+            "unique_id": "0x4102000e",
+            "record": 14,
+            "content_type": 1,
+            "number": 11
+          },
+          {
+            "unique_id": "0x4102000f",
+            "record": 15,
+            "content_type": 1,
+            "number": 12
+          },
+          {
+            "unique_id": "0x41020010",
+            "record": 16,
+            "content_type": 1,
+            "number": 13
+          },
+          {
+            "unique_id": "0x41020011",
+            "record": 17,
+            "content_type": 1,
+            "number": 14
+          },
+          {
+            "unique_id": "0x41020012",
+            "record": 18,
+            "content_type": 1,
+            "number": 15
+          },
+          {
+            "unique_id": "0x41020013",
+            "record": 19,
+            "content_type": 1,
+            "number": 16
+          },
+          {
+            "unique_id": "0x41020014",
+            "record": 20,
+            "content_type": 1,
+            "number": 17
+          },
+          {
+            "unique_id": "0x41020015",
+            "record": 21,
+            "content_type": 1,
+            "number": 18
+          },
+          {
+            "unique_id": "0x41020016",
+            "record": 22,
+            "content_type": 1,
+            "number": 19
+          },
+          {
+            "unique_id": "0x41020022",
+            "record": 34,
+            "content_type": 2,
+            "number": 5852
+          },
+          {
+            "unique_id": "0x41020017",
+            "record": 23,
+            "content_type": 1,
+            "number": 20
+          },
+          {
+            "unique_id": "0x41020027",
+            "record": 39,
+            "content_type": 2,
+            "number": 5857
+          },
+          {
+            "unique_id": "0x41020026",
+            "record": 38,
+            "content_type": 2,
+            "number": 5856
+          },
+          {
+            "unique_id": "0x41020028",
+            "record": 40,
+            "content_type": 2,
+            "number": 5858
+          },
+          {
+            "unique_id": "0x41020029",
+            "record": 41,
+            "content_type": 2,
+            "number": 5859
+          },
+          {
+            "unique_id": "0x4102002a",
+            "record": 42,
+            "content_type": 2,
+            "number": 5860
+          },
+          {
+            "unique_id": "0x41020023",
+            "record": 35,
+            "content_type": 2,
+            "number": 5853
+          },
+          {
+            "unique_id": "0x41020024",
+            "record": 36,
+            "content_type": 2,
+            "number": 5854
+          },
+          {
+            "unique_id": "0x41020025",
+            "record": 37,
+            "content_type": 2,
+            "number": 5855
+          },
+          {
+            "unique_id": "0x41020021",
+            "record": 33,
+            "content_type": 2,
+            "number": 5850
+          },
+          {
+            "unique_id": "0x4102002e",
+            "record": 46,
+            "content_type": 2,
+            "number": 6347
+          },
+          {
+            "unique_id": "0x4102002f",
+            "record": 47,
+            "content_type": 2,
+            "number": 6348
+          },
+          {
+            "unique_id": "0x41020036",
+            "record": 54,
+            "content_type": 2,
+            "number": 6354
+          },
+          {
+            "unique_id": "0x41020037",
+            "record": 55,
+            "content_type": 2,
+            "number": 6355
+          },
+          {
+            "unique_id": "0x41020038",
+            "record": 56,
+            "content_type": 2,
+            "number": 6356
+          },
+          {
+            "unique_id": "0x41020039",
+            "record": 57,
+            "content_type": 2,
+            "number": 6357
+          },
+          {
+            "unique_id": "0x4102003a",
+            "record": 58,
+            "content_type": 2,
+            "number": 6358
+          },
+          {
+            "unique_id": "0x41020018",
+            "record": 24,
+            "content_type": 1,
+            "number": 1
+          },
+          {
+            "unique_id": "0x41020019",
+            "record": 25,
+            "content_type": 1,
+            "number": 2
+          },
+          {
+            "unique_id": "0x4102001a",
+            "record": 26,
+            "content_type": 1,
+            "number": 3
+          },
+          {
+            "unique_id": "0x4102001b",
+            "record": 27,
+            "content_type": 2,
+            "number": 1
+          },
+          {
+            "unique_id": "0x4102003c",
+            "record": 60,
+            "content_type": 2,
+            "number": 4
+          },
+          {
+            "unique_id": "0x4102003d",
+            "record": 61,
+            "content_type": 2,
+            "number": 6359
+          },
+          {
+            "unique_id": "0x41020040",
+            "record": 64,
+            "content_type": 2,
+            "number": 5
+          },
+          {
+            "unique_id": "0x41020042",
+            "record": 66,
+            "content_type": 2,
+            "number": 7
+          },
+          {
+            "unique_id": "0x4102002b",
+            "record": 43,
+            "content_type": 2,
+            "number": 5861
+          },
+          {
+            "unique_id": "0x4102002c",
+            "record": 44,
+            "content_type": 2,
+            "number": 5862
+          },
+          {
+            "unique_id": "0x41020043",
+            "record": 67,
+            "content_type": 2,
+            "number": 8
+          },
+          {
+            "unique_id": "0x41020046",
+            "record": 70,
+            "content_type": 2,
+            "number": 9
+          },
+          {
+            "unique_id": "0x41020049",
+            "record": 73,
+            "content_type": 2,
+            "number": 6499
+          },
+          {
+            "unique_id": "0x4102004b",
+            "record": 75,
+            "content_type": 2,
+            "number": 6500
+          },
+          {
+            "unique_id": "0x4102004c",
+            "record": 76,
+            "content_type": 2,
+            "number": 6501
+          },
+          {
+            "unique_id": "0x4102004e",
+            "record": 78,
+            "content_type": 2,
+            "number": 6502
+          },
+          {
+            "unique_id": "0x41020050",
+            "record": 80,
+            "content_type": 2,
+            "number": 6503
+          },
+          {
+            "unique_id": "0x41020052",
+            "record": 82,
+            "content_type": 2,
+            "number": 6504
+          },
+          {
+            "unique_id": "0x41020054",
+            "record": 84,
+            "content_type": 2,
+            "number": 6505
+          },
+          {
+            "unique_id": "0x41020056",
+            "record": 86,
+            "content_type": 2,
+            "number": 6506
+          },
+          {
+            "unique_id": "0x41020058",
+            "record": 88,
+            "content_type": 2,
+            "number": 6507
+          },
+          {
+            "unique_id": "0x41020059",
+            "record": 89,
+            "content_type": 2,
+            "number": 6508
+          },
+          {
+            "unique_id": "0x4102005a",
+            "record": 90,
+            "content_type": 2,
+            "number": 6509
+          },
+          {
+            "unique_id": "0x4102005b",
+            "record": 91,
+            "content_type": 2,
+            "number": 6510
+          },
+          {
+            "unique_id": "0x4102005d",
+            "record": 93,
+            "content_type": 2,
+            "number": 6512
+          },
+          {
+            "unique_id": "0x4102005e",
+            "record": 94,
+            "content_type": 2,
+            "number": 6513
+          },
+          {
+            "unique_id": "0x4102005f",
+            "record": 95,
+            "content_type": 2,
+            "number": 6514
+          },
+          {
+            "unique_id": "0x41020060",
+            "record": 96,
+            "content_type": 2,
+            "number": 6515
+          },
+          {
+            "unique_id": "0x41020061",
+            "record": 97,
+            "content_type": 2,
+            "number": 6517
+          },
+          {
+            "unique_id": "0x41020062",
+            "record": 98,
+            "content_type": 2,
+            "number": 6518
+          },
+          {
+            "unique_id": "0x41020076",
+            "record": 118,
+            "content_type": 2,
+            "number": 6519
+          },
+          {
+            "unique_id": "0x4102007f",
+            "record": 127,
+            "content_type": 2,
+            "number": 6520
+          },
+          {
+            "unique_id": "0x41020080",
+            "record": 128,
+            "content_type": 2,
+            "number": 6521
+          },
+          {
+            "unique_id": "0x4102007a",
+            "record": 122,
+            "content_type": 2,
+            "number": 6523
+          },
+          {
+            "unique_id": "0x4102007b",
+            "record": 123,
+            "content_type": 2,
+            "number": 6524
+          },
+          {
+            "unique_id": "0x41020084",
+            "record": 132,
+            "content_type": 2,
+            "number": 6522
+          },
+          {
+            "unique_id": "0x41020082",
+            "record": 130,
+            "content_type": 2,
+            "number": 10
+          },
+          {
+            "unique_id": "0x4102002d",
+            "record": 45,
+            "content_type": 2,
+            "number": 5865
+          },
+          {
+            "unique_id": "0x41020030",
+            "record": 48,
+            "content_type": 2,
+            "number": 6349
+          },
+          {
+            "unique_id": "0x41020031",
+            "record": 49,
+            "content_type": 2,
+            "number": 6350
+          },
+          {
+            "unique_id": "0x41020032",
+            "record": 50,
+            "content_type": 2,
+            "number": 6351
+          },
+          {
+            "unique_id": "0x41020035",
+            "record": 53,
+            "content_type": 2,
+            "number": 6353
+          }
+        ],
+        "selected_last": {
+          "unique_id": "0x41020035",
+          "record": 53,
+          "content_type": 2,
+          "number": 6353
+        },
+        "header_before": {
+          "raw": "0x667ec72fbdc00",
+          "year": 2026,
+          "month": 12,
+          "day": 14,
+          "hour": 11,
+          "minute": 59,
+          "second": 55,
+          "millisecond": 0,
+          "timezone_minutes": 180
+        },
+        "header_after": {
+          "raw": "0x667ec72fbdc00",
+          "year": 2026,
+          "month": 12,
+          "day": 14,
+          "hour": 11,
+          "minute": 59,
+          "second": 55,
+          "millisecond": 0,
+          "timezone_minutes": 180
+        },
+        "original_key_calls": [
+          {
+            "symbol": "_ZN4sidb10GetRootSetEjPjNS_13ROOT_SET_TYPEEbbbPNS_3setE",
+            "call_elf_vma": "0xad3c4",
+            "arguments": [
+              "0x1",
+              "0x20001000",
+              "0x1",
+              "0x0"
+            ]
+          },
+          {
+            "symbol": "_ZN4sidb6SelectEjjPNS_10recordInfoEb",
+            "call_elf_vma": "0xad3f8",
+            "arguments": [
+              "0xffffffff",
+              "0x41020035",
+              "0x3000a000",
+              "0x1"
+            ]
+          },
+          {
+            "symbol": "_ZN4sidb14SetHeaderParamImEEijNS_9HEADER_IDET_",
+            "call_elf_vma": "0xad410",
+            "arguments": [
+              "0x1",
+              "0x3",
+              "0x667ec72fbdc00",
+              "0x6600000000000"
+            ]
+          }
+        ],
+        "original_nested_reader_returns": [
+          {
+            "symbol": "_ZN4sidb21RestorateBinaryRecordEPKNS_13fileStructureEjPhjPj",
+            "entry_vma": "0x28e298",
+            "return_vma": "0x28ed78",
+            "arguments": [
+              "0x10000000",
+              "0x6b",
+              "0x3000ef58",
+              "0x28",
+              "0x3000ef50",
+              "0xc"
+            ],
+            "return_u32": 0
+          },
+          {
+            "symbol": "_ZN4sidb17RestorateFilePathEPKNS_13fileStructureEcjPcj",
+            "entry_vma": "0x28dcdc",
+            "return_vma": "0x28e05c",
+            "arguments": [
+              "0x10000000",
+              "0x41",
+              "0x1f",
+              "0x3000dee0",
+              "0x106",
+              "0x3000a00c"
+            ],
+            "return_u32": 0
+          },
+          {
+            "symbol": "_ZN4sidb17RestorateFilePathEPKNS_13fileStructureEcjPcj",
+            "entry_vma": "0x28dcdc",
+            "return_vma": "0x28e05c",
+            "arguments": [
+              "0x10000000",
+              "0x41",
+              "0x1e",
+              "0x3000dee0",
+              "0x106",
+              "0x3000a00c"
+            ],
+            "return_u32": 0
+          },
+          {
+            "symbol": "_ZN4sidb17RestorateFilePathEPKNS_13fileStructureEcjPcj",
+            "entry_vma": "0x28dcdc",
+            "return_vma": "0x28e05c",
+            "arguments": [
+              "0x10000000",
+              "0x41",
+              "0x1d",
+              "0x3000dee0",
+              "0x106",
+              "0x3000a00c"
+            ],
+            "return_u32": 0
+          },
+          {
+            "symbol": "_ZN4sidb26RestorateArrayBinaryRecordEPKNS_13fileStructureENS_16BinaryRecordTypeEjjPhj",
+            "entry_vma": "0x28e5ac",
+            "return_vma": "0x28f3b8",
+            "arguments": [
+              "0x10000000",
+              "0x2",
+              "0x68",
+              "0x1",
+              "0x3000a4f8",
+              "0x20"
+            ],
+            "return_u32": 0
+          }
+        ],
+        "original_executable_sections_unchanged": true,
+        "executed_original_entrypoints": [
+          {
+            "elf_vma": "0x99338",
+            "symbol": "_ZN4sidb10recordInfo5clearEv"
+          },
+          {
+            "elf_vma": "0xaa87c",
+            "symbol": "_ZN4sidb33ConvDefStructLocalTime2SiDBUInt64ERKN9DefStruct9LocalTimeE"
+          },
+          {
+            "elf_vma": "0x28a360",
+            "symbol": "_ZN4sidb33ConvSiDBUInt642DefStructLocalTimeEmaPN9DefStruct9LocalTimeE"
+          },
+          {
+            "elf_vma": "0x28a8a4",
+            "symbol": "_ZNK4sidb15headerStructure12IsTrueBitmapEj"
+          },
+          {
+            "elf_vma": "0x28a960",
+            "symbol": "_ZNK4sidb16ForDateViewValueeqERKS0_"
+          },
+          {
+            "elf_vma": "0x28a9a4",
+            "symbol": "_ZNK4sidb16ForDateViewValueltERKS0_"
+          },
+          {
+            "elf_vma": "0x28ab6c",
+            "symbol": "_ZN4sidb31ContentTypeInternal2ContentTypeENS_19ContentTypeInternalE"
+          },
+          {
+            "elf_vma": "0x28b144",
+            "symbol": "_ZN4sidb27sidb2defStruct_GopStructureENS_12GopStructureE"
+          },
+          {
+            "elf_vma": "0x28b164",
+            "symbol": "_ZN4sidb29sidb2defStruct_ColorPrimariesENS_14ColorPrimariesE"
+          },
+          {
+            "elf_vma": "0x28b1c4",
+            "symbol": "_ZN4sidb30sidb2defStruct_CodingEquationsENS_15CodingEquationsE"
+          },
+          {
+            "elf_vma": "0x28b21c",
+            "symbol": "_ZN4sidb25sidb2defStruct_AudioCodecENS_10AudioCodecE"
+          },
+          {
+            "elf_vma": "0x28b23c",
+            "symbol": "_ZN4sidb29sidb2defStruct_AudioBitLengthENS_14AudioBitLengthE"
+          },
+          {
+            "elf_vma": "0x28b25c",
+            "symbol": "_ZN4sidb32sidb2defStruct_AudioSamplingRateENS_17AudioSamplingRateE"
+          },
+          {
+            "elf_vma": "0x28b45c",
+            "symbol": "_ZN4sidb12CalcChecksumEPKhj"
+          },
+          {
+            "elf_vma": "0x28d2d4",
+            "symbol": "_ZN4sidb26GetDriveLetterFromUniqueIdEjPc"
+          },
+          {
+            "elf_vma": "0x28dcdc",
+            "symbol": "_ZN4sidb17RestorateFilePathEPKNS_13fileStructureEcjPcj"
+          },
+          {
+            "elf_vma": "0x28e298",
+            "symbol": "_ZN4sidb21RestorateBinaryRecordEPKNS_13fileStructureEjPhjPj"
+          },
+          {
+            "elf_vma": "0x28e5ac",
+            "symbol": "_ZN4sidb26RestorateArrayBinaryRecordEPKNS_13fileStructureENS_16BinaryRecordTypeEjjPhj"
+          },
+          {
+            "elf_vma": "0x28e698",
+            "symbol": "_ZN4sidb13RestorateUMIDEPhRKN9DefStruct9LocalTimeEPKhh"
+          },
+          {
+            "elf_vma": "0x28e754",
+            "symbol": "_ZN4sidb30ConvRecordStructure2RecordInfoEPKNS_13fileStructureEcjPKNS_15recordStructureEPNS_10recordInfoE"
+          },
+          {
+            "elf_vma": "0x28f550",
+            "symbol": "_ZN4sidb6SelectEjjPNS_10recordInfoEb"
+          },
+          {
+            "elf_vma": "0x290bc4",
+            "symbol": "_ZN4sidb14SetHeaderParamImEEijNS_9HEADER_IDET_"
+          },
+          {
+            "elf_vma": "0x294924",
+            "symbol": "_ZN4sidb8GetValueINS_16ForDateViewValueEEEijNS_6COL_IDEjPT_"
+          },
+          {
+            "elf_vma": "0x2949fc",
+            "symbol": "_ZN4sidb20FindPosFromSortedSetINS_16ForDateViewValueEEEiPNS_3setENS_6COL_IDET_bbPj"
+          },
+          {
+            "elf_vma": "0x295070",
+            "symbol": "_ZN4sidb26InsertUniqueIdBasedOnValueINS_16ForDateViewValueEEEvPNS_3setEjNS_6COL_IDEj"
+          },
+          {
+            "elf_vma": "0x2a8760",
+            "symbol": "_ZN4sidb10GetRootSetEjPjNS_13ROOT_SET_TYPEEbbbPNS_3setE"
+          }
+        ],
+        "modeled_boundaries": [
+          "_ZN3mpr6thread6rwLock6rdlockEv",
+          "_ZN3mpr6thread6rwLock6unlockEv",
+          "_ZN3mpr6thread6rwLock6wrlockEv",
+          "_ZN4sidb12EqualToMultiINS_19ContentTypeInternalEE12SetConditionEPS1_j",
+          "_ZN4sidb18SetFlushAreaHeaderEj",
+          "_ZN4sidb3set5clearEv",
+          "_ZN4sidb3set6insertEjj",
+          "_ZN4sidb3set9push_backEj",
+          "_ZN4sidb7refererD1Ev",
+          "_ZNK4sidb3set2atEj",
+          "_ZNK4sidb3set4sizeEv",
+          "_ZdlPv",
+          "_ZdlPvm",
+          "_Znwm",
+          "memcpy",
+          "osal_thread_id",
+          "pthread_mutex_init",
+          "pthread_mutexattr_init",
+          "pthread_mutexattr_settype",
+          "sidb_debug_logging_0x2896c0",
+          "snprintf",
+          "strncpy",
+          "strnlen",
+          "strstr"
+        ],
+        "guest_database_changed_ranges": [],
+        "modeled_set_storage_not_modeled_selection_or_comparator": true,
+        "runtime_onmem_flags_initialized_zero": true,
+        "header_8010_was_not_copied_from_observed_after_database": true
+      },
+      "database_sha256": "dd6f4c23aa76a2e2deadba8f209df0219d7983ac153983d21b6b891fb24eaa98"
+    },
+    {
+      "clip": "C6514",
+      "original_delete": {
+        "return_u32": 0,
+        "original_executable_sections_unchanged": true,
+        "modeled_boundaries": [
+          {
+            "kind": "modeled_runtime_only",
+            "symbol": "osal_thread_id"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN4sidb21evtRecordChangedParamC1Ev",
+            "target": "0x28a4d4"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN4sidb22GetMediaIdFromUniqueIdEjPj",
+            "target": "0x28d6b4"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN4sidb26GetDriveLetterFromUniqueIdEjPc",
+            "target": "0x28d2d4"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN3mpr8msidconv25GetMediaIDFromDriveLetterEc",
+            "target": "0x28a520"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN3mpr8msidconv9GetSlotIDEj",
+            "target": "0x9ad68"
+          },
+          {
+            "kind": "modeled_runtime_only",
+            "symbol": "_ZN3mpr6thread10normalLock4lockEv"
+          },
+          {
+            "kind": "modeled_runtime_only",
+            "symbol": "_ZN3mpr6thread10normalLock6unlockEv"
+          },
+          {
+            "kind": "modeled_runtime_only",
+            "symbol": "_ZN3mpr6thread6rwLock6wrlockEv"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZNK4sidb15headerStructure12IsTrueBitmapEj",
+            "target": "0x28a8a4"
+          },
+          {
+            "kind": "modeled_runtime_only",
+            "symbol": "_ZN3mpr4time6GetLTMEPN9DefStruct9LocalTimeE"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN4sidb33ConvDefStructLocalTime2SiDBUInt64ERKN9DefStruct9LocalTimeE",
+            "target": "0xaa87c"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+            "target": "0x28b45c"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN4sidb34DecrementArrayBinaryRecordRefCountEjPNS_13fileStructureEj",
+            "target": "0x291718"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+            "target": "0x28b45c"
+          },
+          {
+            "kind": "modeled_runtime_only",
+            "symbol": "_ZN4sidb12SetFlushAreaEjj"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN4sidb19DecrementContentNumEjNS_19ContentTypeInternalE",
+            "target": "0x28b7ec"
+          },
+          {
+            "kind": "modeled_libc",
+            "symbol": "memset"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+            "target": "0x28b45c"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+            "target": "0x28b45c"
+          },
+          {
+            "kind": "modeled_runtime_only",
+            "symbol": "_ZN4sidb18SetFlushAreaHeaderEj"
+          },
+          {
+            "kind": "modeled_runtime_only",
+            "symbol": "_ZN4sidb12SetFlushAreaEjj"
+          },
+          {
+            "kind": "modeled_runtime_only",
+            "symbol": "_ZN3mpr6thread6rwLock6unlockEv"
+          },
+          {
+            "kind": "modeled_runtime_only",
+            "symbol": "_ZN3mpr6thread10normalLock4lockEv"
+          },
+          {
+            "kind": "modeled_runtime_only",
+            "symbol": "_ZN3mpr6thread10normalLock6unlockEv"
+          }
+        ],
+        "original_record_mutation_and_checksum_instructions_executed": true
+      },
+      "postlude": {
+        "entry_elf_vma": "0xad3a0",
+        "stop_elf_vma": "0xad414",
+        "ordered_remaining_content": [
+          {
+            "unique_id": "0x41020001",
+            "record": 1,
+            "content_type": 1,
+            "number": 1
+          },
+          {
+            "unique_id": "0x41020004",
+            "record": 4,
+            "content_type": 1,
+            "number": 2
+          },
+          {
+            "unique_id": "0x41020005",
+            "record": 5,
+            "content_type": 1,
+            "number": 3
+          },
+          {
+            "unique_id": "0x41020006",
+            "record": 6,
+            "content_type": 1,
+            "number": 4
+          },
+          {
+            "unique_id": "0x41020007",
+            "record": 7,
+            "content_type": 1,
+            "number": 5
+          },
+          {
+            "unique_id": "0x41020008",
+            "record": 8,
+            "content_type": 1,
+            "number": 6
+          },
+          {
+            "unique_id": "0x41020009",
+            "record": 9,
+            "content_type": 1,
+            "number": 7
+          },
+          {
+            "unique_id": "0x4102000a",
+            "record": 10,
+            "content_type": 1,
+            "number": 8
+          },
+          {
+            "unique_id": "0x4102000c",
+            "record": 12,
+            "content_type": 1,
+            "number": 9
+          },
+          {
+            "unique_id": "0x4102000d",
+            "record": 13,
+            "content_type": 1,
+            "number": 10
+          },
+          {
+            "unique_id": "0x4102000e",
+            "record": 14,
+            "content_type": 1,
+            "number": 11
+          },
+          {
+            "unique_id": "0x4102000f",
+            "record": 15,
+            "content_type": 1,
+            "number": 12
+          },
+          {
+            "unique_id": "0x41020010",
+            "record": 16,
+            "content_type": 1,
+            "number": 13
+          },
+          {
+            "unique_id": "0x41020011",
+            "record": 17,
+            "content_type": 1,
+            "number": 14
+          },
+          {
+            "unique_id": "0x41020012",
+            "record": 18,
+            "content_type": 1,
+            "number": 15
+          },
+          {
+            "unique_id": "0x41020013",
+            "record": 19,
+            "content_type": 1,
+            "number": 16
+          },
+          {
+            "unique_id": "0x41020014",
+            "record": 20,
+            "content_type": 1,
+            "number": 17
+          },
+          {
+            "unique_id": "0x41020015",
+            "record": 21,
+            "content_type": 1,
+            "number": 18
+          },
+          {
+            "unique_id": "0x41020016",
+            "record": 22,
+            "content_type": 1,
+            "number": 19
+          },
+          {
+            "unique_id": "0x41020022",
+            "record": 34,
+            "content_type": 2,
+            "number": 5852
+          },
+          {
+            "unique_id": "0x41020017",
+            "record": 23,
+            "content_type": 1,
+            "number": 20
+          },
+          {
+            "unique_id": "0x41020027",
+            "record": 39,
+            "content_type": 2,
+            "number": 5857
+          },
+          {
+            "unique_id": "0x41020026",
+            "record": 38,
+            "content_type": 2,
+            "number": 5856
+          },
+          {
+            "unique_id": "0x41020028",
+            "record": 40,
+            "content_type": 2,
+            "number": 5858
+          },
+          {
+            "unique_id": "0x41020029",
+            "record": 41,
+            "content_type": 2,
+            "number": 5859
+          },
+          {
+            "unique_id": "0x4102002a",
+            "record": 42,
+            "content_type": 2,
+            "number": 5860
+          },
+          {
+            "unique_id": "0x41020023",
+            "record": 35,
+            "content_type": 2,
+            "number": 5853
+          },
+          {
+            "unique_id": "0x41020024",
+            "record": 36,
+            "content_type": 2,
+            "number": 5854
+          },
+          {
+            "unique_id": "0x41020025",
+            "record": 37,
+            "content_type": 2,
+            "number": 5855
+          },
+          {
+            "unique_id": "0x41020021",
+            "record": 33,
+            "content_type": 2,
+            "number": 5850
+          },
+          {
+            "unique_id": "0x4102002e",
+            "record": 46,
+            "content_type": 2,
+            "number": 6347
+          },
+          {
+            "unique_id": "0x4102002f",
+            "record": 47,
+            "content_type": 2,
+            "number": 6348
+          },
+          {
+            "unique_id": "0x41020036",
+            "record": 54,
+            "content_type": 2,
+            "number": 6354
+          },
+          {
+            "unique_id": "0x41020037",
+            "record": 55,
+            "content_type": 2,
+            "number": 6355
+          },
+          {
+            "unique_id": "0x41020038",
+            "record": 56,
+            "content_type": 2,
+            "number": 6356
+          },
+          {
+            "unique_id": "0x41020039",
+            "record": 57,
+            "content_type": 2,
+            "number": 6357
+          },
+          {
+            "unique_id": "0x4102003a",
+            "record": 58,
+            "content_type": 2,
+            "number": 6358
+          },
+          {
+            "unique_id": "0x41020018",
+            "record": 24,
+            "content_type": 1,
+            "number": 1
+          },
+          {
+            "unique_id": "0x41020019",
+            "record": 25,
+            "content_type": 1,
+            "number": 2
+          },
+          {
+            "unique_id": "0x4102001a",
+            "record": 26,
+            "content_type": 1,
+            "number": 3
+          },
+          {
+            "unique_id": "0x4102001b",
+            "record": 27,
+            "content_type": 2,
+            "number": 1
+          },
+          {
+            "unique_id": "0x4102003c",
+            "record": 60,
+            "content_type": 2,
+            "number": 4
+          },
+          {
+            "unique_id": "0x4102003d",
+            "record": 61,
+            "content_type": 2,
+            "number": 6359
+          },
+          {
+            "unique_id": "0x41020040",
+            "record": 64,
+            "content_type": 2,
+            "number": 5
+          },
+          {
+            "unique_id": "0x41020042",
+            "record": 66,
+            "content_type": 2,
+            "number": 7
+          },
+          {
+            "unique_id": "0x4102002b",
+            "record": 43,
+            "content_type": 2,
+            "number": 5861
+          },
+          {
+            "unique_id": "0x4102002c",
+            "record": 44,
+            "content_type": 2,
+            "number": 5862
+          },
+          {
+            "unique_id": "0x41020043",
+            "record": 67,
+            "content_type": 2,
+            "number": 8
+          },
+          {
+            "unique_id": "0x41020046",
+            "record": 70,
+            "content_type": 2,
+            "number": 9
+          },
+          {
+            "unique_id": "0x41020049",
+            "record": 73,
+            "content_type": 2,
+            "number": 6499
+          },
+          {
+            "unique_id": "0x4102004b",
+            "record": 75,
+            "content_type": 2,
+            "number": 6500
+          },
+          {
+            "unique_id": "0x4102004c",
+            "record": 76,
+            "content_type": 2,
+            "number": 6501
+          },
+          {
+            "unique_id": "0x4102004e",
+            "record": 78,
+            "content_type": 2,
+            "number": 6502
+          },
+          {
+            "unique_id": "0x41020050",
+            "record": 80,
+            "content_type": 2,
+            "number": 6503
+          },
+          {
+            "unique_id": "0x41020052",
+            "record": 82,
+            "content_type": 2,
+            "number": 6504
+          },
+          {
+            "unique_id": "0x41020054",
+            "record": 84,
+            "content_type": 2,
+            "number": 6505
+          },
+          {
+            "unique_id": "0x41020056",
+            "record": 86,
+            "content_type": 2,
+            "number": 6506
+          },
+          {
+            "unique_id": "0x41020058",
+            "record": 88,
+            "content_type": 2,
+            "number": 6507
+          },
+          {
+            "unique_id": "0x41020059",
+            "record": 89,
+            "content_type": 2,
+            "number": 6508
+          },
+          {
+            "unique_id": "0x4102005a",
+            "record": 90,
+            "content_type": 2,
+            "number": 6509
+          },
+          {
+            "unique_id": "0x4102005b",
+            "record": 91,
+            "content_type": 2,
+            "number": 6510
+          },
+          {
+            "unique_id": "0x4102005d",
+            "record": 93,
+            "content_type": 2,
+            "number": 6512
+          },
+          {
+            "unique_id": "0x4102005e",
+            "record": 94,
+            "content_type": 2,
+            "number": 6513
+          },
+          {
+            "unique_id": "0x41020060",
+            "record": 96,
+            "content_type": 2,
+            "number": 6515
+          },
+          {
+            "unique_id": "0x41020061",
+            "record": 97,
+            "content_type": 2,
+            "number": 6517
+          },
+          {
+            "unique_id": "0x41020062",
+            "record": 98,
+            "content_type": 2,
+            "number": 6518
+          },
+          {
+            "unique_id": "0x41020076",
+            "record": 118,
+            "content_type": 2,
+            "number": 6519
+          },
+          {
+            "unique_id": "0x4102007f",
+            "record": 127,
+            "content_type": 2,
+            "number": 6520
+          },
+          {
+            "unique_id": "0x41020080",
+            "record": 128,
+            "content_type": 2,
+            "number": 6521
+          },
+          {
+            "unique_id": "0x4102007a",
+            "record": 122,
+            "content_type": 2,
+            "number": 6523
+          },
+          {
+            "unique_id": "0x4102007b",
+            "record": 123,
+            "content_type": 2,
+            "number": 6524
+          },
+          {
+            "unique_id": "0x41020084",
+            "record": 132,
+            "content_type": 2,
+            "number": 6522
+          },
+          {
+            "unique_id": "0x41020082",
+            "record": 130,
+            "content_type": 2,
+            "number": 10
+          },
+          {
+            "unique_id": "0x4102002d",
+            "record": 45,
+            "content_type": 2,
+            "number": 5865
+          },
+          {
+            "unique_id": "0x41020030",
+            "record": 48,
+            "content_type": 2,
+            "number": 6349
+          },
+          {
+            "unique_id": "0x41020031",
+            "record": 49,
+            "content_type": 2,
+            "number": 6350
+          },
+          {
+            "unique_id": "0x41020032",
+            "record": 50,
+            "content_type": 2,
+            "number": 6351
+          },
+          {
+            "unique_id": "0x41020035",
+            "record": 53,
+            "content_type": 2,
+            "number": 6353
+          }
+        ],
+        "selected_last": {
+          "unique_id": "0x41020035",
+          "record": 53,
+          "content_type": 2,
+          "number": 6353
+        },
+        "header_before": {
+          "raw": "0x667ec72fbdc00",
+          "year": 2026,
+          "month": 12,
+          "day": 14,
+          "hour": 11,
+          "minute": 59,
+          "second": 55,
+          "millisecond": 0,
+          "timezone_minutes": 180
+        },
+        "header_after": {
+          "raw": "0x667ec72fbdc00",
+          "year": 2026,
+          "month": 12,
+          "day": 14,
+          "hour": 11,
+          "minute": 59,
+          "second": 55,
+          "millisecond": 0,
+          "timezone_minutes": 180
+        },
+        "original_key_calls": [
+          {
+            "symbol": "_ZN4sidb10GetRootSetEjPjNS_13ROOT_SET_TYPEEbbbPNS_3setE",
+            "call_elf_vma": "0xad3c4",
+            "arguments": [
+              "0x1",
+              "0x20001000",
+              "0x1",
+              "0x0"
+            ]
+          },
+          {
+            "symbol": "_ZN4sidb6SelectEjjPNS_10recordInfoEb",
+            "call_elf_vma": "0xad3f8",
+            "arguments": [
+              "0xffffffff",
+              "0x41020035",
+              "0x3000a000",
+              "0x1"
+            ]
+          },
+          {
+            "symbol": "_ZN4sidb14SetHeaderParamImEEijNS_9HEADER_IDET_",
+            "call_elf_vma": "0xad410",
+            "arguments": [
+              "0x1",
+              "0x3",
+              "0x667ec72fbdc00",
+              "0x6600000000000"
+            ]
+          }
+        ],
+        "original_nested_reader_returns": [
+          {
+            "symbol": "_ZN4sidb21RestorateBinaryRecordEPKNS_13fileStructureEjPhjPj",
+            "entry_vma": "0x28e298",
+            "return_vma": "0x28ed78",
+            "arguments": [
+              "0x10000000",
+              "0x6b",
+              "0x3000ef58",
+              "0x28",
+              "0x3000ef50",
+              "0xc"
+            ],
+            "return_u32": 0
+          },
+          {
+            "symbol": "_ZN4sidb17RestorateFilePathEPKNS_13fileStructureEcjPcj",
+            "entry_vma": "0x28dcdc",
+            "return_vma": "0x28e05c",
+            "arguments": [
+              "0x10000000",
+              "0x41",
+              "0x1f",
+              "0x3000dee0",
+              "0x106",
+              "0x3000a00c"
+            ],
+            "return_u32": 0
+          },
+          {
+            "symbol": "_ZN4sidb17RestorateFilePathEPKNS_13fileStructureEcjPcj",
+            "entry_vma": "0x28dcdc",
+            "return_vma": "0x28e05c",
+            "arguments": [
+              "0x10000000",
+              "0x41",
+              "0x1e",
+              "0x3000dee0",
+              "0x106",
+              "0x3000a00c"
+            ],
+            "return_u32": 0
+          },
+          {
+            "symbol": "_ZN4sidb17RestorateFilePathEPKNS_13fileStructureEcjPcj",
+            "entry_vma": "0x28dcdc",
+            "return_vma": "0x28e05c",
+            "arguments": [
+              "0x10000000",
+              "0x41",
+              "0x1d",
+              "0x3000dee0",
+              "0x106",
+              "0x3000a00c"
+            ],
+            "return_u32": 0
+          },
+          {
+            "symbol": "_ZN4sidb26RestorateArrayBinaryRecordEPKNS_13fileStructureENS_16BinaryRecordTypeEjjPhj",
+            "entry_vma": "0x28e5ac",
+            "return_vma": "0x28f3b8",
+            "arguments": [
+              "0x10000000",
+              "0x2",
+              "0x68",
+              "0x1",
+              "0x3000a4f8",
+              "0x20"
+            ],
+            "return_u32": 0
+          }
+        ],
+        "original_executable_sections_unchanged": true,
+        "executed_original_entrypoints": [
+          {
+            "elf_vma": "0x99338",
+            "symbol": "_ZN4sidb10recordInfo5clearEv"
+          },
+          {
+            "elf_vma": "0xaa87c",
+            "symbol": "_ZN4sidb33ConvDefStructLocalTime2SiDBUInt64ERKN9DefStruct9LocalTimeE"
+          },
+          {
+            "elf_vma": "0x28a360",
+            "symbol": "_ZN4sidb33ConvSiDBUInt642DefStructLocalTimeEmaPN9DefStruct9LocalTimeE"
+          },
+          {
+            "elf_vma": "0x28a8a4",
+            "symbol": "_ZNK4sidb15headerStructure12IsTrueBitmapEj"
+          },
+          {
+            "elf_vma": "0x28a960",
+            "symbol": "_ZNK4sidb16ForDateViewValueeqERKS0_"
+          },
+          {
+            "elf_vma": "0x28a9a4",
+            "symbol": "_ZNK4sidb16ForDateViewValueltERKS0_"
+          },
+          {
+            "elf_vma": "0x28ab6c",
+            "symbol": "_ZN4sidb31ContentTypeInternal2ContentTypeENS_19ContentTypeInternalE"
+          },
+          {
+            "elf_vma": "0x28b144",
+            "symbol": "_ZN4sidb27sidb2defStruct_GopStructureENS_12GopStructureE"
+          },
+          {
+            "elf_vma": "0x28b164",
+            "symbol": "_ZN4sidb29sidb2defStruct_ColorPrimariesENS_14ColorPrimariesE"
+          },
+          {
+            "elf_vma": "0x28b1c4",
+            "symbol": "_ZN4sidb30sidb2defStruct_CodingEquationsENS_15CodingEquationsE"
+          },
+          {
+            "elf_vma": "0x28b21c",
+            "symbol": "_ZN4sidb25sidb2defStruct_AudioCodecENS_10AudioCodecE"
+          },
+          {
+            "elf_vma": "0x28b23c",
+            "symbol": "_ZN4sidb29sidb2defStruct_AudioBitLengthENS_14AudioBitLengthE"
+          },
+          {
+            "elf_vma": "0x28b25c",
+            "symbol": "_ZN4sidb32sidb2defStruct_AudioSamplingRateENS_17AudioSamplingRateE"
+          },
+          {
+            "elf_vma": "0x28b45c",
+            "symbol": "_ZN4sidb12CalcChecksumEPKhj"
+          },
+          {
+            "elf_vma": "0x28d2d4",
+            "symbol": "_ZN4sidb26GetDriveLetterFromUniqueIdEjPc"
+          },
+          {
+            "elf_vma": "0x28dcdc",
+            "symbol": "_ZN4sidb17RestorateFilePathEPKNS_13fileStructureEcjPcj"
+          },
+          {
+            "elf_vma": "0x28e298",
+            "symbol": "_ZN4sidb21RestorateBinaryRecordEPKNS_13fileStructureEjPhjPj"
+          },
+          {
+            "elf_vma": "0x28e5ac",
+            "symbol": "_ZN4sidb26RestorateArrayBinaryRecordEPKNS_13fileStructureENS_16BinaryRecordTypeEjjPhj"
+          },
+          {
+            "elf_vma": "0x28e698",
+            "symbol": "_ZN4sidb13RestorateUMIDEPhRKN9DefStruct9LocalTimeEPKhh"
+          },
+          {
+            "elf_vma": "0x28e754",
+            "symbol": "_ZN4sidb30ConvRecordStructure2RecordInfoEPKNS_13fileStructureEcjPKNS_15recordStructureEPNS_10recordInfoE"
+          },
+          {
+            "elf_vma": "0x28f550",
+            "symbol": "_ZN4sidb6SelectEjjPNS_10recordInfoEb"
+          },
+          {
+            "elf_vma": "0x290bc4",
+            "symbol": "_ZN4sidb14SetHeaderParamImEEijNS_9HEADER_IDET_"
+          },
+          {
+            "elf_vma": "0x294924",
+            "symbol": "_ZN4sidb8GetValueINS_16ForDateViewValueEEEijNS_6COL_IDEjPT_"
+          },
+          {
+            "elf_vma": "0x2949fc",
+            "symbol": "_ZN4sidb20FindPosFromSortedSetINS_16ForDateViewValueEEEiPNS_3setENS_6COL_IDET_bbPj"
+          },
+          {
+            "elf_vma": "0x295070",
+            "symbol": "_ZN4sidb26InsertUniqueIdBasedOnValueINS_16ForDateViewValueEEEvPNS_3setEjNS_6COL_IDEj"
+          },
+          {
+            "elf_vma": "0x2a8760",
+            "symbol": "_ZN4sidb10GetRootSetEjPjNS_13ROOT_SET_TYPEEbbbPNS_3setE"
+          }
+        ],
+        "modeled_boundaries": [
+          "_ZN3mpr6thread6rwLock6rdlockEv",
+          "_ZN3mpr6thread6rwLock6unlockEv",
+          "_ZN3mpr6thread6rwLock6wrlockEv",
+          "_ZN4sidb12EqualToMultiINS_19ContentTypeInternalEE12SetConditionEPS1_j",
+          "_ZN4sidb18SetFlushAreaHeaderEj",
+          "_ZN4sidb3set5clearEv",
+          "_ZN4sidb3set6insertEjj",
+          "_ZN4sidb3set9push_backEj",
+          "_ZN4sidb7refererD1Ev",
+          "_ZNK4sidb3set2atEj",
+          "_ZNK4sidb3set4sizeEv",
+          "_ZdlPv",
+          "_ZdlPvm",
+          "_Znwm",
+          "memcpy",
+          "osal_thread_id",
+          "pthread_mutex_init",
+          "pthread_mutexattr_init",
+          "pthread_mutexattr_settype",
+          "sidb_debug_logging_0x2896c0",
+          "snprintf",
+          "strncpy",
+          "strnlen",
+          "strstr"
+        ],
+        "guest_database_changed_ranges": [],
+        "modeled_set_storage_not_modeled_selection_or_comparator": true,
+        "runtime_onmem_flags_initialized_zero": true,
+        "header_8010_was_not_copied_from_observed_after_database": true
+      },
+      "database_sha256": "9d8766a3aed9f7d29a96e0e6e30cfe73f26314339ff4802de383fc9048093ac3"
+    },
+    {
+      "clip": "C6517",
+      "original_delete": {
+        "return_u32": 0,
+        "original_executable_sections_unchanged": true,
+        "modeled_boundaries": [
+          {
+            "kind": "modeled_runtime_only",
+            "symbol": "osal_thread_id"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN4sidb21evtRecordChangedParamC1Ev",
+            "target": "0x28a4d4"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN4sidb22GetMediaIdFromUniqueIdEjPj",
+            "target": "0x28d6b4"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN4sidb26GetDriveLetterFromUniqueIdEjPc",
+            "target": "0x28d2d4"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN3mpr8msidconv25GetMediaIDFromDriveLetterEc",
+            "target": "0x28a520"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN3mpr8msidconv9GetSlotIDEj",
+            "target": "0x9ad68"
+          },
+          {
+            "kind": "modeled_runtime_only",
+            "symbol": "_ZN3mpr6thread10normalLock4lockEv"
+          },
+          {
+            "kind": "modeled_runtime_only",
+            "symbol": "_ZN3mpr6thread10normalLock6unlockEv"
+          },
+          {
+            "kind": "modeled_runtime_only",
+            "symbol": "_ZN3mpr6thread6rwLock6wrlockEv"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZNK4sidb15headerStructure12IsTrueBitmapEj",
+            "target": "0x28a8a4"
+          },
+          {
+            "kind": "modeled_runtime_only",
+            "symbol": "_ZN3mpr4time6GetLTMEPN9DefStruct9LocalTimeE"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN4sidb33ConvDefStructLocalTime2SiDBUInt64ERKN9DefStruct9LocalTimeE",
+            "target": "0xaa87c"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+            "target": "0x28b45c"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN4sidb34DecrementArrayBinaryRecordRefCountEjPNS_13fileStructureEj",
+            "target": "0x291718"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+            "target": "0x28b45c"
+          },
+          {
+            "kind": "modeled_runtime_only",
+            "symbol": "_ZN4sidb12SetFlushAreaEjj"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN4sidb19DecrementContentNumEjNS_19ContentTypeInternalE",
+            "target": "0x28b7ec"
+          },
+          {
+            "kind": "modeled_libc",
+            "symbol": "memset"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+            "target": "0x28b45c"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+            "target": "0x28b45c"
+          },
+          {
+            "kind": "modeled_runtime_only",
+            "symbol": "_ZN4sidb18SetFlushAreaHeaderEj"
+          },
+          {
+            "kind": "modeled_runtime_only",
+            "symbol": "_ZN4sidb12SetFlushAreaEjj"
+          },
+          {
+            "kind": "modeled_runtime_only",
+            "symbol": "_ZN3mpr6thread6rwLock6unlockEv"
+          },
+          {
+            "kind": "modeled_runtime_only",
+            "symbol": "_ZN3mpr6thread10normalLock4lockEv"
+          },
+          {
+            "kind": "modeled_runtime_only",
+            "symbol": "_ZN3mpr6thread10normalLock6unlockEv"
+          }
+        ],
+        "original_record_mutation_and_checksum_instructions_executed": true
+      },
+      "postlude": {
+        "entry_elf_vma": "0xad3a0",
+        "stop_elf_vma": "0xad414",
+        "ordered_remaining_content": [
+          {
+            "unique_id": "0x41020001",
+            "record": 1,
+            "content_type": 1,
+            "number": 1
+          },
+          {
+            "unique_id": "0x41020004",
+            "record": 4,
+            "content_type": 1,
+            "number": 2
+          },
+          {
+            "unique_id": "0x41020005",
+            "record": 5,
+            "content_type": 1,
+            "number": 3
+          },
+          {
+            "unique_id": "0x41020006",
+            "record": 6,
+            "content_type": 1,
+            "number": 4
+          },
+          {
+            "unique_id": "0x41020007",
+            "record": 7,
+            "content_type": 1,
+            "number": 5
+          },
+          {
+            "unique_id": "0x41020008",
+            "record": 8,
+            "content_type": 1,
+            "number": 6
+          },
+          {
+            "unique_id": "0x41020009",
+            "record": 9,
+            "content_type": 1,
+            "number": 7
+          },
+          {
+            "unique_id": "0x4102000a",
+            "record": 10,
+            "content_type": 1,
+            "number": 8
+          },
+          {
+            "unique_id": "0x4102000c",
+            "record": 12,
+            "content_type": 1,
+            "number": 9
+          },
+          {
+            "unique_id": "0x4102000d",
+            "record": 13,
+            "content_type": 1,
+            "number": 10
+          },
+          {
+            "unique_id": "0x4102000e",
+            "record": 14,
+            "content_type": 1,
+            "number": 11
+          },
+          {
+            "unique_id": "0x4102000f",
+            "record": 15,
+            "content_type": 1,
+            "number": 12
+          },
+          {
+            "unique_id": "0x41020010",
+            "record": 16,
+            "content_type": 1,
+            "number": 13
+          },
+          {
+            "unique_id": "0x41020011",
+            "record": 17,
+            "content_type": 1,
+            "number": 14
+          },
+          {
+            "unique_id": "0x41020012",
+            "record": 18,
+            "content_type": 1,
+            "number": 15
+          },
+          {
+            "unique_id": "0x41020013",
+            "record": 19,
+            "content_type": 1,
+            "number": 16
+          },
+          {
+            "unique_id": "0x41020014",
+            "record": 20,
+            "content_type": 1,
+            "number": 17
+          },
+          {
+            "unique_id": "0x41020015",
+            "record": 21,
+            "content_type": 1,
+            "number": 18
+          },
+          {
+            "unique_id": "0x41020016",
+            "record": 22,
+            "content_type": 1,
+            "number": 19
+          },
+          {
+            "unique_id": "0x41020022",
+            "record": 34,
+            "content_type": 2,
+            "number": 5852
+          },
+          {
+            "unique_id": "0x41020017",
+            "record": 23,
+            "content_type": 1,
+            "number": 20
+          },
+          {
+            "unique_id": "0x41020027",
+            "record": 39,
+            "content_type": 2,
+            "number": 5857
+          },
+          {
+            "unique_id": "0x41020026",
+            "record": 38,
+            "content_type": 2,
+            "number": 5856
+          },
+          {
+            "unique_id": "0x41020028",
+            "record": 40,
+            "content_type": 2,
+            "number": 5858
+          },
+          {
+            "unique_id": "0x41020029",
+            "record": 41,
+            "content_type": 2,
+            "number": 5859
+          },
+          {
+            "unique_id": "0x4102002a",
+            "record": 42,
+            "content_type": 2,
+            "number": 5860
+          },
+          {
+            "unique_id": "0x41020023",
+            "record": 35,
+            "content_type": 2,
+            "number": 5853
+          },
+          {
+            "unique_id": "0x41020024",
+            "record": 36,
+            "content_type": 2,
+            "number": 5854
+          },
+          {
+            "unique_id": "0x41020025",
+            "record": 37,
+            "content_type": 2,
+            "number": 5855
+          },
+          {
+            "unique_id": "0x41020021",
+            "record": 33,
+            "content_type": 2,
+            "number": 5850
+          },
+          {
+            "unique_id": "0x4102002e",
+            "record": 46,
+            "content_type": 2,
+            "number": 6347
+          },
+          {
+            "unique_id": "0x4102002f",
+            "record": 47,
+            "content_type": 2,
+            "number": 6348
+          },
+          {
+            "unique_id": "0x41020036",
+            "record": 54,
+            "content_type": 2,
+            "number": 6354
+          },
+          {
+            "unique_id": "0x41020037",
+            "record": 55,
+            "content_type": 2,
+            "number": 6355
+          },
+          {
+            "unique_id": "0x41020038",
+            "record": 56,
+            "content_type": 2,
+            "number": 6356
+          },
+          {
+            "unique_id": "0x41020039",
+            "record": 57,
+            "content_type": 2,
+            "number": 6357
+          },
+          {
+            "unique_id": "0x4102003a",
+            "record": 58,
+            "content_type": 2,
+            "number": 6358
+          },
+          {
+            "unique_id": "0x41020018",
+            "record": 24,
+            "content_type": 1,
+            "number": 1
+          },
+          {
+            "unique_id": "0x41020019",
+            "record": 25,
+            "content_type": 1,
+            "number": 2
+          },
+          {
+            "unique_id": "0x4102001a",
+            "record": 26,
+            "content_type": 1,
+            "number": 3
+          },
+          {
+            "unique_id": "0x4102001b",
+            "record": 27,
+            "content_type": 2,
+            "number": 1
+          },
+          {
+            "unique_id": "0x4102003c",
+            "record": 60,
+            "content_type": 2,
+            "number": 4
+          },
+          {
+            "unique_id": "0x4102003d",
+            "record": 61,
+            "content_type": 2,
+            "number": 6359
+          },
+          {
+            "unique_id": "0x41020040",
+            "record": 64,
+            "content_type": 2,
+            "number": 5
+          },
+          {
+            "unique_id": "0x41020042",
+            "record": 66,
+            "content_type": 2,
+            "number": 7
+          },
+          {
+            "unique_id": "0x4102002b",
+            "record": 43,
+            "content_type": 2,
+            "number": 5861
+          },
+          {
+            "unique_id": "0x4102002c",
+            "record": 44,
+            "content_type": 2,
+            "number": 5862
+          },
+          {
+            "unique_id": "0x41020043",
+            "record": 67,
+            "content_type": 2,
+            "number": 8
+          },
+          {
+            "unique_id": "0x41020046",
+            "record": 70,
+            "content_type": 2,
+            "number": 9
+          },
+          {
+            "unique_id": "0x41020049",
+            "record": 73,
+            "content_type": 2,
+            "number": 6499
+          },
+          {
+            "unique_id": "0x4102004b",
+            "record": 75,
+            "content_type": 2,
+            "number": 6500
+          },
+          {
+            "unique_id": "0x4102004c",
+            "record": 76,
+            "content_type": 2,
+            "number": 6501
+          },
+          {
+            "unique_id": "0x4102004e",
+            "record": 78,
+            "content_type": 2,
+            "number": 6502
+          },
+          {
+            "unique_id": "0x41020050",
+            "record": 80,
+            "content_type": 2,
+            "number": 6503
+          },
+          {
+            "unique_id": "0x41020052",
+            "record": 82,
+            "content_type": 2,
+            "number": 6504
+          },
+          {
+            "unique_id": "0x41020054",
+            "record": 84,
+            "content_type": 2,
+            "number": 6505
+          },
+          {
+            "unique_id": "0x41020056",
+            "record": 86,
+            "content_type": 2,
+            "number": 6506
+          },
+          {
+            "unique_id": "0x41020058",
+            "record": 88,
+            "content_type": 2,
+            "number": 6507
+          },
+          {
+            "unique_id": "0x41020059",
+            "record": 89,
+            "content_type": 2,
+            "number": 6508
+          },
+          {
+            "unique_id": "0x4102005a",
+            "record": 90,
+            "content_type": 2,
+            "number": 6509
+          },
+          {
+            "unique_id": "0x4102005b",
+            "record": 91,
+            "content_type": 2,
+            "number": 6510
+          },
+          {
+            "unique_id": "0x4102005d",
+            "record": 93,
+            "content_type": 2,
+            "number": 6512
+          },
+          {
+            "unique_id": "0x4102005e",
+            "record": 94,
+            "content_type": 2,
+            "number": 6513
+          },
+          {
+            "unique_id": "0x41020060",
+            "record": 96,
+            "content_type": 2,
+            "number": 6515
+          },
+          {
+            "unique_id": "0x41020062",
+            "record": 98,
+            "content_type": 2,
+            "number": 6518
+          },
+          {
+            "unique_id": "0x41020076",
+            "record": 118,
+            "content_type": 2,
+            "number": 6519
+          },
+          {
+            "unique_id": "0x4102007f",
+            "record": 127,
+            "content_type": 2,
+            "number": 6520
+          },
+          {
+            "unique_id": "0x41020080",
+            "record": 128,
+            "content_type": 2,
+            "number": 6521
+          },
+          {
+            "unique_id": "0x4102007a",
+            "record": 122,
+            "content_type": 2,
+            "number": 6523
+          },
+          {
+            "unique_id": "0x4102007b",
+            "record": 123,
+            "content_type": 2,
+            "number": 6524
+          },
+          {
+            "unique_id": "0x41020084",
+            "record": 132,
+            "content_type": 2,
+            "number": 6522
+          },
+          {
+            "unique_id": "0x41020082",
+            "record": 130,
+            "content_type": 2,
+            "number": 10
+          },
+          {
+            "unique_id": "0x4102002d",
+            "record": 45,
+            "content_type": 2,
+            "number": 5865
+          },
+          {
+            "unique_id": "0x41020030",
+            "record": 48,
+            "content_type": 2,
+            "number": 6349
+          },
+          {
+            "unique_id": "0x41020031",
+            "record": 49,
+            "content_type": 2,
+            "number": 6350
+          },
+          {
+            "unique_id": "0x41020032",
+            "record": 50,
+            "content_type": 2,
+            "number": 6351
+          },
+          {
+            "unique_id": "0x41020035",
+            "record": 53,
+            "content_type": 2,
+            "number": 6353
+          }
+        ],
+        "selected_last": {
+          "unique_id": "0x41020035",
+          "record": 53,
+          "content_type": 2,
+          "number": 6353
+        },
+        "header_before": {
+          "raw": "0x667ec72fbdc00",
+          "year": 2026,
+          "month": 12,
+          "day": 14,
+          "hour": 11,
+          "minute": 59,
+          "second": 55,
+          "millisecond": 0,
+          "timezone_minutes": 180
+        },
+        "header_after": {
+          "raw": "0x667ec72fbdc00",
+          "year": 2026,
+          "month": 12,
+          "day": 14,
+          "hour": 11,
+          "minute": 59,
+          "second": 55,
+          "millisecond": 0,
+          "timezone_minutes": 180
+        },
+        "original_key_calls": [
+          {
+            "symbol": "_ZN4sidb10GetRootSetEjPjNS_13ROOT_SET_TYPEEbbbPNS_3setE",
+            "call_elf_vma": "0xad3c4",
+            "arguments": [
+              "0x1",
+              "0x20001000",
+              "0x1",
+              "0x0"
+            ]
+          },
+          {
+            "symbol": "_ZN4sidb6SelectEjjPNS_10recordInfoEb",
+            "call_elf_vma": "0xad3f8",
+            "arguments": [
+              "0xffffffff",
+              "0x41020035",
+              "0x3000a000",
+              "0x1"
+            ]
+          },
+          {
+            "symbol": "_ZN4sidb14SetHeaderParamImEEijNS_9HEADER_IDET_",
+            "call_elf_vma": "0xad410",
+            "arguments": [
+              "0x1",
+              "0x3",
+              "0x667ec72fbdc00",
+              "0x6600000000000"
+            ]
+          }
+        ],
+        "original_nested_reader_returns": [
+          {
+            "symbol": "_ZN4sidb21RestorateBinaryRecordEPKNS_13fileStructureEjPhjPj",
+            "entry_vma": "0x28e298",
+            "return_vma": "0x28ed78",
+            "arguments": [
+              "0x10000000",
+              "0x6b",
+              "0x3000ef58",
+              "0x28",
+              "0x3000ef50",
+              "0xc"
+            ],
+            "return_u32": 0
+          },
+          {
+            "symbol": "_ZN4sidb17RestorateFilePathEPKNS_13fileStructureEcjPcj",
+            "entry_vma": "0x28dcdc",
+            "return_vma": "0x28e05c",
+            "arguments": [
+              "0x10000000",
+              "0x41",
+              "0x1f",
+              "0x3000dee0",
+              "0x106",
+              "0x3000a00c"
+            ],
+            "return_u32": 0
+          },
+          {
+            "symbol": "_ZN4sidb17RestorateFilePathEPKNS_13fileStructureEcjPcj",
+            "entry_vma": "0x28dcdc",
+            "return_vma": "0x28e05c",
+            "arguments": [
+              "0x10000000",
+              "0x41",
+              "0x1e",
+              "0x3000dee0",
+              "0x106",
+              "0x3000a00c"
+            ],
+            "return_u32": 0
+          },
+          {
+            "symbol": "_ZN4sidb17RestorateFilePathEPKNS_13fileStructureEcjPcj",
+            "entry_vma": "0x28dcdc",
+            "return_vma": "0x28e05c",
+            "arguments": [
+              "0x10000000",
+              "0x41",
+              "0x1d",
+              "0x3000dee0",
+              "0x106",
+              "0x3000a00c"
+            ],
+            "return_u32": 0
+          },
+          {
+            "symbol": "_ZN4sidb26RestorateArrayBinaryRecordEPKNS_13fileStructureENS_16BinaryRecordTypeEjjPhj",
+            "entry_vma": "0x28e5ac",
+            "return_vma": "0x28f3b8",
+            "arguments": [
+              "0x10000000",
+              "0x2",
+              "0x68",
+              "0x1",
+              "0x3000a4f8",
+              "0x20"
+            ],
+            "return_u32": 0
+          }
+        ],
+        "original_executable_sections_unchanged": true,
+        "executed_original_entrypoints": [
+          {
+            "elf_vma": "0x99338",
+            "symbol": "_ZN4sidb10recordInfo5clearEv"
+          },
+          {
+            "elf_vma": "0xaa87c",
+            "symbol": "_ZN4sidb33ConvDefStructLocalTime2SiDBUInt64ERKN9DefStruct9LocalTimeE"
+          },
+          {
+            "elf_vma": "0x28a360",
+            "symbol": "_ZN4sidb33ConvSiDBUInt642DefStructLocalTimeEmaPN9DefStruct9LocalTimeE"
+          },
+          {
+            "elf_vma": "0x28a8a4",
+            "symbol": "_ZNK4sidb15headerStructure12IsTrueBitmapEj"
+          },
+          {
+            "elf_vma": "0x28a960",
+            "symbol": "_ZNK4sidb16ForDateViewValueeqERKS0_"
+          },
+          {
+            "elf_vma": "0x28a9a4",
+            "symbol": "_ZNK4sidb16ForDateViewValueltERKS0_"
+          },
+          {
+            "elf_vma": "0x28ab6c",
+            "symbol": "_ZN4sidb31ContentTypeInternal2ContentTypeENS_19ContentTypeInternalE"
+          },
+          {
+            "elf_vma": "0x28b144",
+            "symbol": "_ZN4sidb27sidb2defStruct_GopStructureENS_12GopStructureE"
+          },
+          {
+            "elf_vma": "0x28b164",
+            "symbol": "_ZN4sidb29sidb2defStruct_ColorPrimariesENS_14ColorPrimariesE"
+          },
+          {
+            "elf_vma": "0x28b1c4",
+            "symbol": "_ZN4sidb30sidb2defStruct_CodingEquationsENS_15CodingEquationsE"
+          },
+          {
+            "elf_vma": "0x28b21c",
+            "symbol": "_ZN4sidb25sidb2defStruct_AudioCodecENS_10AudioCodecE"
+          },
+          {
+            "elf_vma": "0x28b23c",
+            "symbol": "_ZN4sidb29sidb2defStruct_AudioBitLengthENS_14AudioBitLengthE"
+          },
+          {
+            "elf_vma": "0x28b25c",
+            "symbol": "_ZN4sidb32sidb2defStruct_AudioSamplingRateENS_17AudioSamplingRateE"
+          },
+          {
+            "elf_vma": "0x28b45c",
+            "symbol": "_ZN4sidb12CalcChecksumEPKhj"
+          },
+          {
+            "elf_vma": "0x28d2d4",
+            "symbol": "_ZN4sidb26GetDriveLetterFromUniqueIdEjPc"
+          },
+          {
+            "elf_vma": "0x28dcdc",
+            "symbol": "_ZN4sidb17RestorateFilePathEPKNS_13fileStructureEcjPcj"
+          },
+          {
+            "elf_vma": "0x28e298",
+            "symbol": "_ZN4sidb21RestorateBinaryRecordEPKNS_13fileStructureEjPhjPj"
+          },
+          {
+            "elf_vma": "0x28e5ac",
+            "symbol": "_ZN4sidb26RestorateArrayBinaryRecordEPKNS_13fileStructureENS_16BinaryRecordTypeEjjPhj"
+          },
+          {
+            "elf_vma": "0x28e698",
+            "symbol": "_ZN4sidb13RestorateUMIDEPhRKN9DefStruct9LocalTimeEPKhh"
+          },
+          {
+            "elf_vma": "0x28e754",
+            "symbol": "_ZN4sidb30ConvRecordStructure2RecordInfoEPKNS_13fileStructureEcjPKNS_15recordStructureEPNS_10recordInfoE"
+          },
+          {
+            "elf_vma": "0x28f550",
+            "symbol": "_ZN4sidb6SelectEjjPNS_10recordInfoEb"
+          },
+          {
+            "elf_vma": "0x290bc4",
+            "symbol": "_ZN4sidb14SetHeaderParamImEEijNS_9HEADER_IDET_"
+          },
+          {
+            "elf_vma": "0x294924",
+            "symbol": "_ZN4sidb8GetValueINS_16ForDateViewValueEEEijNS_6COL_IDEjPT_"
+          },
+          {
+            "elf_vma": "0x2949fc",
+            "symbol": "_ZN4sidb20FindPosFromSortedSetINS_16ForDateViewValueEEEiPNS_3setENS_6COL_IDET_bbPj"
+          },
+          {
+            "elf_vma": "0x295070",
+            "symbol": "_ZN4sidb26InsertUniqueIdBasedOnValueINS_16ForDateViewValueEEEvPNS_3setEjNS_6COL_IDEj"
+          },
+          {
+            "elf_vma": "0x2a8760",
+            "symbol": "_ZN4sidb10GetRootSetEjPjNS_13ROOT_SET_TYPEEbbbPNS_3setE"
+          }
+        ],
+        "modeled_boundaries": [
+          "_ZN3mpr6thread6rwLock6rdlockEv",
+          "_ZN3mpr6thread6rwLock6unlockEv",
+          "_ZN3mpr6thread6rwLock6wrlockEv",
+          "_ZN4sidb12EqualToMultiINS_19ContentTypeInternalEE12SetConditionEPS1_j",
+          "_ZN4sidb18SetFlushAreaHeaderEj",
+          "_ZN4sidb3set5clearEv",
+          "_ZN4sidb3set6insertEjj",
+          "_ZN4sidb3set9push_backEj",
+          "_ZN4sidb7refererD1Ev",
+          "_ZNK4sidb3set2atEj",
+          "_ZNK4sidb3set4sizeEv",
+          "_ZdlPv",
+          "_ZdlPvm",
+          "_Znwm",
+          "memcpy",
+          "osal_thread_id",
+          "pthread_mutex_init",
+          "pthread_mutexattr_init",
+          "pthread_mutexattr_settype",
+          "sidb_debug_logging_0x2896c0",
+          "snprintf",
+          "strncpy",
+          "strnlen",
+          "strstr"
+        ],
+        "guest_database_changed_ranges": [],
+        "modeled_set_storage_not_modeled_selection_or_comparator": true,
+        "runtime_onmem_flags_initialized_zero": true,
+        "header_8010_was_not_copied_from_observed_after_database": true
+      },
+      "database_sha256": "651cbd21718fca832e22b94b6d7d1a0a15b4435a07fab6867b1e5f14e72ae51c"
+    },
+    {
+      "clip": "C6519",
+      "original_delete": {
+        "return_u32": 0,
+        "original_executable_sections_unchanged": true,
+        "modeled_boundaries": [
+          {
+            "kind": "modeled_runtime_only",
+            "symbol": "osal_thread_id"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN4sidb21evtRecordChangedParamC1Ev",
+            "target": "0x28a4d4"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN4sidb22GetMediaIdFromUniqueIdEjPj",
+            "target": "0x28d6b4"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN4sidb26GetDriveLetterFromUniqueIdEjPc",
+            "target": "0x28d2d4"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN3mpr8msidconv25GetMediaIDFromDriveLetterEc",
+            "target": "0x28a520"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN3mpr8msidconv9GetSlotIDEj",
+            "target": "0x9ad68"
+          },
+          {
+            "kind": "modeled_runtime_only",
+            "symbol": "_ZN3mpr6thread10normalLock4lockEv"
+          },
+          {
+            "kind": "modeled_runtime_only",
+            "symbol": "_ZN3mpr6thread10normalLock6unlockEv"
+          },
+          {
+            "kind": "modeled_runtime_only",
+            "symbol": "_ZN3mpr6thread6rwLock6wrlockEv"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZNK4sidb15headerStructure12IsTrueBitmapEj",
+            "target": "0x28a8a4"
+          },
+          {
+            "kind": "modeled_runtime_only",
+            "symbol": "_ZN3mpr4time6GetLTMEPN9DefStruct9LocalTimeE"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN4sidb33ConvDefStructLocalTime2SiDBUInt64ERKN9DefStruct9LocalTimeE",
+            "target": "0xaa87c"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+            "target": "0x28b45c"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN4sidb34DecrementArrayBinaryRecordRefCountEjPNS_13fileStructureEj",
+            "target": "0x291718"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+            "target": "0x28b45c"
+          },
+          {
+            "kind": "modeled_runtime_only",
+            "symbol": "_ZN4sidb12SetFlushAreaEjj"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN4sidb19DecrementContentNumEjNS_19ContentTypeInternalE",
+            "target": "0x28b7ec"
+          },
+          {
+            "kind": "modeled_libc",
+            "symbol": "memset"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+            "target": "0x28b45c"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+            "target": "0x28b45c"
+          },
+          {
+            "kind": "modeled_runtime_only",
+            "symbol": "_ZN4sidb18SetFlushAreaHeaderEj"
+          },
+          {
+            "kind": "modeled_runtime_only",
+            "symbol": "_ZN4sidb12SetFlushAreaEjj"
+          },
+          {
+            "kind": "modeled_runtime_only",
+            "symbol": "_ZN3mpr6thread6rwLock6unlockEv"
+          },
+          {
+            "kind": "modeled_runtime_only",
+            "symbol": "_ZN3mpr6thread10normalLock4lockEv"
+          },
+          {
+            "kind": "modeled_runtime_only",
+            "symbol": "_ZN3mpr6thread10normalLock6unlockEv"
+          }
+        ],
+        "original_record_mutation_and_checksum_instructions_executed": true
+      },
+      "postlude": {
+        "entry_elf_vma": "0xad3a0",
+        "stop_elf_vma": "0xad414",
+        "ordered_remaining_content": [
+          {
+            "unique_id": "0x41020001",
+            "record": 1,
+            "content_type": 1,
+            "number": 1
+          },
+          {
+            "unique_id": "0x41020004",
+            "record": 4,
+            "content_type": 1,
+            "number": 2
+          },
+          {
+            "unique_id": "0x41020005",
+            "record": 5,
+            "content_type": 1,
+            "number": 3
+          },
+          {
+            "unique_id": "0x41020006",
+            "record": 6,
+            "content_type": 1,
+            "number": 4
+          },
+          {
+            "unique_id": "0x41020007",
+            "record": 7,
+            "content_type": 1,
+            "number": 5
+          },
+          {
+            "unique_id": "0x41020008",
+            "record": 8,
+            "content_type": 1,
+            "number": 6
+          },
+          {
+            "unique_id": "0x41020009",
+            "record": 9,
+            "content_type": 1,
+            "number": 7
+          },
+          {
+            "unique_id": "0x4102000a",
+            "record": 10,
+            "content_type": 1,
+            "number": 8
+          },
+          {
+            "unique_id": "0x4102000c",
+            "record": 12,
+            "content_type": 1,
+            "number": 9
+          },
+          {
+            "unique_id": "0x4102000d",
+            "record": 13,
+            "content_type": 1,
+            "number": 10
+          },
+          {
+            "unique_id": "0x4102000e",
+            "record": 14,
+            "content_type": 1,
+            "number": 11
+          },
+          {
+            "unique_id": "0x4102000f",
+            "record": 15,
+            "content_type": 1,
+            "number": 12
+          },
+          {
+            "unique_id": "0x41020010",
+            "record": 16,
+            "content_type": 1,
+            "number": 13
+          },
+          {
+            "unique_id": "0x41020011",
+            "record": 17,
+            "content_type": 1,
+            "number": 14
+          },
+          {
+            "unique_id": "0x41020012",
+            "record": 18,
+            "content_type": 1,
+            "number": 15
+          },
+          {
+            "unique_id": "0x41020013",
+            "record": 19,
+            "content_type": 1,
+            "number": 16
+          },
+          {
+            "unique_id": "0x41020014",
+            "record": 20,
+            "content_type": 1,
+            "number": 17
+          },
+          {
+            "unique_id": "0x41020015",
+            "record": 21,
+            "content_type": 1,
+            "number": 18
+          },
+          {
+            "unique_id": "0x41020016",
+            "record": 22,
+            "content_type": 1,
+            "number": 19
+          },
+          {
+            "unique_id": "0x41020022",
+            "record": 34,
+            "content_type": 2,
+            "number": 5852
+          },
+          {
+            "unique_id": "0x41020017",
+            "record": 23,
+            "content_type": 1,
+            "number": 20
+          },
+          {
+            "unique_id": "0x41020027",
+            "record": 39,
+            "content_type": 2,
+            "number": 5857
+          },
+          {
+            "unique_id": "0x41020026",
+            "record": 38,
+            "content_type": 2,
+            "number": 5856
+          },
+          {
+            "unique_id": "0x41020028",
+            "record": 40,
+            "content_type": 2,
+            "number": 5858
+          },
+          {
+            "unique_id": "0x41020029",
+            "record": 41,
+            "content_type": 2,
+            "number": 5859
+          },
+          {
+            "unique_id": "0x4102002a",
+            "record": 42,
+            "content_type": 2,
+            "number": 5860
+          },
+          {
+            "unique_id": "0x41020023",
+            "record": 35,
+            "content_type": 2,
+            "number": 5853
+          },
+          {
+            "unique_id": "0x41020024",
+            "record": 36,
+            "content_type": 2,
+            "number": 5854
+          },
+          {
+            "unique_id": "0x41020025",
+            "record": 37,
+            "content_type": 2,
+            "number": 5855
+          },
+          {
+            "unique_id": "0x41020021",
+            "record": 33,
+            "content_type": 2,
+            "number": 5850
+          },
+          {
+            "unique_id": "0x4102002e",
+            "record": 46,
+            "content_type": 2,
+            "number": 6347
+          },
+          {
+            "unique_id": "0x4102002f",
+            "record": 47,
+            "content_type": 2,
+            "number": 6348
+          },
+          {
+            "unique_id": "0x41020036",
+            "record": 54,
+            "content_type": 2,
+            "number": 6354
+          },
+          {
+            "unique_id": "0x41020037",
+            "record": 55,
+            "content_type": 2,
+            "number": 6355
+          },
+          {
+            "unique_id": "0x41020038",
+            "record": 56,
+            "content_type": 2,
+            "number": 6356
+          },
+          {
+            "unique_id": "0x41020039",
+            "record": 57,
+            "content_type": 2,
+            "number": 6357
+          },
+          {
+            "unique_id": "0x4102003a",
+            "record": 58,
+            "content_type": 2,
+            "number": 6358
+          },
+          {
+            "unique_id": "0x41020018",
+            "record": 24,
+            "content_type": 1,
+            "number": 1
+          },
+          {
+            "unique_id": "0x41020019",
+            "record": 25,
+            "content_type": 1,
+            "number": 2
+          },
+          {
+            "unique_id": "0x4102001a",
+            "record": 26,
+            "content_type": 1,
+            "number": 3
+          },
+          {
+            "unique_id": "0x4102001b",
+            "record": 27,
+            "content_type": 2,
+            "number": 1
+          },
+          {
+            "unique_id": "0x4102003c",
+            "record": 60,
+            "content_type": 2,
+            "number": 4
+          },
+          {
+            "unique_id": "0x4102003d",
+            "record": 61,
+            "content_type": 2,
+            "number": 6359
+          },
+          {
+            "unique_id": "0x41020040",
+            "record": 64,
+            "content_type": 2,
+            "number": 5
+          },
+          {
+            "unique_id": "0x41020042",
+            "record": 66,
+            "content_type": 2,
+            "number": 7
+          },
+          {
+            "unique_id": "0x4102002b",
+            "record": 43,
+            "content_type": 2,
+            "number": 5861
+          },
+          {
+            "unique_id": "0x4102002c",
+            "record": 44,
+            "content_type": 2,
+            "number": 5862
+          },
+          {
+            "unique_id": "0x41020043",
+            "record": 67,
+            "content_type": 2,
+            "number": 8
+          },
+          {
+            "unique_id": "0x41020046",
+            "record": 70,
+            "content_type": 2,
+            "number": 9
+          },
+          {
+            "unique_id": "0x41020049",
+            "record": 73,
+            "content_type": 2,
+            "number": 6499
+          },
+          {
+            "unique_id": "0x4102004b",
+            "record": 75,
+            "content_type": 2,
+            "number": 6500
+          },
+          {
+            "unique_id": "0x4102004c",
+            "record": 76,
+            "content_type": 2,
+            "number": 6501
+          },
+          {
+            "unique_id": "0x4102004e",
+            "record": 78,
+            "content_type": 2,
+            "number": 6502
+          },
+          {
+            "unique_id": "0x41020050",
+            "record": 80,
+            "content_type": 2,
+            "number": 6503
+          },
+          {
+            "unique_id": "0x41020052",
+            "record": 82,
+            "content_type": 2,
+            "number": 6504
+          },
+          {
+            "unique_id": "0x41020054",
+            "record": 84,
+            "content_type": 2,
+            "number": 6505
+          },
+          {
+            "unique_id": "0x41020056",
+            "record": 86,
+            "content_type": 2,
+            "number": 6506
+          },
+          {
+            "unique_id": "0x41020058",
+            "record": 88,
+            "content_type": 2,
+            "number": 6507
+          },
+          {
+            "unique_id": "0x41020059",
+            "record": 89,
+            "content_type": 2,
+            "number": 6508
+          },
+          {
+            "unique_id": "0x4102005a",
+            "record": 90,
+            "content_type": 2,
+            "number": 6509
+          },
+          {
+            "unique_id": "0x4102005b",
+            "record": 91,
+            "content_type": 2,
+            "number": 6510
+          },
+          {
+            "unique_id": "0x4102005d",
+            "record": 93,
+            "content_type": 2,
+            "number": 6512
+          },
+          {
+            "unique_id": "0x4102005e",
+            "record": 94,
+            "content_type": 2,
+            "number": 6513
+          },
+          {
+            "unique_id": "0x41020060",
+            "record": 96,
+            "content_type": 2,
+            "number": 6515
+          },
+          {
+            "unique_id": "0x41020062",
+            "record": 98,
+            "content_type": 2,
+            "number": 6518
+          },
+          {
+            "unique_id": "0x4102007f",
+            "record": 127,
+            "content_type": 2,
+            "number": 6520
+          },
+          {
+            "unique_id": "0x41020080",
+            "record": 128,
+            "content_type": 2,
+            "number": 6521
+          },
+          {
+            "unique_id": "0x4102007a",
+            "record": 122,
+            "content_type": 2,
+            "number": 6523
+          },
+          {
+            "unique_id": "0x4102007b",
+            "record": 123,
+            "content_type": 2,
+            "number": 6524
+          },
+          {
+            "unique_id": "0x41020084",
+            "record": 132,
+            "content_type": 2,
+            "number": 6522
+          },
+          {
+            "unique_id": "0x41020082",
+            "record": 130,
+            "content_type": 2,
+            "number": 10
+          },
+          {
+            "unique_id": "0x4102002d",
+            "record": 45,
+            "content_type": 2,
+            "number": 5865
+          },
+          {
+            "unique_id": "0x41020030",
+            "record": 48,
+            "content_type": 2,
+            "number": 6349
+          },
+          {
+            "unique_id": "0x41020031",
+            "record": 49,
+            "content_type": 2,
+            "number": 6350
+          },
+          {
+            "unique_id": "0x41020032",
+            "record": 50,
+            "content_type": 2,
+            "number": 6351
+          },
+          {
+            "unique_id": "0x41020035",
+            "record": 53,
+            "content_type": 2,
+            "number": 6353
+          }
+        ],
+        "selected_last": {
+          "unique_id": "0x41020035",
+          "record": 53,
+          "content_type": 2,
+          "number": 6353
+        },
+        "header_before": {
+          "raw": "0x667ec72fbdc00",
+          "year": 2026,
+          "month": 12,
+          "day": 14,
+          "hour": 11,
+          "minute": 59,
+          "second": 55,
+          "millisecond": 0,
+          "timezone_minutes": 180
+        },
+        "header_after": {
+          "raw": "0x667ec72fbdc00",
+          "year": 2026,
+          "month": 12,
+          "day": 14,
+          "hour": 11,
+          "minute": 59,
+          "second": 55,
+          "millisecond": 0,
+          "timezone_minutes": 180
+        },
+        "original_key_calls": [
+          {
+            "symbol": "_ZN4sidb10GetRootSetEjPjNS_13ROOT_SET_TYPEEbbbPNS_3setE",
+            "call_elf_vma": "0xad3c4",
+            "arguments": [
+              "0x1",
+              "0x20001000",
+              "0x1",
+              "0x0"
+            ]
+          },
+          {
+            "symbol": "_ZN4sidb6SelectEjjPNS_10recordInfoEb",
+            "call_elf_vma": "0xad3f8",
+            "arguments": [
+              "0xffffffff",
+              "0x41020035",
+              "0x3000a000",
+              "0x1"
+            ]
+          },
+          {
+            "symbol": "_ZN4sidb14SetHeaderParamImEEijNS_9HEADER_IDET_",
+            "call_elf_vma": "0xad410",
+            "arguments": [
+              "0x1",
+              "0x3",
+              "0x667ec72fbdc00",
+              "0x6600000000000"
+            ]
+          }
+        ],
+        "original_nested_reader_returns": [
+          {
+            "symbol": "_ZN4sidb21RestorateBinaryRecordEPKNS_13fileStructureEjPhjPj",
+            "entry_vma": "0x28e298",
+            "return_vma": "0x28ed78",
+            "arguments": [
+              "0x10000000",
+              "0x6b",
+              "0x3000ef58",
+              "0x28",
+              "0x3000ef50",
+              "0xc"
+            ],
+            "return_u32": 0
+          },
+          {
+            "symbol": "_ZN4sidb17RestorateFilePathEPKNS_13fileStructureEcjPcj",
+            "entry_vma": "0x28dcdc",
+            "return_vma": "0x28e05c",
+            "arguments": [
+              "0x10000000",
+              "0x41",
+              "0x1f",
+              "0x3000dee0",
+              "0x106",
+              "0x3000a00c"
+            ],
+            "return_u32": 0
+          },
+          {
+            "symbol": "_ZN4sidb17RestorateFilePathEPKNS_13fileStructureEcjPcj",
+            "entry_vma": "0x28dcdc",
+            "return_vma": "0x28e05c",
+            "arguments": [
+              "0x10000000",
+              "0x41",
+              "0x1e",
+              "0x3000dee0",
+              "0x106",
+              "0x3000a00c"
+            ],
+            "return_u32": 0
+          },
+          {
+            "symbol": "_ZN4sidb17RestorateFilePathEPKNS_13fileStructureEcjPcj",
+            "entry_vma": "0x28dcdc",
+            "return_vma": "0x28e05c",
+            "arguments": [
+              "0x10000000",
+              "0x41",
+              "0x1d",
+              "0x3000dee0",
+              "0x106",
+              "0x3000a00c"
+            ],
+            "return_u32": 0
+          },
+          {
+            "symbol": "_ZN4sidb26RestorateArrayBinaryRecordEPKNS_13fileStructureENS_16BinaryRecordTypeEjjPhj",
+            "entry_vma": "0x28e5ac",
+            "return_vma": "0x28f3b8",
+            "arguments": [
+              "0x10000000",
+              "0x2",
+              "0x68",
+              "0x1",
+              "0x3000a4f8",
+              "0x20"
+            ],
+            "return_u32": 0
+          }
+        ],
+        "original_executable_sections_unchanged": true,
+        "executed_original_entrypoints": [
+          {
+            "elf_vma": "0x99338",
+            "symbol": "_ZN4sidb10recordInfo5clearEv"
+          },
+          {
+            "elf_vma": "0xaa87c",
+            "symbol": "_ZN4sidb33ConvDefStructLocalTime2SiDBUInt64ERKN9DefStruct9LocalTimeE"
+          },
+          {
+            "elf_vma": "0x28a360",
+            "symbol": "_ZN4sidb33ConvSiDBUInt642DefStructLocalTimeEmaPN9DefStruct9LocalTimeE"
+          },
+          {
+            "elf_vma": "0x28a8a4",
+            "symbol": "_ZNK4sidb15headerStructure12IsTrueBitmapEj"
+          },
+          {
+            "elf_vma": "0x28a960",
+            "symbol": "_ZNK4sidb16ForDateViewValueeqERKS0_"
+          },
+          {
+            "elf_vma": "0x28a9a4",
+            "symbol": "_ZNK4sidb16ForDateViewValueltERKS0_"
+          },
+          {
+            "elf_vma": "0x28ab6c",
+            "symbol": "_ZN4sidb31ContentTypeInternal2ContentTypeENS_19ContentTypeInternalE"
+          },
+          {
+            "elf_vma": "0x28b144",
+            "symbol": "_ZN4sidb27sidb2defStruct_GopStructureENS_12GopStructureE"
+          },
+          {
+            "elf_vma": "0x28b164",
+            "symbol": "_ZN4sidb29sidb2defStruct_ColorPrimariesENS_14ColorPrimariesE"
+          },
+          {
+            "elf_vma": "0x28b1c4",
+            "symbol": "_ZN4sidb30sidb2defStruct_CodingEquationsENS_15CodingEquationsE"
+          },
+          {
+            "elf_vma": "0x28b21c",
+            "symbol": "_ZN4sidb25sidb2defStruct_AudioCodecENS_10AudioCodecE"
+          },
+          {
+            "elf_vma": "0x28b23c",
+            "symbol": "_ZN4sidb29sidb2defStruct_AudioBitLengthENS_14AudioBitLengthE"
+          },
+          {
+            "elf_vma": "0x28b25c",
+            "symbol": "_ZN4sidb32sidb2defStruct_AudioSamplingRateENS_17AudioSamplingRateE"
+          },
+          {
+            "elf_vma": "0x28b45c",
+            "symbol": "_ZN4sidb12CalcChecksumEPKhj"
+          },
+          {
+            "elf_vma": "0x28d2d4",
+            "symbol": "_ZN4sidb26GetDriveLetterFromUniqueIdEjPc"
+          },
+          {
+            "elf_vma": "0x28dcdc",
+            "symbol": "_ZN4sidb17RestorateFilePathEPKNS_13fileStructureEcjPcj"
+          },
+          {
+            "elf_vma": "0x28e298",
+            "symbol": "_ZN4sidb21RestorateBinaryRecordEPKNS_13fileStructureEjPhjPj"
+          },
+          {
+            "elf_vma": "0x28e5ac",
+            "symbol": "_ZN4sidb26RestorateArrayBinaryRecordEPKNS_13fileStructureENS_16BinaryRecordTypeEjjPhj"
+          },
+          {
+            "elf_vma": "0x28e698",
+            "symbol": "_ZN4sidb13RestorateUMIDEPhRKN9DefStruct9LocalTimeEPKhh"
+          },
+          {
+            "elf_vma": "0x28e754",
+            "symbol": "_ZN4sidb30ConvRecordStructure2RecordInfoEPKNS_13fileStructureEcjPKNS_15recordStructureEPNS_10recordInfoE"
+          },
+          {
+            "elf_vma": "0x28f550",
+            "symbol": "_ZN4sidb6SelectEjjPNS_10recordInfoEb"
+          },
+          {
+            "elf_vma": "0x290bc4",
+            "symbol": "_ZN4sidb14SetHeaderParamImEEijNS_9HEADER_IDET_"
+          },
+          {
+            "elf_vma": "0x294924",
+            "symbol": "_ZN4sidb8GetValueINS_16ForDateViewValueEEEijNS_6COL_IDEjPT_"
+          },
+          {
+            "elf_vma": "0x2949fc",
+            "symbol": "_ZN4sidb20FindPosFromSortedSetINS_16ForDateViewValueEEEiPNS_3setENS_6COL_IDET_bbPj"
+          },
+          {
+            "elf_vma": "0x295070",
+            "symbol": "_ZN4sidb26InsertUniqueIdBasedOnValueINS_16ForDateViewValueEEEvPNS_3setEjNS_6COL_IDEj"
+          },
+          {
+            "elf_vma": "0x2a8760",
+            "symbol": "_ZN4sidb10GetRootSetEjPjNS_13ROOT_SET_TYPEEbbbPNS_3setE"
+          }
+        ],
+        "modeled_boundaries": [
+          "_ZN3mpr6thread6rwLock6rdlockEv",
+          "_ZN3mpr6thread6rwLock6unlockEv",
+          "_ZN3mpr6thread6rwLock6wrlockEv",
+          "_ZN4sidb12EqualToMultiINS_19ContentTypeInternalEE12SetConditionEPS1_j",
+          "_ZN4sidb18SetFlushAreaHeaderEj",
+          "_ZN4sidb3set5clearEv",
+          "_ZN4sidb3set6insertEjj",
+          "_ZN4sidb3set9push_backEj",
+          "_ZN4sidb7refererD1Ev",
+          "_ZNK4sidb3set2atEj",
+          "_ZNK4sidb3set4sizeEv",
+          "_ZdlPv",
+          "_ZdlPvm",
+          "_Znwm",
+          "memcpy",
+          "osal_thread_id",
+          "pthread_mutex_init",
+          "pthread_mutexattr_init",
+          "pthread_mutexattr_settype",
+          "sidb_debug_logging_0x2896c0",
+          "snprintf",
+          "strncpy",
+          "strnlen",
+          "strstr"
+        ],
+        "guest_database_changed_ranges": [],
+        "modeled_set_storage_not_modeled_selection_or_comparator": true,
+        "runtime_onmem_flags_initialized_zero": true,
+        "header_8010_was_not_copied_from_observed_after_database": true
+      },
+      "database_sha256": "0697d60652cc5ab788349a655278af66225b68576cac46545a525ab9b693d088"
+    },
+    {
+      "clip": "C6522",
+      "original_delete": {
+        "return_u32": 0,
+        "original_executable_sections_unchanged": true,
+        "modeled_boundaries": [
+          {
+            "kind": "modeled_runtime_only",
+            "symbol": "osal_thread_id"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN4sidb21evtRecordChangedParamC1Ev",
+            "target": "0x28a4d4"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN4sidb22GetMediaIdFromUniqueIdEjPj",
+            "target": "0x28d6b4"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN4sidb26GetDriveLetterFromUniqueIdEjPc",
+            "target": "0x28d2d4"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN3mpr8msidconv25GetMediaIDFromDriveLetterEc",
+            "target": "0x28a520"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN3mpr8msidconv9GetSlotIDEj",
+            "target": "0x9ad68"
+          },
+          {
+            "kind": "modeled_runtime_only",
+            "symbol": "_ZN3mpr6thread10normalLock4lockEv"
+          },
+          {
+            "kind": "modeled_runtime_only",
+            "symbol": "_ZN3mpr6thread10normalLock6unlockEv"
+          },
+          {
+            "kind": "modeled_runtime_only",
+            "symbol": "_ZN3mpr6thread6rwLock6wrlockEv"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZNK4sidb15headerStructure12IsTrueBitmapEj",
+            "target": "0x28a8a4"
+          },
+          {
+            "kind": "modeled_runtime_only",
+            "symbol": "_ZN3mpr4time6GetLTMEPN9DefStruct9LocalTimeE"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN4sidb33ConvDefStructLocalTime2SiDBUInt64ERKN9DefStruct9LocalTimeE",
+            "target": "0xaa87c"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+            "target": "0x28b45c"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN4sidb19DecrementContentNumEjNS_19ContentTypeInternalE",
+            "target": "0x28b7ec"
+          },
+          {
+            "kind": "modeled_libc",
+            "symbol": "memset"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+            "target": "0x28b45c"
+          },
+          {
+            "kind": "original_internal_plt",
+            "symbol": "_ZN4sidb12CalcChecksumEPKhj",
+            "target": "0x28b45c"
+          },
+          {
+            "kind": "modeled_runtime_only",
+            "symbol": "_ZN4sidb18SetFlushAreaHeaderEj"
+          },
+          {
+            "kind": "modeled_runtime_only",
+            "symbol": "_ZN4sidb12SetFlushAreaEjj"
+          },
+          {
+            "kind": "modeled_runtime_only",
+            "symbol": "_ZN3mpr6thread6rwLock6unlockEv"
+          },
+          {
+            "kind": "modeled_runtime_only",
+            "symbol": "_ZN3mpr6thread10normalLock4lockEv"
+          },
+          {
+            "kind": "modeled_runtime_only",
+            "symbol": "_ZN3mpr6thread10normalLock6unlockEv"
+          }
+        ],
+        "original_record_mutation_and_checksum_instructions_executed": true
+      },
+      "postlude": {
+        "entry_elf_vma": "0xad3a0",
+        "stop_elf_vma": "0xad414",
+        "ordered_remaining_content": [
+          {
+            "unique_id": "0x41020001",
+            "record": 1,
+            "content_type": 1,
+            "number": 1
+          },
+          {
+            "unique_id": "0x41020004",
+            "record": 4,
+            "content_type": 1,
+            "number": 2
+          },
+          {
+            "unique_id": "0x41020005",
+            "record": 5,
+            "content_type": 1,
+            "number": 3
+          },
+          {
+            "unique_id": "0x41020006",
+            "record": 6,
+            "content_type": 1,
+            "number": 4
+          },
+          {
+            "unique_id": "0x41020007",
+            "record": 7,
+            "content_type": 1,
+            "number": 5
+          },
+          {
+            "unique_id": "0x41020008",
+            "record": 8,
+            "content_type": 1,
+            "number": 6
+          },
+          {
+            "unique_id": "0x41020009",
+            "record": 9,
+            "content_type": 1,
+            "number": 7
+          },
+          {
+            "unique_id": "0x4102000a",
+            "record": 10,
+            "content_type": 1,
+            "number": 8
+          },
+          {
+            "unique_id": "0x4102000c",
+            "record": 12,
+            "content_type": 1,
+            "number": 9
+          },
+          {
+            "unique_id": "0x4102000d",
+            "record": 13,
+            "content_type": 1,
+            "number": 10
+          },
+          {
+            "unique_id": "0x4102000e",
+            "record": 14,
+            "content_type": 1,
+            "number": 11
+          },
+          {
+            "unique_id": "0x4102000f",
+            "record": 15,
+            "content_type": 1,
+            "number": 12
+          },
+          {
+            "unique_id": "0x41020010",
+            "record": 16,
+            "content_type": 1,
+            "number": 13
+          },
+          {
+            "unique_id": "0x41020011",
+            "record": 17,
+            "content_type": 1,
+            "number": 14
+          },
+          {
+            "unique_id": "0x41020012",
+            "record": 18,
+            "content_type": 1,
+            "number": 15
+          },
+          {
+            "unique_id": "0x41020013",
+            "record": 19,
+            "content_type": 1,
+            "number": 16
+          },
+          {
+            "unique_id": "0x41020014",
+            "record": 20,
+            "content_type": 1,
+            "number": 17
+          },
+          {
+            "unique_id": "0x41020015",
+            "record": 21,
+            "content_type": 1,
+            "number": 18
+          },
+          {
+            "unique_id": "0x41020016",
+            "record": 22,
+            "content_type": 1,
+            "number": 19
+          },
+          {
+            "unique_id": "0x41020022",
+            "record": 34,
+            "content_type": 2,
+            "number": 5852
+          },
+          {
+            "unique_id": "0x41020017",
+            "record": 23,
+            "content_type": 1,
+            "number": 20
+          },
+          {
+            "unique_id": "0x41020027",
+            "record": 39,
+            "content_type": 2,
+            "number": 5857
+          },
+          {
+            "unique_id": "0x41020026",
+            "record": 38,
+            "content_type": 2,
+            "number": 5856
+          },
+          {
+            "unique_id": "0x41020028",
+            "record": 40,
+            "content_type": 2,
+            "number": 5858
+          },
+          {
+            "unique_id": "0x41020029",
+            "record": 41,
+            "content_type": 2,
+            "number": 5859
+          },
+          {
+            "unique_id": "0x4102002a",
+            "record": 42,
+            "content_type": 2,
+            "number": 5860
+          },
+          {
+            "unique_id": "0x41020023",
+            "record": 35,
+            "content_type": 2,
+            "number": 5853
+          },
+          {
+            "unique_id": "0x41020024",
+            "record": 36,
+            "content_type": 2,
+            "number": 5854
+          },
+          {
+            "unique_id": "0x41020025",
+            "record": 37,
+            "content_type": 2,
+            "number": 5855
+          },
+          {
+            "unique_id": "0x41020021",
+            "record": 33,
+            "content_type": 2,
+            "number": 5850
+          },
+          {
+            "unique_id": "0x4102002e",
+            "record": 46,
+            "content_type": 2,
+            "number": 6347
+          },
+          {
+            "unique_id": "0x4102002f",
+            "record": 47,
+            "content_type": 2,
+            "number": 6348
+          },
+          {
+            "unique_id": "0x41020036",
+            "record": 54,
+            "content_type": 2,
+            "number": 6354
+          },
+          {
+            "unique_id": "0x41020037",
+            "record": 55,
+            "content_type": 2,
+            "number": 6355
+          },
+          {
+            "unique_id": "0x41020038",
+            "record": 56,
+            "content_type": 2,
+            "number": 6356
+          },
+          {
+            "unique_id": "0x41020039",
+            "record": 57,
+            "content_type": 2,
+            "number": 6357
+          },
+          {
+            "unique_id": "0x4102003a",
+            "record": 58,
+            "content_type": 2,
+            "number": 6358
+          },
+          {
+            "unique_id": "0x41020018",
+            "record": 24,
+            "content_type": 1,
+            "number": 1
+          },
+          {
+            "unique_id": "0x41020019",
+            "record": 25,
+            "content_type": 1,
+            "number": 2
+          },
+          {
+            "unique_id": "0x4102001a",
+            "record": 26,
+            "content_type": 1,
+            "number": 3
+          },
+          {
+            "unique_id": "0x4102001b",
+            "record": 27,
+            "content_type": 2,
+            "number": 1
+          },
+          {
+            "unique_id": "0x4102003c",
+            "record": 60,
+            "content_type": 2,
+            "number": 4
+          },
+          {
+            "unique_id": "0x4102003d",
+            "record": 61,
+            "content_type": 2,
+            "number": 6359
+          },
+          {
+            "unique_id": "0x41020040",
+            "record": 64,
+            "content_type": 2,
+            "number": 5
+          },
+          {
+            "unique_id": "0x41020042",
+            "record": 66,
+            "content_type": 2,
+            "number": 7
+          },
+          {
+            "unique_id": "0x4102002b",
+            "record": 43,
+            "content_type": 2,
+            "number": 5861
+          },
+          {
+            "unique_id": "0x4102002c",
+            "record": 44,
+            "content_type": 2,
+            "number": 5862
+          },
+          {
+            "unique_id": "0x41020043",
+            "record": 67,
+            "content_type": 2,
+            "number": 8
+          },
+          {
+            "unique_id": "0x41020046",
+            "record": 70,
+            "content_type": 2,
+            "number": 9
+          },
+          {
+            "unique_id": "0x41020049",
+            "record": 73,
+            "content_type": 2,
+            "number": 6499
+          },
+          {
+            "unique_id": "0x4102004b",
+            "record": 75,
+            "content_type": 2,
+            "number": 6500
+          },
+          {
+            "unique_id": "0x4102004c",
+            "record": 76,
+            "content_type": 2,
+            "number": 6501
+          },
+          {
+            "unique_id": "0x4102004e",
+            "record": 78,
+            "content_type": 2,
+            "number": 6502
+          },
+          {
+            "unique_id": "0x41020050",
+            "record": 80,
+            "content_type": 2,
+            "number": 6503
+          },
+          {
+            "unique_id": "0x41020052",
+            "record": 82,
+            "content_type": 2,
+            "number": 6504
+          },
+          {
+            "unique_id": "0x41020054",
+            "record": 84,
+            "content_type": 2,
+            "number": 6505
+          },
+          {
+            "unique_id": "0x41020056",
+            "record": 86,
+            "content_type": 2,
+            "number": 6506
+          },
+          {
+            "unique_id": "0x41020058",
+            "record": 88,
+            "content_type": 2,
+            "number": 6507
+          },
+          {
+            "unique_id": "0x41020059",
+            "record": 89,
+            "content_type": 2,
+            "number": 6508
+          },
+          {
+            "unique_id": "0x4102005a",
+            "record": 90,
+            "content_type": 2,
+            "number": 6509
+          },
+          {
+            "unique_id": "0x4102005b",
+            "record": 91,
+            "content_type": 2,
+            "number": 6510
+          },
+          {
+            "unique_id": "0x4102005d",
+            "record": 93,
+            "content_type": 2,
+            "number": 6512
+          },
+          {
+            "unique_id": "0x4102005e",
+            "record": 94,
+            "content_type": 2,
+            "number": 6513
+          },
+          {
+            "unique_id": "0x41020060",
+            "record": 96,
+            "content_type": 2,
+            "number": 6515
+          },
+          {
+            "unique_id": "0x41020062",
+            "record": 98,
+            "content_type": 2,
+            "number": 6518
+          },
+          {
+            "unique_id": "0x4102007f",
+            "record": 127,
+            "content_type": 2,
+            "number": 6520
+          },
+          {
+            "unique_id": "0x41020080",
+            "record": 128,
+            "content_type": 2,
+            "number": 6521
+          },
+          {
+            "unique_id": "0x4102007a",
+            "record": 122,
+            "content_type": 2,
+            "number": 6523
+          },
+          {
+            "unique_id": "0x4102007b",
+            "record": 123,
+            "content_type": 2,
+            "number": 6524
+          },
+          {
+            "unique_id": "0x41020082",
+            "record": 130,
+            "content_type": 2,
+            "number": 10
+          },
+          {
+            "unique_id": "0x4102002d",
+            "record": 45,
+            "content_type": 2,
+            "number": 5865
+          },
+          {
+            "unique_id": "0x41020030",
+            "record": 48,
+            "content_type": 2,
+            "number": 6349
+          },
+          {
+            "unique_id": "0x41020031",
+            "record": 49,
+            "content_type": 2,
+            "number": 6350
+          },
+          {
+            "unique_id": "0x41020032",
+            "record": 50,
+            "content_type": 2,
+            "number": 6351
+          },
+          {
+            "unique_id": "0x41020035",
+            "record": 53,
+            "content_type": 2,
+            "number": 6353
+          }
+        ],
+        "selected_last": {
+          "unique_id": "0x41020035",
+          "record": 53,
+          "content_type": 2,
+          "number": 6353
+        },
+        "header_before": {
+          "raw": "0x667ec72fbdc00",
+          "year": 2026,
+          "month": 12,
+          "day": 14,
+          "hour": 11,
+          "minute": 59,
+          "second": 55,
+          "millisecond": 0,
+          "timezone_minutes": 180
+        },
+        "header_after": {
+          "raw": "0x667ec72fbdc00",
+          "year": 2026,
+          "month": 12,
+          "day": 14,
+          "hour": 11,
+          "minute": 59,
+          "second": 55,
+          "millisecond": 0,
+          "timezone_minutes": 180
+        },
+        "original_key_calls": [
+          {
+            "symbol": "_ZN4sidb10GetRootSetEjPjNS_13ROOT_SET_TYPEEbbbPNS_3setE",
+            "call_elf_vma": "0xad3c4",
+            "arguments": [
+              "0x1",
+              "0x20001000",
+              "0x1",
+              "0x0"
+            ]
+          },
+          {
+            "symbol": "_ZN4sidb6SelectEjjPNS_10recordInfoEb",
+            "call_elf_vma": "0xad3f8",
+            "arguments": [
+              "0xffffffff",
+              "0x41020035",
+              "0x3000a000",
+              "0x1"
+            ]
+          },
+          {
+            "symbol": "_ZN4sidb14SetHeaderParamImEEijNS_9HEADER_IDET_",
+            "call_elf_vma": "0xad410",
+            "arguments": [
+              "0x1",
+              "0x3",
+              "0x667ec72fbdc00",
+              "0x6600000000000"
+            ]
+          }
+        ],
+        "original_nested_reader_returns": [
+          {
+            "symbol": "_ZN4sidb21RestorateBinaryRecordEPKNS_13fileStructureEjPhjPj",
+            "entry_vma": "0x28e298",
+            "return_vma": "0x28ed78",
+            "arguments": [
+              "0x10000000",
+              "0x6b",
+              "0x3000ef58",
+              "0x28",
+              "0x3000ef50",
+              "0xc"
+            ],
+            "return_u32": 0
+          },
+          {
+            "symbol": "_ZN4sidb17RestorateFilePathEPKNS_13fileStructureEcjPcj",
+            "entry_vma": "0x28dcdc",
+            "return_vma": "0x28e05c",
+            "arguments": [
+              "0x10000000",
+              "0x41",
+              "0x1f",
+              "0x3000dee0",
+              "0x106",
+              "0x3000a00c"
+            ],
+            "return_u32": 0
+          },
+          {
+            "symbol": "_ZN4sidb17RestorateFilePathEPKNS_13fileStructureEcjPcj",
+            "entry_vma": "0x28dcdc",
+            "return_vma": "0x28e05c",
+            "arguments": [
+              "0x10000000",
+              "0x41",
+              "0x1e",
+              "0x3000dee0",
+              "0x106",
+              "0x3000a00c"
+            ],
+            "return_u32": 0
+          },
+          {
+            "symbol": "_ZN4sidb17RestorateFilePathEPKNS_13fileStructureEcjPcj",
+            "entry_vma": "0x28dcdc",
+            "return_vma": "0x28e05c",
+            "arguments": [
+              "0x10000000",
+              "0x41",
+              "0x1d",
+              "0x3000dee0",
+              "0x106",
+              "0x3000a00c"
+            ],
+            "return_u32": 0
+          },
+          {
+            "symbol": "_ZN4sidb26RestorateArrayBinaryRecordEPKNS_13fileStructureENS_16BinaryRecordTypeEjjPhj",
+            "entry_vma": "0x28e5ac",
+            "return_vma": "0x28f3b8",
+            "arguments": [
+              "0x10000000",
+              "0x2",
+              "0x68",
+              "0x1",
+              "0x3000a4f8",
+              "0x20"
+            ],
+            "return_u32": 0
+          }
+        ],
+        "original_executable_sections_unchanged": true,
+        "executed_original_entrypoints": [
+          {
+            "elf_vma": "0x99338",
+            "symbol": "_ZN4sidb10recordInfo5clearEv"
+          },
+          {
+            "elf_vma": "0xaa87c",
+            "symbol": "_ZN4sidb33ConvDefStructLocalTime2SiDBUInt64ERKN9DefStruct9LocalTimeE"
+          },
+          {
+            "elf_vma": "0x28a360",
+            "symbol": "_ZN4sidb33ConvSiDBUInt642DefStructLocalTimeEmaPN9DefStruct9LocalTimeE"
+          },
+          {
+            "elf_vma": "0x28a8a4",
+            "symbol": "_ZNK4sidb15headerStructure12IsTrueBitmapEj"
+          },
+          {
+            "elf_vma": "0x28a960",
+            "symbol": "_ZNK4sidb16ForDateViewValueeqERKS0_"
+          },
+          {
+            "elf_vma": "0x28a9a4",
+            "symbol": "_ZNK4sidb16ForDateViewValueltERKS0_"
+          },
+          {
+            "elf_vma": "0x28ab6c",
+            "symbol": "_ZN4sidb31ContentTypeInternal2ContentTypeENS_19ContentTypeInternalE"
+          },
+          {
+            "elf_vma": "0x28b144",
+            "symbol": "_ZN4sidb27sidb2defStruct_GopStructureENS_12GopStructureE"
+          },
+          {
+            "elf_vma": "0x28b164",
+            "symbol": "_ZN4sidb29sidb2defStruct_ColorPrimariesENS_14ColorPrimariesE"
+          },
+          {
+            "elf_vma": "0x28b1c4",
+            "symbol": "_ZN4sidb30sidb2defStruct_CodingEquationsENS_15CodingEquationsE"
+          },
+          {
+            "elf_vma": "0x28b21c",
+            "symbol": "_ZN4sidb25sidb2defStruct_AudioCodecENS_10AudioCodecE"
+          },
+          {
+            "elf_vma": "0x28b23c",
+            "symbol": "_ZN4sidb29sidb2defStruct_AudioBitLengthENS_14AudioBitLengthE"
+          },
+          {
+            "elf_vma": "0x28b25c",
+            "symbol": "_ZN4sidb32sidb2defStruct_AudioSamplingRateENS_17AudioSamplingRateE"
+          },
+          {
+            "elf_vma": "0x28b45c",
+            "symbol": "_ZN4sidb12CalcChecksumEPKhj"
+          },
+          {
+            "elf_vma": "0x28d2d4",
+            "symbol": "_ZN4sidb26GetDriveLetterFromUniqueIdEjPc"
+          },
+          {
+            "elf_vma": "0x28dcdc",
+            "symbol": "_ZN4sidb17RestorateFilePathEPKNS_13fileStructureEcjPcj"
+          },
+          {
+            "elf_vma": "0x28e298",
+            "symbol": "_ZN4sidb21RestorateBinaryRecordEPKNS_13fileStructureEjPhjPj"
+          },
+          {
+            "elf_vma": "0x28e5ac",
+            "symbol": "_ZN4sidb26RestorateArrayBinaryRecordEPKNS_13fileStructureENS_16BinaryRecordTypeEjjPhj"
+          },
+          {
+            "elf_vma": "0x28e698",
+            "symbol": "_ZN4sidb13RestorateUMIDEPhRKN9DefStruct9LocalTimeEPKhh"
+          },
+          {
+            "elf_vma": "0x28e754",
+            "symbol": "_ZN4sidb30ConvRecordStructure2RecordInfoEPKNS_13fileStructureEcjPKNS_15recordStructureEPNS_10recordInfoE"
+          },
+          {
+            "elf_vma": "0x28f550",
+            "symbol": "_ZN4sidb6SelectEjjPNS_10recordInfoEb"
+          },
+          {
+            "elf_vma": "0x290bc4",
+            "symbol": "_ZN4sidb14SetHeaderParamImEEijNS_9HEADER_IDET_"
+          },
+          {
+            "elf_vma": "0x294924",
+            "symbol": "_ZN4sidb8GetValueINS_16ForDateViewValueEEEijNS_6COL_IDEjPT_"
+          },
+          {
+            "elf_vma": "0x2949fc",
+            "symbol": "_ZN4sidb20FindPosFromSortedSetINS_16ForDateViewValueEEEiPNS_3setENS_6COL_IDET_bbPj"
+          },
+          {
+            "elf_vma": "0x295070",
+            "symbol": "_ZN4sidb26InsertUniqueIdBasedOnValueINS_16ForDateViewValueEEEvPNS_3setEjNS_6COL_IDEj"
+          },
+          {
+            "elf_vma": "0x2a8760",
+            "symbol": "_ZN4sidb10GetRootSetEjPjNS_13ROOT_SET_TYPEEbbbPNS_3setE"
+          }
+        ],
+        "modeled_boundaries": [
+          "_ZN3mpr6thread6rwLock6rdlockEv",
+          "_ZN3mpr6thread6rwLock6unlockEv",
+          "_ZN3mpr6thread6rwLock6wrlockEv",
+          "_ZN4sidb12EqualToMultiINS_19ContentTypeInternalEE12SetConditionEPS1_j",
+          "_ZN4sidb18SetFlushAreaHeaderEj",
+          "_ZN4sidb3set5clearEv",
+          "_ZN4sidb3set6insertEjj",
+          "_ZN4sidb3set9push_backEj",
+          "_ZN4sidb7refererD1Ev",
+          "_ZNK4sidb3set2atEj",
+          "_ZNK4sidb3set4sizeEv",
+          "_ZdlPv",
+          "_ZdlPvm",
+          "_Znwm",
+          "memcpy",
+          "osal_thread_id",
+          "pthread_mutex_init",
+          "pthread_mutexattr_init",
+          "pthread_mutexattr_settype",
+          "sidb_debug_logging_0x2896c0",
+          "snprintf",
+          "strncpy",
+          "strnlen",
+          "strstr"
+        ],
+        "guest_database_changed_ranges": [],
+        "modeled_set_storage_not_modeled_selection_or_comparator": true,
+        "runtime_onmem_flags_initialized_zero": true,
+        "header_8010_was_not_copied_from_observed_after_database": true
+      },
+      "database_sha256": "70dd01c37a957a4c144f2cd77a446751d3cde930a342939db6f1d7edc6f2f680"
+    }
+  ],
+  "postlude_without_deletion": {
+    "entry_elf_vma": "0xad3a0",
+    "stop_elf_vma": "0xad414",
+    "ordered_remaining_content": [
+      {
+        "unique_id": "0x41020001",
+        "record": 1,
+        "content_type": 1,
+        "number": 1
+      },
+      {
+        "unique_id": "0x41020004",
+        "record": 4,
+        "content_type": 1,
+        "number": 2
+      },
+      {
+        "unique_id": "0x41020005",
+        "record": 5,
+        "content_type": 1,
+        "number": 3
+      },
+      {
+        "unique_id": "0x41020006",
+        "record": 6,
+        "content_type": 1,
+        "number": 4
+      },
+      {
+        "unique_id": "0x41020007",
+        "record": 7,
+        "content_type": 1,
+        "number": 5
+      },
+      {
+        "unique_id": "0x41020008",
+        "record": 8,
+        "content_type": 1,
+        "number": 6
+      },
+      {
+        "unique_id": "0x41020009",
+        "record": 9,
+        "content_type": 1,
+        "number": 7
+      },
+      {
+        "unique_id": "0x4102000a",
+        "record": 10,
+        "content_type": 1,
+        "number": 8
+      },
+      {
+        "unique_id": "0x4102000c",
+        "record": 12,
+        "content_type": 1,
+        "number": 9
+      },
+      {
+        "unique_id": "0x4102000d",
+        "record": 13,
+        "content_type": 1,
+        "number": 10
+      },
+      {
+        "unique_id": "0x4102000e",
+        "record": 14,
+        "content_type": 1,
+        "number": 11
+      },
+      {
+        "unique_id": "0x4102000f",
+        "record": 15,
+        "content_type": 1,
+        "number": 12
+      },
+      {
+        "unique_id": "0x41020010",
+        "record": 16,
+        "content_type": 1,
+        "number": 13
+      },
+      {
+        "unique_id": "0x41020011",
+        "record": 17,
+        "content_type": 1,
+        "number": 14
+      },
+      {
+        "unique_id": "0x41020012",
+        "record": 18,
+        "content_type": 1,
+        "number": 15
+      },
+      {
+        "unique_id": "0x41020013",
+        "record": 19,
+        "content_type": 1,
+        "number": 16
+      },
+      {
+        "unique_id": "0x41020014",
+        "record": 20,
+        "content_type": 1,
+        "number": 17
+      },
+      {
+        "unique_id": "0x41020015",
+        "record": 21,
+        "content_type": 1,
+        "number": 18
+      },
+      {
+        "unique_id": "0x41020016",
+        "record": 22,
+        "content_type": 1,
+        "number": 19
+      },
+      {
+        "unique_id": "0x41020022",
+        "record": 34,
+        "content_type": 2,
+        "number": 5852
+      },
+      {
+        "unique_id": "0x41020017",
+        "record": 23,
+        "content_type": 1,
+        "number": 20
+      },
+      {
+        "unique_id": "0x41020027",
+        "record": 39,
+        "content_type": 2,
+        "number": 5857
+      },
+      {
+        "unique_id": "0x41020026",
+        "record": 38,
+        "content_type": 2,
+        "number": 5856
+      },
+      {
+        "unique_id": "0x41020028",
+        "record": 40,
+        "content_type": 2,
+        "number": 5858
+      },
+      {
+        "unique_id": "0x41020029",
+        "record": 41,
+        "content_type": 2,
+        "number": 5859
+      },
+      {
+        "unique_id": "0x4102002a",
+        "record": 42,
+        "content_type": 2,
+        "number": 5860
+      },
+      {
+        "unique_id": "0x41020023",
+        "record": 35,
+        "content_type": 2,
+        "number": 5853
+      },
+      {
+        "unique_id": "0x41020024",
+        "record": 36,
+        "content_type": 2,
+        "number": 5854
+      },
+      {
+        "unique_id": "0x41020025",
+        "record": 37,
+        "content_type": 2,
+        "number": 5855
+      },
+      {
+        "unique_id": "0x41020021",
+        "record": 33,
+        "content_type": 2,
+        "number": 5850
+      },
+      {
+        "unique_id": "0x4102002e",
+        "record": 46,
+        "content_type": 2,
+        "number": 6347
+      },
+      {
+        "unique_id": "0x4102002f",
+        "record": 47,
+        "content_type": 2,
+        "number": 6348
+      },
+      {
+        "unique_id": "0x41020036",
+        "record": 54,
+        "content_type": 2,
+        "number": 6354
+      },
+      {
+        "unique_id": "0x41020037",
+        "record": 55,
+        "content_type": 2,
+        "number": 6355
+      },
+      {
+        "unique_id": "0x41020038",
+        "record": 56,
+        "content_type": 2,
+        "number": 6356
+      },
+      {
+        "unique_id": "0x41020039",
+        "record": 57,
+        "content_type": 2,
+        "number": 6357
+      },
+      {
+        "unique_id": "0x4102003a",
+        "record": 58,
+        "content_type": 2,
+        "number": 6358
+      },
+      {
+        "unique_id": "0x41020018",
+        "record": 24,
+        "content_type": 1,
+        "number": 1
+      },
+      {
+        "unique_id": "0x41020019",
+        "record": 25,
+        "content_type": 1,
+        "number": 2
+      },
+      {
+        "unique_id": "0x4102001a",
+        "record": 26,
+        "content_type": 1,
+        "number": 3
+      },
+      {
+        "unique_id": "0x4102001b",
+        "record": 27,
+        "content_type": 2,
+        "number": 1
+      },
+      {
+        "unique_id": "0x4102003c",
+        "record": 60,
+        "content_type": 2,
+        "number": 4
+      },
+      {
+        "unique_id": "0x4102003d",
+        "record": 61,
+        "content_type": 2,
+        "number": 6359
+      },
+      {
+        "unique_id": "0x41020040",
+        "record": 64,
+        "content_type": 2,
+        "number": 5
+      },
+      {
+        "unique_id": "0x41020042",
+        "record": 66,
+        "content_type": 2,
+        "number": 7
+      },
+      {
+        "unique_id": "0x4102002b",
+        "record": 43,
+        "content_type": 2,
+        "number": 5861
+      },
+      {
+        "unique_id": "0x4102002c",
+        "record": 44,
+        "content_type": 2,
+        "number": 5862
+      },
+      {
+        "unique_id": "0x41020043",
+        "record": 67,
+        "content_type": 2,
+        "number": 8
+      },
+      {
+        "unique_id": "0x41020046",
+        "record": 70,
+        "content_type": 2,
+        "number": 9
+      },
+      {
+        "unique_id": "0x41020049",
+        "record": 73,
+        "content_type": 2,
+        "number": 6499
+      },
+      {
+        "unique_id": "0x4102004b",
+        "record": 75,
+        "content_type": 2,
+        "number": 6500
+      },
+      {
+        "unique_id": "0x4102004c",
+        "record": 76,
+        "content_type": 2,
+        "number": 6501
+      },
+      {
+        "unique_id": "0x4102004e",
+        "record": 78,
+        "content_type": 2,
+        "number": 6502
+      },
+      {
+        "unique_id": "0x41020050",
+        "record": 80,
+        "content_type": 2,
+        "number": 6503
+      },
+      {
+        "unique_id": "0x41020052",
+        "record": 82,
+        "content_type": 2,
+        "number": 6504
+      },
+      {
+        "unique_id": "0x41020054",
+        "record": 84,
+        "content_type": 2,
+        "number": 6505
+      },
+      {
+        "unique_id": "0x41020056",
+        "record": 86,
+        "content_type": 2,
+        "number": 6506
+      },
+      {
+        "unique_id": "0x41020058",
+        "record": 88,
+        "content_type": 2,
+        "number": 6507
+      },
+      {
+        "unique_id": "0x41020059",
+        "record": 89,
+        "content_type": 2,
+        "number": 6508
+      },
+      {
+        "unique_id": "0x4102005a",
+        "record": 90,
+        "content_type": 2,
+        "number": 6509
+      },
+      {
+        "unique_id": "0x4102005b",
+        "record": 91,
+        "content_type": 2,
+        "number": 6510
+      },
+      {
+        "unique_id": "0x4102005d",
+        "record": 93,
+        "content_type": 2,
+        "number": 6512
+      },
+      {
+        "unique_id": "0x4102005e",
+        "record": 94,
+        "content_type": 2,
+        "number": 6513
+      },
+      {
+        "unique_id": "0x4102005f",
+        "record": 95,
+        "content_type": 2,
+        "number": 6514
+      },
+      {
+        "unique_id": "0x41020060",
+        "record": 96,
+        "content_type": 2,
+        "number": 6515
+      },
+      {
+        "unique_id": "0x4102005c",
+        "record": 92,
+        "content_type": 2,
+        "number": 6511
+      },
+      {
+        "unique_id": "0x41020061",
+        "record": 97,
+        "content_type": 2,
+        "number": 6517
+      },
+      {
+        "unique_id": "0x41020062",
+        "record": 98,
+        "content_type": 2,
+        "number": 6518
+      },
+      {
+        "unique_id": "0x41020076",
+        "record": 118,
+        "content_type": 2,
+        "number": 6519
+      },
+      {
+        "unique_id": "0x4102007f",
+        "record": 127,
+        "content_type": 2,
+        "number": 6520
+      },
+      {
+        "unique_id": "0x41020080",
+        "record": 128,
+        "content_type": 2,
+        "number": 6521
+      },
+      {
+        "unique_id": "0x4102007a",
+        "record": 122,
+        "content_type": 2,
+        "number": 6523
+      },
+      {
+        "unique_id": "0x4102007b",
+        "record": 123,
+        "content_type": 2,
+        "number": 6524
+      },
+      {
+        "unique_id": "0x41020084",
+        "record": 132,
+        "content_type": 2,
+        "number": 6522
+      },
+      {
+        "unique_id": "0x41020082",
+        "record": 130,
+        "content_type": 2,
+        "number": 10
+      },
+      {
+        "unique_id": "0x4102002d",
+        "record": 45,
+        "content_type": 2,
+        "number": 5865
+      },
+      {
+        "unique_id": "0x41020030",
+        "record": 48,
+        "content_type": 2,
+        "number": 6349
+      },
+      {
+        "unique_id": "0x41020031",
+        "record": 49,
+        "content_type": 2,
+        "number": 6350
+      },
+      {
+        "unique_id": "0x41020032",
+        "record": 50,
+        "content_type": 2,
+        "number": 6351
+      },
+      {
+        "unique_id": "0x41020033",
+        "record": 51,
+        "content_type": 2,
+        "number": 6352
+      },
+      {
+        "unique_id": "0x41020035",
+        "record": 53,
+        "content_type": 2,
+        "number": 6353
+      }
+    ],
+    "selected_last": {
+      "unique_id": "0x41020035",
+      "record": 53,
+      "content_type": 2,
+      "number": 6353
+    },
+    "header_before": {
+      "raw": "0x707eb704d954a",
+      "year": 2026,
+      "month": 11,
+      "day": 14,
+      "hour": 1,
+      "minute": 13,
+      "second": 37,
+      "millisecond": 330,
+      "timezone_minutes": 480
+    },
+    "header_after": {
+      "raw": "0x667ec72fbdc00",
+      "year": 2026,
+      "month": 12,
+      "day": 14,
+      "hour": 11,
+      "minute": 59,
+      "second": 55,
+      "millisecond": 0,
+      "timezone_minutes": 180
+    },
+    "original_key_calls": [
+      {
+        "symbol": "_ZN4sidb10GetRootSetEjPjNS_13ROOT_SET_TYPEEbbbPNS_3setE",
+        "call_elf_vma": "0xad3c4",
+        "arguments": [
+          "0x1",
+          "0x20001000",
+          "0x1",
+          "0x0"
+        ]
+      },
+      {
+        "symbol": "_ZN4sidb6SelectEjjPNS_10recordInfoEb",
+        "call_elf_vma": "0xad3f8",
+        "arguments": [
+          "0xffffffff",
+          "0x41020035",
+          "0x3000a000",
+          "0x1"
+        ]
+      },
+      {
+        "symbol": "_ZN4sidb14SetHeaderParamImEEijNS_9HEADER_IDET_",
+        "call_elf_vma": "0xad410",
+        "arguments": [
+          "0x1",
+          "0x3",
+          "0x667ec72fbdc00",
+          "0x6600000000000"
+        ]
+      }
+    ],
+    "original_nested_reader_returns": [
+      {
+        "symbol": "_ZN4sidb21RestorateBinaryRecordEPKNS_13fileStructureEjPhjPj",
+        "entry_vma": "0x28e298",
+        "return_vma": "0x28ed78",
+        "arguments": [
+          "0x10000000",
+          "0x6b",
+          "0x3000ef58",
+          "0x28",
+          "0x3000ef50",
+          "0xc"
+        ],
+        "return_u32": 0
+      },
+      {
+        "symbol": "_ZN4sidb17RestorateFilePathEPKNS_13fileStructureEcjPcj",
+        "entry_vma": "0x28dcdc",
+        "return_vma": "0x28e05c",
+        "arguments": [
+          "0x10000000",
+          "0x41",
+          "0x1f",
+          "0x3000dee0",
+          "0x106",
+          "0x3000a00c"
+        ],
+        "return_u32": 0
+      },
+      {
+        "symbol": "_ZN4sidb17RestorateFilePathEPKNS_13fileStructureEcjPcj",
+        "entry_vma": "0x28dcdc",
+        "return_vma": "0x28e05c",
+        "arguments": [
+          "0x10000000",
+          "0x41",
+          "0x1e",
+          "0x3000dee0",
+          "0x106",
+          "0x3000a00c"
+        ],
+        "return_u32": 0
+      },
+      {
+        "symbol": "_ZN4sidb17RestorateFilePathEPKNS_13fileStructureEcjPcj",
+        "entry_vma": "0x28dcdc",
+        "return_vma": "0x28e05c",
+        "arguments": [
+          "0x10000000",
+          "0x41",
+          "0x1d",
+          "0x3000dee0",
+          "0x106",
+          "0x3000a00c"
+        ],
+        "return_u32": 0
+      },
+      {
+        "symbol": "_ZN4sidb26RestorateArrayBinaryRecordEPKNS_13fileStructureENS_16BinaryRecordTypeEjjPhj",
+        "entry_vma": "0x28e5ac",
+        "return_vma": "0x28f3b8",
+        "arguments": [
+          "0x10000000",
+          "0x2",
+          "0x68",
+          "0x1",
+          "0x3000a4f8",
+          "0x20"
+        ],
+        "return_u32": 0
+      }
+    ],
+    "original_executable_sections_unchanged": true,
+    "executed_original_entrypoints": [
+      {
+        "elf_vma": "0x99338",
+        "symbol": "_ZN4sidb10recordInfo5clearEv"
+      },
+      {
+        "elf_vma": "0xaa87c",
+        "symbol": "_ZN4sidb33ConvDefStructLocalTime2SiDBUInt64ERKN9DefStruct9LocalTimeE"
+      },
+      {
+        "elf_vma": "0x28a360",
+        "symbol": "_ZN4sidb33ConvSiDBUInt642DefStructLocalTimeEmaPN9DefStruct9LocalTimeE"
+      },
+      {
+        "elf_vma": "0x28a8a4",
+        "symbol": "_ZNK4sidb15headerStructure12IsTrueBitmapEj"
+      },
+      {
+        "elf_vma": "0x28a960",
+        "symbol": "_ZNK4sidb16ForDateViewValueeqERKS0_"
+      },
+      {
+        "elf_vma": "0x28a9a4",
+        "symbol": "_ZNK4sidb16ForDateViewValueltERKS0_"
+      },
+      {
+        "elf_vma": "0x28ab6c",
+        "symbol": "_ZN4sidb31ContentTypeInternal2ContentTypeENS_19ContentTypeInternalE"
+      },
+      {
+        "elf_vma": "0x28b144",
+        "symbol": "_ZN4sidb27sidb2defStruct_GopStructureENS_12GopStructureE"
+      },
+      {
+        "elf_vma": "0x28b164",
+        "symbol": "_ZN4sidb29sidb2defStruct_ColorPrimariesENS_14ColorPrimariesE"
+      },
+      {
+        "elf_vma": "0x28b1c4",
+        "symbol": "_ZN4sidb30sidb2defStruct_CodingEquationsENS_15CodingEquationsE"
+      },
+      {
+        "elf_vma": "0x28b21c",
+        "symbol": "_ZN4sidb25sidb2defStruct_AudioCodecENS_10AudioCodecE"
+      },
+      {
+        "elf_vma": "0x28b23c",
+        "symbol": "_ZN4sidb29sidb2defStruct_AudioBitLengthENS_14AudioBitLengthE"
+      },
+      {
+        "elf_vma": "0x28b25c",
+        "symbol": "_ZN4sidb32sidb2defStruct_AudioSamplingRateENS_17AudioSamplingRateE"
+      },
+      {
+        "elf_vma": "0x28b45c",
+        "symbol": "_ZN4sidb12CalcChecksumEPKhj"
+      },
+      {
+        "elf_vma": "0x28d2d4",
+        "symbol": "_ZN4sidb26GetDriveLetterFromUniqueIdEjPc"
+      },
+      {
+        "elf_vma": "0x28dcdc",
+        "symbol": "_ZN4sidb17RestorateFilePathEPKNS_13fileStructureEcjPcj"
+      },
+      {
+        "elf_vma": "0x28e298",
+        "symbol": "_ZN4sidb21RestorateBinaryRecordEPKNS_13fileStructureEjPhjPj"
+      },
+      {
+        "elf_vma": "0x28e5ac",
+        "symbol": "_ZN4sidb26RestorateArrayBinaryRecordEPKNS_13fileStructureENS_16BinaryRecordTypeEjjPhj"
+      },
+      {
+        "elf_vma": "0x28e698",
+        "symbol": "_ZN4sidb13RestorateUMIDEPhRKN9DefStruct9LocalTimeEPKhh"
+      },
+      {
+        "elf_vma": "0x28e754",
+        "symbol": "_ZN4sidb30ConvRecordStructure2RecordInfoEPKNS_13fileStructureEcjPKNS_15recordStructureEPNS_10recordInfoE"
+      },
+      {
+        "elf_vma": "0x28f550",
+        "symbol": "_ZN4sidb6SelectEjjPNS_10recordInfoEb"
+      },
+      {
+        "elf_vma": "0x290bc4",
+        "symbol": "_ZN4sidb14SetHeaderParamImEEijNS_9HEADER_IDET_"
+      },
+      {
+        "elf_vma": "0x294924",
+        "symbol": "_ZN4sidb8GetValueINS_16ForDateViewValueEEEijNS_6COL_IDEjPT_"
+      },
+      {
+        "elf_vma": "0x2949fc",
+        "symbol": "_ZN4sidb20FindPosFromSortedSetINS_16ForDateViewValueEEEiPNS_3setENS_6COL_IDET_bbPj"
+      },
+      {
+        "elf_vma": "0x295070",
+        "symbol": "_ZN4sidb26InsertUniqueIdBasedOnValueINS_16ForDateViewValueEEEvPNS_3setEjNS_6COL_IDEj"
+      },
+      {
+        "elf_vma": "0x2a8760",
+        "symbol": "_ZN4sidb10GetRootSetEjPjNS_13ROOT_SET_TYPEEbbbPNS_3setE"
+      }
+    ],
+    "modeled_boundaries": [
+      "_ZN3mpr6thread6rwLock6rdlockEv",
+      "_ZN3mpr6thread6rwLock6unlockEv",
+      "_ZN3mpr6thread6rwLock6wrlockEv",
+      "_ZN4sidb12EqualToMultiINS_19ContentTypeInternalEE12SetConditionEPS1_j",
+      "_ZN4sidb18SetFlushAreaHeaderEj",
+      "_ZN4sidb3set5clearEv",
+      "_ZN4sidb3set6insertEjj",
+      "_ZN4sidb3set9push_backEj",
+      "_ZN4sidb7refererD1Ev",
+      "_ZNK4sidb3set2atEj",
+      "_ZNK4sidb3set4sizeEv",
+      "_ZdlPv",
+      "_ZdlPvm",
+      "_Znwm",
+      "memcpy",
+      "osal_thread_id",
+      "pthread_mutex_init",
+      "pthread_mutexattr_init",
+      "pthread_mutexattr_settype",
+      "sidb_debug_logging_0x2896c0",
+      "snprintf",
+      "strncpy",
+      "strnlen",
+      "strstr"
+    ],
+    "guest_database_changed_ranges": [
+      {
+        "start": 32784,
+        "end_exclusive": 32791,
+        "before_hex": "4a954d70eb0707",
+        "after_hex": "00dcfb72ec6706"
+      },
+      {
+        "start": 49148,
+        "end_exclusive": 49152,
+        "before_hex": "976c404a",
+        "after_hex": "5293eb4c"
+      }
+    ],
+    "modeled_set_storage_not_modeled_selection_or_comparator": true,
+    "runtime_onmem_flags_initialized_zero": true,
+    "header_8010_was_not_copied_from_observed_after_database": true
+  },
+  "idempotent_postlude_on_observed_after": {
+    "entry_elf_vma": "0xad3a0",
+    "stop_elf_vma": "0xad414",
+    "ordered_remaining_content": [
+      {
+        "unique_id": "0x41020001",
+        "record": 1,
+        "content_type": 1,
+        "number": 1
+      },
+      {
+        "unique_id": "0x41020004",
+        "record": 4,
+        "content_type": 1,
+        "number": 2
+      },
+      {
+        "unique_id": "0x41020005",
+        "record": 5,
+        "content_type": 1,
+        "number": 3
+      },
+      {
+        "unique_id": "0x41020006",
+        "record": 6,
+        "content_type": 1,
+        "number": 4
+      },
+      {
+        "unique_id": "0x41020007",
+        "record": 7,
+        "content_type": 1,
+        "number": 5
+      },
+      {
+        "unique_id": "0x41020008",
+        "record": 8,
+        "content_type": 1,
+        "number": 6
+      },
+      {
+        "unique_id": "0x41020009",
+        "record": 9,
+        "content_type": 1,
+        "number": 7
+      },
+      {
+        "unique_id": "0x4102000a",
+        "record": 10,
+        "content_type": 1,
+        "number": 8
+      },
+      {
+        "unique_id": "0x4102000c",
+        "record": 12,
+        "content_type": 1,
+        "number": 9
+      },
+      {
+        "unique_id": "0x4102000d",
+        "record": 13,
+        "content_type": 1,
+        "number": 10
+      },
+      {
+        "unique_id": "0x4102000e",
+        "record": 14,
+        "content_type": 1,
+        "number": 11
+      },
+      {
+        "unique_id": "0x4102000f",
+        "record": 15,
+        "content_type": 1,
+        "number": 12
+      },
+      {
+        "unique_id": "0x41020010",
+        "record": 16,
+        "content_type": 1,
+        "number": 13
+      },
+      {
+        "unique_id": "0x41020011",
+        "record": 17,
+        "content_type": 1,
+        "number": 14
+      },
+      {
+        "unique_id": "0x41020012",
+        "record": 18,
+        "content_type": 1,
+        "number": 15
+      },
+      {
+        "unique_id": "0x41020013",
+        "record": 19,
+        "content_type": 1,
+        "number": 16
+      },
+      {
+        "unique_id": "0x41020014",
+        "record": 20,
+        "content_type": 1,
+        "number": 17
+      },
+      {
+        "unique_id": "0x41020015",
+        "record": 21,
+        "content_type": 1,
+        "number": 18
+      },
+      {
+        "unique_id": "0x41020016",
+        "record": 22,
+        "content_type": 1,
+        "number": 19
+      },
+      {
+        "unique_id": "0x41020022",
+        "record": 34,
+        "content_type": 2,
+        "number": 5852
+      },
+      {
+        "unique_id": "0x41020017",
+        "record": 23,
+        "content_type": 1,
+        "number": 20
+      },
+      {
+        "unique_id": "0x41020027",
+        "record": 39,
+        "content_type": 2,
+        "number": 5857
+      },
+      {
+        "unique_id": "0x41020026",
+        "record": 38,
+        "content_type": 2,
+        "number": 5856
+      },
+      {
+        "unique_id": "0x41020028",
+        "record": 40,
+        "content_type": 2,
+        "number": 5858
+      },
+      {
+        "unique_id": "0x41020029",
+        "record": 41,
+        "content_type": 2,
+        "number": 5859
+      },
+      {
+        "unique_id": "0x4102002a",
+        "record": 42,
+        "content_type": 2,
+        "number": 5860
+      },
+      {
+        "unique_id": "0x41020023",
+        "record": 35,
+        "content_type": 2,
+        "number": 5853
+      },
+      {
+        "unique_id": "0x41020024",
+        "record": 36,
+        "content_type": 2,
+        "number": 5854
+      },
+      {
+        "unique_id": "0x41020025",
+        "record": 37,
+        "content_type": 2,
+        "number": 5855
+      },
+      {
+        "unique_id": "0x41020021",
+        "record": 33,
+        "content_type": 2,
+        "number": 5850
+      },
+      {
+        "unique_id": "0x4102002e",
+        "record": 46,
+        "content_type": 2,
+        "number": 6347
+      },
+      {
+        "unique_id": "0x4102002f",
+        "record": 47,
+        "content_type": 2,
+        "number": 6348
+      },
+      {
+        "unique_id": "0x41020036",
+        "record": 54,
+        "content_type": 2,
+        "number": 6354
+      },
+      {
+        "unique_id": "0x41020037",
+        "record": 55,
+        "content_type": 2,
+        "number": 6355
+      },
+      {
+        "unique_id": "0x41020038",
+        "record": 56,
+        "content_type": 2,
+        "number": 6356
+      },
+      {
+        "unique_id": "0x41020039",
+        "record": 57,
+        "content_type": 2,
+        "number": 6357
+      },
+      {
+        "unique_id": "0x4102003a",
+        "record": 58,
+        "content_type": 2,
+        "number": 6358
+      },
+      {
+        "unique_id": "0x41020018",
+        "record": 24,
+        "content_type": 1,
+        "number": 1
+      },
+      {
+        "unique_id": "0x41020019",
+        "record": 25,
+        "content_type": 1,
+        "number": 2
+      },
+      {
+        "unique_id": "0x4102001a",
+        "record": 26,
+        "content_type": 1,
+        "number": 3
+      },
+      {
+        "unique_id": "0x4102001b",
+        "record": 27,
+        "content_type": 2,
+        "number": 1
+      },
+      {
+        "unique_id": "0x4102003c",
+        "record": 60,
+        "content_type": 2,
+        "number": 4
+      },
+      {
+        "unique_id": "0x4102003d",
+        "record": 61,
+        "content_type": 2,
+        "number": 6359
+      },
+      {
+        "unique_id": "0x41020040",
+        "record": 64,
+        "content_type": 2,
+        "number": 5
+      },
+      {
+        "unique_id": "0x41020042",
+        "record": 66,
+        "content_type": 2,
+        "number": 7
+      },
+      {
+        "unique_id": "0x4102002b",
+        "record": 43,
+        "content_type": 2,
+        "number": 5861
+      },
+      {
+        "unique_id": "0x4102002c",
+        "record": 44,
+        "content_type": 2,
+        "number": 5862
+      },
+      {
+        "unique_id": "0x41020043",
+        "record": 67,
+        "content_type": 2,
+        "number": 8
+      },
+      {
+        "unique_id": "0x41020046",
+        "record": 70,
+        "content_type": 2,
+        "number": 9
+      },
+      {
+        "unique_id": "0x41020049",
+        "record": 73,
+        "content_type": 2,
+        "number": 6499
+      },
+      {
+        "unique_id": "0x4102004b",
+        "record": 75,
+        "content_type": 2,
+        "number": 6500
+      },
+      {
+        "unique_id": "0x4102004c",
+        "record": 76,
+        "content_type": 2,
+        "number": 6501
+      },
+      {
+        "unique_id": "0x4102004e",
+        "record": 78,
+        "content_type": 2,
+        "number": 6502
+      },
+      {
+        "unique_id": "0x41020050",
+        "record": 80,
+        "content_type": 2,
+        "number": 6503
+      },
+      {
+        "unique_id": "0x41020052",
+        "record": 82,
+        "content_type": 2,
+        "number": 6504
+      },
+      {
+        "unique_id": "0x41020054",
+        "record": 84,
+        "content_type": 2,
+        "number": 6505
+      },
+      {
+        "unique_id": "0x41020056",
+        "record": 86,
+        "content_type": 2,
+        "number": 6506
+      },
+      {
+        "unique_id": "0x41020058",
+        "record": 88,
+        "content_type": 2,
+        "number": 6507
+      },
+      {
+        "unique_id": "0x41020059",
+        "record": 89,
+        "content_type": 2,
+        "number": 6508
+      },
+      {
+        "unique_id": "0x4102005a",
+        "record": 90,
+        "content_type": 2,
+        "number": 6509
+      },
+      {
+        "unique_id": "0x4102005b",
+        "record": 91,
+        "content_type": 2,
+        "number": 6510
+      },
+      {
+        "unique_id": "0x4102005d",
+        "record": 93,
+        "content_type": 2,
+        "number": 6512
+      },
+      {
+        "unique_id": "0x4102005e",
+        "record": 94,
+        "content_type": 2,
+        "number": 6513
+      },
+      {
+        "unique_id": "0x41020060",
+        "record": 96,
+        "content_type": 2,
+        "number": 6515
+      },
+      {
+        "unique_id": "0x41020062",
+        "record": 98,
+        "content_type": 2,
+        "number": 6518
+      },
+      {
+        "unique_id": "0x4102007f",
+        "record": 127,
+        "content_type": 2,
+        "number": 6520
+      },
+      {
+        "unique_id": "0x41020080",
+        "record": 128,
+        "content_type": 2,
+        "number": 6521
+      },
+      {
+        "unique_id": "0x4102007a",
+        "record": 122,
+        "content_type": 2,
+        "number": 6523
+      },
+      {
+        "unique_id": "0x4102007b",
+        "record": 123,
+        "content_type": 2,
+        "number": 6524
+      },
+      {
+        "unique_id": "0x41020082",
+        "record": 130,
+        "content_type": 2,
+        "number": 10
+      },
+      {
+        "unique_id": "0x4102002d",
+        "record": 45,
+        "content_type": 2,
+        "number": 5865
+      },
+      {
+        "unique_id": "0x41020030",
+        "record": 48,
+        "content_type": 2,
+        "number": 6349
+      },
+      {
+        "unique_id": "0x41020031",
+        "record": 49,
+        "content_type": 2,
+        "number": 6350
+      },
+      {
+        "unique_id": "0x41020032",
+        "record": 50,
+        "content_type": 2,
+        "number": 6351
+      },
+      {
+        "unique_id": "0x41020035",
+        "record": 53,
+        "content_type": 2,
+        "number": 6353
+      }
+    ],
+    "selected_last": {
+      "unique_id": "0x41020035",
+      "record": 53,
+      "content_type": 2,
+      "number": 6353
+    },
+    "header_before": {
+      "raw": "0x667ec72fbdc00",
+      "year": 2026,
+      "month": 12,
+      "day": 14,
+      "hour": 11,
+      "minute": 59,
+      "second": 55,
+      "millisecond": 0,
+      "timezone_minutes": 180
+    },
+    "header_after": {
+      "raw": "0x667ec72fbdc00",
+      "year": 2026,
+      "month": 12,
+      "day": 14,
+      "hour": 11,
+      "minute": 59,
+      "second": 55,
+      "millisecond": 0,
+      "timezone_minutes": 180
+    },
+    "original_key_calls": [
+      {
+        "symbol": "_ZN4sidb10GetRootSetEjPjNS_13ROOT_SET_TYPEEbbbPNS_3setE",
+        "call_elf_vma": "0xad3c4",
+        "arguments": [
+          "0x1",
+          "0x20001000",
+          "0x1",
+          "0x0"
+        ]
+      },
+      {
+        "symbol": "_ZN4sidb6SelectEjjPNS_10recordInfoEb",
+        "call_elf_vma": "0xad3f8",
+        "arguments": [
+          "0xffffffff",
+          "0x41020035",
+          "0x3000a000",
+          "0x1"
+        ]
+      },
+      {
+        "symbol": "_ZN4sidb14SetHeaderParamImEEijNS_9HEADER_IDET_",
+        "call_elf_vma": "0xad410",
+        "arguments": [
+          "0x1",
+          "0x3",
+          "0x667ec72fbdc00",
+          "0x6600000000000"
+        ]
+      }
+    ],
+    "original_nested_reader_returns": [
+      {
+        "symbol": "_ZN4sidb21RestorateBinaryRecordEPKNS_13fileStructureEjPhjPj",
+        "entry_vma": "0x28e298",
+        "return_vma": "0x28ed78",
+        "arguments": [
+          "0x10000000",
+          "0x6b",
+          "0x3000ef58",
+          "0x28",
+          "0x3000ef50",
+          "0xc"
+        ],
+        "return_u32": 0
+      },
+      {
+        "symbol": "_ZN4sidb17RestorateFilePathEPKNS_13fileStructureEcjPcj",
+        "entry_vma": "0x28dcdc",
+        "return_vma": "0x28e05c",
+        "arguments": [
+          "0x10000000",
+          "0x41",
+          "0x1f",
+          "0x3000dee0",
+          "0x106",
+          "0x3000a00c"
+        ],
+        "return_u32": 0
+      },
+      {
+        "symbol": "_ZN4sidb17RestorateFilePathEPKNS_13fileStructureEcjPcj",
+        "entry_vma": "0x28dcdc",
+        "return_vma": "0x28e05c",
+        "arguments": [
+          "0x10000000",
+          "0x41",
+          "0x1e",
+          "0x3000dee0",
+          "0x106",
+          "0x3000a00c"
+        ],
+        "return_u32": 0
+      },
+      {
+        "symbol": "_ZN4sidb17RestorateFilePathEPKNS_13fileStructureEcjPcj",
+        "entry_vma": "0x28dcdc",
+        "return_vma": "0x28e05c",
+        "arguments": [
+          "0x10000000",
+          "0x41",
+          "0x1d",
+          "0x3000dee0",
+          "0x106",
+          "0x3000a00c"
+        ],
+        "return_u32": 0
+      },
+      {
+        "symbol": "_ZN4sidb26RestorateArrayBinaryRecordEPKNS_13fileStructureENS_16BinaryRecordTypeEjjPhj",
+        "entry_vma": "0x28e5ac",
+        "return_vma": "0x28f3b8",
+        "arguments": [
+          "0x10000000",
+          "0x2",
+          "0x68",
+          "0x1",
+          "0x3000a4f8",
+          "0x20"
+        ],
+        "return_u32": 0
+      }
+    ],
+    "original_executable_sections_unchanged": true,
+    "executed_original_entrypoints": [
+      {
+        "elf_vma": "0x99338",
+        "symbol": "_ZN4sidb10recordInfo5clearEv"
+      },
+      {
+        "elf_vma": "0xaa87c",
+        "symbol": "_ZN4sidb33ConvDefStructLocalTime2SiDBUInt64ERKN9DefStruct9LocalTimeE"
+      },
+      {
+        "elf_vma": "0x28a360",
+        "symbol": "_ZN4sidb33ConvSiDBUInt642DefStructLocalTimeEmaPN9DefStruct9LocalTimeE"
+      },
+      {
+        "elf_vma": "0x28a8a4",
+        "symbol": "_ZNK4sidb15headerStructure12IsTrueBitmapEj"
+      },
+      {
+        "elf_vma": "0x28a960",
+        "symbol": "_ZNK4sidb16ForDateViewValueeqERKS0_"
+      },
+      {
+        "elf_vma": "0x28a9a4",
+        "symbol": "_ZNK4sidb16ForDateViewValueltERKS0_"
+      },
+      {
+        "elf_vma": "0x28ab6c",
+        "symbol": "_ZN4sidb31ContentTypeInternal2ContentTypeENS_19ContentTypeInternalE"
+      },
+      {
+        "elf_vma": "0x28b144",
+        "symbol": "_ZN4sidb27sidb2defStruct_GopStructureENS_12GopStructureE"
+      },
+      {
+        "elf_vma": "0x28b164",
+        "symbol": "_ZN4sidb29sidb2defStruct_ColorPrimariesENS_14ColorPrimariesE"
+      },
+      {
+        "elf_vma": "0x28b1c4",
+        "symbol": "_ZN4sidb30sidb2defStruct_CodingEquationsENS_15CodingEquationsE"
+      },
+      {
+        "elf_vma": "0x28b21c",
+        "symbol": "_ZN4sidb25sidb2defStruct_AudioCodecENS_10AudioCodecE"
+      },
+      {
+        "elf_vma": "0x28b23c",
+        "symbol": "_ZN4sidb29sidb2defStruct_AudioBitLengthENS_14AudioBitLengthE"
+      },
+      {
+        "elf_vma": "0x28b25c",
+        "symbol": "_ZN4sidb32sidb2defStruct_AudioSamplingRateENS_17AudioSamplingRateE"
+      },
+      {
+        "elf_vma": "0x28b45c",
+        "symbol": "_ZN4sidb12CalcChecksumEPKhj"
+      },
+      {
+        "elf_vma": "0x28d2d4",
+        "symbol": "_ZN4sidb26GetDriveLetterFromUniqueIdEjPc"
+      },
+      {
+        "elf_vma": "0x28dcdc",
+        "symbol": "_ZN4sidb17RestorateFilePathEPKNS_13fileStructureEcjPcj"
+      },
+      {
+        "elf_vma": "0x28e298",
+        "symbol": "_ZN4sidb21RestorateBinaryRecordEPKNS_13fileStructureEjPhjPj"
+      },
+      {
+        "elf_vma": "0x28e5ac",
+        "symbol": "_ZN4sidb26RestorateArrayBinaryRecordEPKNS_13fileStructureENS_16BinaryRecordTypeEjjPhj"
+      },
+      {
+        "elf_vma": "0x28e698",
+        "symbol": "_ZN4sidb13RestorateUMIDEPhRKN9DefStruct9LocalTimeEPKhh"
+      },
+      {
+        "elf_vma": "0x28e754",
+        "symbol": "_ZN4sidb30ConvRecordStructure2RecordInfoEPKNS_13fileStructureEcjPKNS_15recordStructureEPNS_10recordInfoE"
+      },
+      {
+        "elf_vma": "0x28f550",
+        "symbol": "_ZN4sidb6SelectEjjPNS_10recordInfoEb"
+      },
+      {
+        "elf_vma": "0x290bc4",
+        "symbol": "_ZN4sidb14SetHeaderParamImEEijNS_9HEADER_IDET_"
+      },
+      {
+        "elf_vma": "0x294924",
+        "symbol": "_ZN4sidb8GetValueINS_16ForDateViewValueEEEijNS_6COL_IDEjPT_"
+      },
+      {
+        "elf_vma": "0x2949fc",
+        "symbol": "_ZN4sidb20FindPosFromSortedSetINS_16ForDateViewValueEEEiPNS_3setENS_6COL_IDET_bbPj"
+      },
+      {
+        "elf_vma": "0x295070",
+        "symbol": "_ZN4sidb26InsertUniqueIdBasedOnValueINS_16ForDateViewValueEEEvPNS_3setEjNS_6COL_IDEj"
+      },
+      {
+        "elf_vma": "0x2a8760",
+        "symbol": "_ZN4sidb10GetRootSetEjPjNS_13ROOT_SET_TYPEEbbbPNS_3setE"
+      }
+    ],
+    "modeled_boundaries": [
+      "_ZN3mpr6thread6rwLock6rdlockEv",
+      "_ZN3mpr6thread6rwLock6unlockEv",
+      "_ZN3mpr6thread6rwLock6wrlockEv",
+      "_ZN4sidb12EqualToMultiINS_19ContentTypeInternalEE12SetConditionEPS1_j",
+      "_ZN4sidb18SetFlushAreaHeaderEj",
+      "_ZN4sidb3set5clearEv",
+      "_ZN4sidb3set6insertEjj",
+      "_ZN4sidb3set9push_backEj",
+      "_ZN4sidb7refererD1Ev",
+      "_ZNK4sidb3set2atEj",
+      "_ZNK4sidb3set4sizeEv",
+      "_ZdlPv",
+      "_ZdlPvm",
+      "_Znwm",
+      "memcpy",
+      "osal_thread_id",
+      "pthread_mutex_init",
+      "pthread_mutexattr_init",
+      "pthread_mutexattr_settype",
+      "sidb_debug_logging_0x2896c0",
+      "snprintf",
+      "strncpy",
+      "strnlen",
+      "strstr"
+    ],
+    "guest_database_changed_ranges": [],
+    "modeled_set_storage_not_modeled_selection_or_comparator": true,
+    "runtime_onmem_flags_initialized_zero": true,
+    "header_8010_was_not_copied_from_observed_after_database": true
+  },
+  "observed_after_sha256": "70dd01c37a957a4c144f2cd77a446751d3cde930a342939db6f1d7edc6f2f680",
+  "reconstructed_after_sha256": "70dd01c37a957a4c144f2cd77a446751d3cde930a342939db6f1d7edc6f2f680",
+  "remaining_database_differences": [],
+  "checks": {
+    "entire_database_matches_observed_without_copying_header": true,
+    "all_original_deletes_return_zero": true,
+    "all_original_code_bytes_unchanged": true,
+    "all_postludes_select_C6353_record53": true,
+    "postlude_without_deletion_also_recomputes_same_header": true,
+    "postlude_on_observed_after_is_byte_idempotent": true
+  },
+  "passed": true
+}

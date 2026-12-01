@@ -6,6 +6,13 @@
 ## 从哪里开始
 
 - 全部产出、可复用工具、成功样本和交付边界：`docs/deliverables.md`。
+- 宽松片段枚举、删除原理及离线预演：`docs/sd-clip-management.md`。
+  已有枚举与本地副本删除验证；没有开放真实卡删除执行入口。
+- 机身随机删除六段后的文件/编录/原厂函数交叉核对：
+  `docs/experiments/0035_camera_delete_observation.md`。当前卡剩余52段，
+  不代表本轮已重新确认全部机身播放。
+- 普通删除为何重算头部日期、XML如何原位移动和填空：
+  `docs/experiments/0036_firmware_delete_lifecycle.md`，两份编录均已逐字节重建。
 - 当前结论、各配置实机结果和未解决问题：`docs/current-status.md`。
 - 一个新片段需要的全部文件与编录操作：`docs/sd-xavcs-reproduction.md`。
 - 码率控制的职责划分：`docs/bitrate-control-explained.md`。
@@ -42,5 +49,5 @@ C0010已另外获得本次数据库修复后仍正常播放的明确反馈。
 普通部署不覆盖已有片段；定点修正需要单独授权。未经明确许可不删除卡文件。
 旧验证报告、原始媒体和原始实机反馈不追改为新的结果。
 
-最近完整回归记录：`analysis/0033-regression.log`，308项通过。
+最近完整回归记录：`analysis/0036-regression-final.log`，355项通过。
 这是当时版本的回归记录，不是所有未来改动的测试结论。

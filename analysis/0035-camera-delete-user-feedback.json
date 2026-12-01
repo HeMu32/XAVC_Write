@@ -1,0 +1,31 @@
+{
+  "reported_date_local": "2026-11-14",
+  "timezone": "Asia/Shanghai",
+  "source": "Direct user clarification after the 0035 read-only observation",
+  "raw_user_report": "是逐个删除, 没有执行修复",
+  "binding": {
+    "observation_report": "analysis/0035-camera-delete-observations-v3.json",
+    "observation_report_sha256": "b9db9d117fe0f33c828ed0f0392e53bcb727440ec7348da2bdfb7473f8f52af7",
+    "before_snapshot": "backup/snap_20261114T162158",
+    "after_snapshot": "backup/snap_20261114T164015"
+  },
+  "operation_feedback": {
+    "deletion_mode": "ONE_CLIP_AT_A_TIME",
+    "batch_deletion": false,
+    "explicit_repair_image_database_executed": false,
+    "actual_clip_deletion_order": null,
+    "individual_deletion_times": null,
+    "other_camera_operations": "NOT_REPORTED"
+  },
+  "interpretation": {
+    "explicit_user_invoked_database_repair_explains_header_change": false,
+    "specific_internal_caller_for_header_8010_change": "NOT_ESTABLISHED",
+    "automatic_internal_consistency_or_load_paths_excluded": false,
+    "header_change_attributable_to_sidb_Delete_alone": false,
+    "remaining_clip_playback_feedback_added": false
+  },
+  "card_access_this_recording_turn": false,
+  "card_writes_this_recording_turn": false,
+  "historical_observation_reports_rewritten": false,
+  "scope": "Adds deletion mode and absence of an explicit user repair command. Does not establish deletion order, intermediate states, automatic camera internals, or playback."
+}

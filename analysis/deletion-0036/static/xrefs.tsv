@@ -1,0 +1,46 @@
+target_elf	from_ghidra	type	caller
+ac624	Entry Point	EXTERNAL	
+ac624	00404228	DATA	
+ac624	0017d4dc	COMPUTED_CALL	mpr::EditEnqueue
+ac758	Entry Point	EXTERNAL	
+ac758	00405458	DATA	
+ac758	0017f93c	COMPUTED_CALL	mpr::Delete
+acd98	Entry Point	EXTERNAL	
+acd98	00402200	DATA	
+acd98	001ac6e0	DATA	mpr::EditEnqueue
+b4120	Entry Point	EXTERNAL	
+b4120	00401540	DATA	
+b4120	001ad798	DATA	mpr::Edit
+b1f8c	Entry Point	EXTERNAL	
+b1f8c	00402270	DATA	
+b1f8c	001ad800	DATA	mpr::Edit
+b0b4c	Entry Point	EXTERNAL	
+b0b4c	00404c68	DATA	
+b0b4c	0017e95c	COMPUTED_CALL	mpr::DeleteMovie
+aa594	Entry Point	EXTERNAL	
+aa594	004024e8	DATA	
+aa594	001ad990	DATA	mpr::Edit
+290bc4	Entry Point	EXTERNAL	
+290bc4	00404430	DATA	
+290bc4	0017d8ec	COMPUTED_CALL	sidb::SetHeaderParam<unsigned_long>
+2a8760	Entry Point	EXTERNAL	
+2a8760	00406c08	DATA	
+2a8760	0018289c	COMPUTED_CALL	sidb::GetRootSet
+294924	Entry Point	EXTERNAL	
+294924	00403730	DATA	
+294924	0017beec	COMPUTED_CALL	sidb::GetValue<sidb::ForDateViewValue>
+295070	Entry Point	EXTERNAL	
+295070	00403fa0	DATA	
+295070	0017cfcc	COMPUTED_CALL	sidb::InsertUniqueIdBasedOnValue<sidb::ForDateViewValue>
+2949fc	Entry Point	EXTERNAL	
+2949fc	00403728	DATA	
+2949fc	0017bedc	COMPUTED_CALL	sidb::FindPosFromSortedSet<sidb::ForDateViewValue>
+28a9a4	Entry Point	EXTERNAL	
+28a9a4	004038d8	DATA	
+28a9a4	0017c23c	COMPUTED_CALL	sidb::ForDateViewValue::operator<
+28f550	Entry Point	EXTERNAL	
+28f550	00403678	DATA	
+28f550	0017bd7c	COMPUTED_CALL	sidb::Select
+aa87c	Entry Point	EXTERNAL	
+aa87c	00405aa0	DATA	
+aa87c	001805cc	COMPUTED_CALL	sidb::ConvDefStructLocalTime2SiDBUInt64

@@ -1,0 +1,92 @@
+{
+  "before": "C:\\Users\\HeMu\\Desktop\\XAVC_Write\\backup\\snap_20261114T162158",
+  "after": "C:\\Users\\HeMu\\Desktop\\XAVC_Write\\backup\\snap_20261114T164015",
+  "card_access": false,
+  "card_writes": false,
+  "snapshot_integrity": [
+    {
+      "snapshot": "C:\\Users\\HeMu\\Desktop\\XAVC_Write\\backup\\snap_20261114T162158",
+      "metadata_files_checked": 78,
+      "errors": [],
+      "passed": true
+    },
+    {
+      "snapshot": "C:\\Users\\HeMu\\Desktop\\XAVC_Write\\backup\\snap_20261114T164015",
+      "metadata_files_checked": 72,
+      "errors": [],
+      "passed": true
+    }
+  ],
+  "clips": [
+    "C6352",
+    "C6511",
+    "C6514",
+    "C6517",
+    "C6519",
+    "C6522"
+  ],
+  "model": {
+    "removed_index_spans_in_original_file": [
+      {
+        "clip": "C6352",
+        "start": 7600,
+        "end": 8190,
+        "bytes": 590
+      },
+      {
+        "clip": "C6511",
+        "start": 17237,
+        "end": 17614,
+        "bytes": 377
+      },
+      {
+        "clip": "C6514",
+        "start": 18366,
+        "end": 18742,
+        "bytes": 376
+      },
+      {
+        "clip": "C6517",
+        "start": 19118,
+        "end": 19494,
+        "bytes": 376
+      },
+      {
+        "clip": "C6519",
+        "start": 19869,
+        "end": 20244,
+        "bytes": 375
+      },
+      {
+        "clip": "C6522",
+        "start": 20992,
+        "end": 21367,
+        "bytes": 375
+      }
+    ],
+    "removed_bytes": 2469,
+    "root_logical_end_before": 22523,
+    "root_logical_end_after": 20054,
+    "preserved_original_tail_hex": "0d0a202020",
+    "new_padding_byte": "0x20",
+    "new_padding_bytes": 2469,
+    "root_createdAt_before_after": [
+      "2026-11-14T01:07:03+08:00",
+      "2026-11-14T16:39:03+08:00"
+    ],
+    "root_createdAt_value_offset": 121,
+    "physical_size_before_after": [
+      22528,
+      22528
+    ],
+    "model_scope": "Normal direct Material indexed spans only; not associated Metadata expansion, full library emulation, card editing, or recovery"
+  },
+  "time_source": "Observed final DATABASE 0x8018, seconds precision; not copied from after MEDIAPRO",
+  "before_sha256": "bae2366459a97ee9f7f64698432a1997ab4a0cc219163c76abde85599958cb95",
+  "after_sha256": "ebd85db5393f01b84390009bdb036c68bfa8d86c9b8457a0794f8630ed2fa63c",
+  "reconstructed_sha256": "ebd85db5393f01b84390009bdb036c68bfa8d86c9b8457a0794f8630ed2fa63c",
+  "mismatch_bytes": 0,
+  "entire_file_equal": true,
+  "passed": true,
+  "actual_deletion_order_and_individual_times": "NOT_REPORTED"
+}
