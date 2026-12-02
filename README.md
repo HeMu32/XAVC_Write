@@ -1,7 +1,10 @@
-# Sony SD卡视频写入研究
+# Sony XAVC-S 写卡研究
 
-当前状态：2026-11-14。主要实机为ILCE-7M4；当前写入器只处理SD卡，
-不支持CFexpress，也不声称任意输入、任意编码参数都兼容。
+当前状态：2026-12-02。独立 [GUI](src/gui/README.md) 可向已初始化的
+SD 和 CFexpress Type A 卡追加 XAVC-S MP4。用户已在 ILCE-7M4 上确认
+本轮 SD 与 CFexpress 测试片段可回放；具体范围见[验证记录](docs/gui-writer-verification.md#2026-12-02-gui-append-and-physical-media-trial)。
+ILCE-7RM5 尚未验证；更老的 BIONZ X 和更新的 BIONZ XR2 未测试。
+下面的 11 月研究、工具和复现手册针对旧 SD 流程。
 
 ## 从哪里开始
 

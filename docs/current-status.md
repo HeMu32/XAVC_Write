@@ -1,6 +1,15 @@
 # 当前状态与证据索引
 
-更新：2026-11-14。后续发现可以推翻推断；以下按观察阶段分别记录。
+2026-12-02：独立 [GUI](../src/gui/README.md) 已在 ILCE-7M4 上取得
+SD 和 CFexpress Type A 的实机回放反馈，见[短片双卡验证](gui-writer-verification.md#2026-12-02-gui-append-and-physical-media-trial)
+与[双卡长片验证](gui-writer-verification.md#2026-12-02-long-clip-and-seek-trial)。
+`r22` 是可写卡工程版，已通过开发机和
+[现有 Win10 虚拟机的标准用户验收脚本](gui-writer-verification.md#r22-standard-user-checkpoint)。
+来宾已装 VMware Tools 和 VC++ 运行库；尚未证明在无这些组件的 Windows 上的分发兼容性。
+[本机强制结束进程测试](gui-writer-verification.md#2026-12-02-local-writer-process-termination)
+验证了中断日志、备份和后续写入拦截；不等同于真实拔卡或断电验证。
+下文为 2026-11-14 的旧 SD 研究索引，不是新 GUI 能力或发行范围说明。
+后续发现可以推翻推断；以下按观察阶段分别记录。
 原厂读取仿真使用7M4固件6.02的库，不代表用户机身已确认安装该版本。
 
 ## 1. 现有能力
