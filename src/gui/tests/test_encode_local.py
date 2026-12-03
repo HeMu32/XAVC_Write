@@ -10,7 +10,7 @@ import tempfile
 import unittest
 from fractions import Fraction
 from pathlib import Path
-from unittest.mock import patch
+from unittest.mock import Mock, patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from xavcui import encode
@@ -481,7 +481,7 @@ class EncodeTests(unittest.TestCase):
         fixture(self.src)
         with patch.object(encode.shutil, "disk_usage") as usage:
             usage.return_value.free = 1
-            with self.assertRaises(OSError):
+            with self.assertRaisesRegex(OSError, "the local workspace"):
                 self.encode()
         self.assertEqual(list(self.job.iterdir()), [])
         with self.assertRaisesRegex(ValueError, "failed"):
@@ -492,6 +492,29 @@ class EncodeTests(unittest.TestCase):
             encode._run([FF, "-version"], timeout=-1)
         with self.assertRaisesRegex(ValueError, "size bound"):
             encode._guard(self.job, encode.Estimate(1, 1, 1), [self.src])
+
+    def test_completed_tool_failure_keeps_diagnostic_but_success_checks_storage(self):
+        start = subprocess.Popen
+        guard = Mock(side_effect=OSError("Storage changed"))
+
+        def wait_before_poll(*args, **kwargs):
+            child = start(*args, **kwargs)
+            child.wait(timeout=20)
+            return child
+
+        with patch.object(encode.subprocess, "Popen", side_effect=wait_before_poll):
+            with self.assertRaisesRegex(ValueError, "tool failure"):
+                encode._run([sys.executable, "-c",
+                             "import sys; sys.stderr.write('tool failure'); sys.exit(2)"], guard=guard)
+            guard.assert_not_called()
+            with self.assertRaisesRegex(ValueError, "strict probe failure"):
+                encode._run([sys.executable, "-c",
+                             "import sys; sys.stderr.write('strict probe failure')"],
+                            guard=guard, reject_stderr=True)
+            guard.assert_not_called()
+            with self.assertRaisesRegex(OSError, "Storage changed"):
+                encode._run([sys.executable, "-c", "pass"], guard=guard)
+            guard.assert_called_once()
 
     def test_postflight_failure_never_publishes_or_removes_unrelated_files(self):
         fixture(self.src, frames=1)

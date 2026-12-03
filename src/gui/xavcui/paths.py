@@ -59,13 +59,28 @@ def is_link(path: Path) -> bool:
     return stat.S_ISLNK(s.st_mode) or bool(getattr(s, "st_file_attributes", 0) & 0x400)
 
 
-def real_root(value: str | Path) -> Path:
+def volume_path_anchor(path: Path) -> str | None:
+    match = (re.match(r"(\\\\\?\\Volume\{[0-9A-Fa-f-]{36}\})(?=\\|$)", str(path))
+             if os.name == "nt" else None)
+    return match[1] + "\\" if match else None
+
+
+def ancestors_on_volume(path: Path):
+    # Python 3.11 treats \\?\Volume{...} as drive-relative and drops its
+    # trailing separator. The bound volume root is checked separately.
+    anchor = volume_path_anchor(path)
+    return (p for p in (*reversed(path.parents), path)
+            if anchor is None or str(p).casefold().startswith(anchor.casefold()))
+
+
+def real_root(value: str | Path, *, bound_volume=False) -> Path:
     path = Path(value)
-    if not path.is_absolute() or (os.name == "nt" and str(path).startswith("\\\\")):
+    guid = bound_volume and volume_path_anchor(path)
+    if (not path.is_absolute() and not guid) or (str(path).startswith("\\\\") and not guid):
         raise ValueError("Choose an absolute local directory")
     if ".." in path.parts:
         raise ValueError("Parent traversal is not permitted")
-    for ancestor in (*reversed(path.parents), path):
+    for ancestor in ancestors_on_volume(path):
         if is_link(ancestor):
             raise ValueError("Reparse points are not supported")
     if not path.is_dir():

@@ -10,6 +10,7 @@ from pathlib import Path
 from xml.etree import ElementTree as ET
 
 from .avc_verify import verify_avc
+from .encode_options import codec_name, custom_fields
 from .mux_read import Movie, require
 from .paths import artifact_version, read_local_artifact
 
@@ -196,10 +197,12 @@ def _pcm_hash(t, samples, pad):
 
 def validate_candidate(mp4: Path, sidecar: Path, base_mov: Path, preset_id: str) -> dict:
     """Structural, elementary-stream and PCM checks. Not a decode or a deployment permit."""
-    require(preset_id in EXPECTED, "unknown validation preset")
     version = artifact_version(mp4)
     require(0 < version[2] < 1 << 32, "candidate reaches 4 GiB")
-    p = EXPECTED[preset_id]
+    p = EXPECTED.get(preset_id)
+    if p is None:
+        w, h, fps, mbps, level, gop = custom_fields(preset_id)
+        p = (w, h, fps, mbps * 1000, level, gop, codec_name(w, h, level))
     w, h, scale, _, _, gop, _ = p
     with Movie(mp4) as m, Movie(base_mov) as b:
         require(artifact_version(mp4, m.file) == version and len(m.buf) == version[2],

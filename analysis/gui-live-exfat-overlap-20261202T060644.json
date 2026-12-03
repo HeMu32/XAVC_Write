@@ -1,0 +1,200 @@
+{
+  "schema": 1,
+  "created_at": "2026-12-01T22:06:44.689047+00:00",
+  "base_report": "gui-live-exfat-identity-20261202T060427.json",
+  "observation": "overlapping attribute-only handles and timestamp comparison",
+  "volumes": {
+    "F": {
+      "catalogs": {
+        "M4ROOT/MEDIAPRO.XML": {
+          "overlap_results": [
+            {
+              "legacy": {
+                "status": "ok",
+                "volume_serial": 1748337965,
+                "file_index": "0000000000880700"
+              },
+              "file_id_info": {
+                "status": "unavailable",
+                "winerror": 87
+              }
+            },
+            {
+              "legacy": {
+                "status": "ok",
+                "volume_serial": 1748337965,
+                "file_index": "0000000000880700"
+              },
+              "file_id_info": {
+                "status": "unavailable",
+                "winerror": 87
+              }
+            }
+          ],
+          "matches_sequential_observations": true,
+          "access_ns": [
+            1794817596000000000,
+            1794817596000000000,
+            1794817596000000000,
+            1794817596000000000
+          ],
+          "creation_ns": [
+            1758959010000000000,
+            1758959010000000000,
+            1758959010000000000,
+            1758959010000000000
+          ]
+        },
+        "PRIVATE/DATABASE/DATABASE.BIN": {
+          "overlap_results": [
+            {
+              "legacy": {
+                "status": "ok",
+                "volume_serial": 1748337965,
+                "file_index": "00000000010a0000"
+              },
+              "file_id_info": {
+                "status": "unavailable",
+                "winerror": 87
+              }
+            },
+            {
+              "legacy": {
+                "status": "ok",
+                "volume_serial": 1748337965,
+                "file_index": "00000000010a0000"
+              },
+              "file_id_info": {
+                "status": "unavailable",
+                "winerror": 87
+              }
+            }
+          ],
+          "matches_sequential_observations": true,
+          "access_ns": [
+            1795672406000000000,
+            1795672406000000000,
+            1795672406000000000,
+            1795672406000000000
+          ],
+          "creation_ns": [
+            1782376924000000000,
+            1782376924000000000,
+            1782376924000000000,
+            1782376924000000000
+          ]
+        }
+      },
+      "snapshot_timestamp_change_counts": {
+        "_metadata_manifest.csv": {
+          "creation_changes": 0,
+          "access_changes": 0
+        },
+        "_skipped_media_manifest.csv": {
+          "creation_changes": 0,
+          "access_changes": 0
+        },
+        "_dir_state.csv": {
+          "creation_changes": 0,
+          "access_changes": 0
+        }
+      }
+    },
+    "G": {
+      "catalogs": {
+        "PRIVATE/M4ROOT/MEDIAPRO.XML": {
+          "overlap_results": [
+            {
+              "legacy": {
+                "status": "ok",
+                "volume_serial": 1616145859,
+                "file_index": "00000000008001e0"
+              },
+              "file_id_info": {
+                "status": "unavailable",
+                "winerror": 87
+              }
+            },
+            {
+              "legacy": {
+                "status": "ok",
+                "volume_serial": 1616145859,
+                "file_index": "00000000008001e0"
+              },
+              "file_id_info": {
+                "status": "unavailable",
+                "winerror": 87
+              }
+            }
+          ],
+          "matches_sequential_observations": true,
+          "access_ns": [
+            1794645542000000000,
+            1794645542000000000,
+            1794645542000000000,
+            1794645542000000000
+          ],
+          "creation_ns": [
+            1794463811240000000,
+            1794463811240000000,
+            1794463811240000000,
+            1794463811240000000
+          ]
+        },
+        "PRIVATE/DATABASE/DATABASE.BIN": {
+          "overlap_results": [
+            {
+              "legacy": {
+                "status": "ok",
+                "volume_serial": 1616145859,
+                "file_index": "00000000007e0000"
+              },
+              "file_id_info": {
+                "status": "unavailable",
+                "winerror": 87
+              }
+            },
+            {
+              "legacy": {
+                "status": "ok",
+                "volume_serial": 1616145859,
+                "file_index": "00000000007e0000"
+              },
+              "file_id_info": {
+                "status": "unavailable",
+                "winerror": 87
+              }
+            }
+          ],
+          "matches_sequential_observations": true,
+          "access_ns": [
+            1794645542000000000,
+            1794645542000000000,
+            1794645542000000000,
+            1794645542000000000
+          ],
+          "creation_ns": [
+            1794463396840000000,
+            1794463396840000000,
+            1794463396840000000,
+            1794463396840000000
+          ]
+        }
+      },
+      "snapshot_timestamp_change_counts": {
+        "_metadata_manifest.csv": {
+          "creation_changes": 0,
+          "access_changes": 0
+        },
+        "_skipped_media_manifest.csv": {
+          "creation_changes": 0,
+          "access_changes": 0
+        },
+        "_dir_state.csv": {
+          "creation_changes": 0,
+          "access_changes": 0
+        }
+      }
+    }
+  }
+}

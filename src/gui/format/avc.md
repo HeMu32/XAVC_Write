@@ -2,8 +2,8 @@
 
 `xavcui.avc.prepare_avc(source_avcc, sample_factory, preset)` receives the
 avcC **payload** (not a box), a callable returning a fresh iterable of base
-sample bytes on each call, and one of `hd25_5994`, `hd50_5994`, `hd16_2997`,
-`hd50_2997`, `uhd60_2997`. Each item is exactly one length-prefixed AVC access
+sample bytes on each call, and a built-in or canonical custom encoding
+key accepted by `xavcui.encode_options`. Each item is exactly one length-prefixed AVC access
 unit in decode order. The result exposes `avcc: bytes`, `frame_count: int`
 and `iter_samples()` yielding final four-byte-framed samples in decode order.
 Consume each pass through exhaustion, discarding partial mux output on error.

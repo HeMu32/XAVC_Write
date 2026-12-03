@@ -1,0 +1,176 @@
+{
+  "schema": 1,
+  "trial_date": "2026-12-02",
+  "camera_target": "ILCE-7M4",
+  "offline_verifier_archive": "output/XAVC-S-Writer-win64-r28.zip",
+  "archive_sha256": "3be3d12c47bcbc7fe63280c6ac7aff486cc2b7169dba08a6c818d23c2688a7ab",
+  "scope": "archived r28 catalog verifier on saved snapshots; no live card access",
+  "physical_write_runner": "late-allocation GUI backend from source before r25-r28",
+  "physical_encode_ffmpeg_sha256": "971f624c828e012f017d33f03e9d49e4e8f6fc4c6f307599105767e20b17823a",
+  "camera_batch_feedback": {
+    "scope": "User response to the four-clip ILCE-7M4 handoff; not a per-clip checklist",
+    "verbatim": "播放正常, 音频正常, 画面看起来分辨率很低, 是正常的吧. 没有遇到其他问题.",
+    "playback": "normal",
+    "audio": "normal",
+    "source_dimensions": [320, 180],
+    "output_dimensions": [1920, 1080],
+    "source_recipe": "output/sd-late-allocation-20261202-y8pyc2i8/source-recipe.json",
+    "firmware_version": null,
+    "database_repair_playback": null
+  },
+  "retained_stage_pcm_check": {
+    "scope": "offline decode with the exact r28 bundled FFmpeg, not physical playback or encoding",
+    "ffmpeg_sha256": "97c47d5dc6c740991581287798e7c741e72c0059d09f71b5aab11c382a81223a",
+    "checked": [{"card": "SD", "clip": "C0015"}, {"card": "CFexpress Type A", "clip": "C0010"}],
+    "sample_rate_hz": 48000,
+    "stereo_sample_frames_per_clip": 240240,
+    "pcm_format": "interleaved signed 16-bit big endian L/R",
+    "pcm_sha256_both": "4a0795b42ebf3dcf6adb12453bbc490763ccbcc2a13d32ae92058c9ef728c664",
+    "per_second_windows": "0.05 through 0.95 seconds within each second",
+    "active_channel_and_hz": [["L", 440], ["R", 880], ["L", 440], ["R", 880], ["L", 440]],
+    "inactive_channel_peak_all_windows": 0
+  },
+  "independent_audit": "agy-261202124131-2b6a8b",
+  "clips": [
+    {
+      "card": "SD",
+      "layout": "PRIVATE/M4ROOT",
+      "clip": "C0014",
+      "route": "card",
+      "created": "2026-12-02T16:51:16+08:00",
+      "profile": "hd16_2997",
+      "x264_preset": "slow",
+      "average_mbps": 16,
+      "frames": 150,
+      "duration_seconds": 5.005,
+      "audio_sample_frames": 240240,
+      "db_movie_slot": 139,
+      "snapshot_before": "backup/snap_20261202T164722_8ce4a1b091",
+      "snapshot_after": "backup/snap_20261202T165123_6888780f28",
+      "receipt": "output/sd-late-allocation-20261202-y8pyc2i8/1-verified-physical.json",
+      "journal": "output/sd-late-allocation-20261202-y8pyc2i8/1-journal.jsonl",
+      "catalog_sha256": {
+        "PRIVATE/DATABASE/DATABASE.BIN": "b569876c756c6ed2a0c1fb25a9b5efedaba4da4997c5903f5aacc01e63e01d8c",
+        "PRIVATE/M4ROOT/MEDIAPRO.XML": "ce612a1cfa63d17ebc87bbae02ec20b4d4c5d4c957ad221e60a6dece871d191d"
+      },
+      "asset_sha256_from_write_readback": {
+        "PRIVATE/M4ROOT/CLIP/C0014.MP4": "92a02f049d5e0267e931fa65cf827132f86e221a5b3efef018471b3c9774be28",
+        "PRIVATE/M4ROOT/CLIP/C0014M01.XML": "ac298eb71e7ba8d12732dbb7dd69e7130c2a0022cbccabbe9a6270c9eaba39eb",
+        "PRIVATE/M4ROOT/THMBNL/C0014T01.JPG": "959dd7ddd9130f972c10384811d9d096240ea72efe022cf758fa6f8f7e5b7031"
+      },
+      "local_staged_payloads_rehashed": false,
+      "observations": {
+        "listed": null,
+        "thumbnail": null,
+        "plays_to_end": null,
+        "alternating_audio": null,
+        "seek": null
+      }
+    },
+    {
+      "card": "SD",
+      "layout": "PRIVATE/M4ROOT",
+      "clip": "C0015",
+      "route": "temp",
+      "created": "2026-12-02T16:51:23+08:00",
+      "profile": "custom-1080-60000-35",
+      "x264_preset": "fast",
+      "average_mbps": 35,
+      "frames": 300,
+      "duration_seconds": 5.005,
+      "audio_sample_frames": 240240,
+      "db_movie_slot": 140,
+      "snapshot_before": "backup/snap_20261202T165123_6888780f28",
+      "snapshot_after": "backup/snap_20261202T165132_409a77e7c3",
+      "receipt": "output/sd-late-allocation-20261202-y8pyc2i8/2-verified-physical.json",
+      "journal": "output/sd-late-allocation-20261202-y8pyc2i8/2-journal.jsonl",
+      "catalog_sha256": {
+        "PRIVATE/DATABASE/DATABASE.BIN": "f08817a1acd5a2bf220e05197bb35fdd72fb7b49aa91d6f81dd3b5f62b8c3356",
+        "PRIVATE/M4ROOT/MEDIAPRO.XML": "fa19049698ec459a952ec11b7698f255a6949f03eb36a659ec628b33557bf5a8"
+      },
+      "asset_sha256_from_write_readback": {
+        "PRIVATE/M4ROOT/CLIP/C0015.MP4": "45c8bebc5844774d6615c0c190867cb6a3257976edfd0f00522be97c6ee0d499",
+        "PRIVATE/M4ROOT/CLIP/C0015M01.XML": "7990b252c482363828d581aa46a1dc2775ec844b93153213fcaef46d3320e235",
+        "PRIVATE/M4ROOT/THMBNL/C0015T01.JPG": "21313dcbcc257d92555410217167c4017d6e7376d01ddf4fafeb15eb9c81f674"
+      },
+      "local_staged_payloads_rehashed": true,
+      "observations": {
+        "listed": null,
+        "thumbnail": null,
+        "plays_to_end": null,
+        "alternating_audio": null,
+        "seek": null
+      }
+    },
+    {
+      "card": "CFexpress Type A",
+      "layout": "M4ROOT",
+      "clip": "C0009",
+      "route": "card",
+      "created": "2026-12-02T17:32:19+08:00",
+      "profile": "hd16_2997",
+      "x264_preset": "slow",
+      "average_mbps": 16,
+      "frames": 150,
+      "duration_seconds": 5.005,
+      "audio_sample_frames": 240240,
+      "db_movie_slot": 2046,
+      "snapshot_before": "backup/snap_20261202T172920_054acf86e8",
+      "snapshot_after": "backup/snap_20261202T173226_5a9b10f7a0",
+      "receipt": "output/cf-late-allocation-20261202/1-verified.json",
+      "journal": "output/cf-late-allocation-20261202/1-journal.jsonl",
+      "catalog_sha256": {
+        "PRIVATE/DATABASE/DATABASE.BIN": "56721cab8c0ac3e38303888a42bc777150918c4ef2fda817e2616cec87b614be",
+        "M4ROOT/MEDIAPRO.XML": "35c511acf813297fd78030afebcd5455b3937e3a141df4b885f97d5d23303e76"
+      },
+      "asset_sha256_from_write_readback": {
+        "M4ROOT/CLIP/C0009.MP4": "4493e108db0624c0d27f8019538fe467194716bb939512e82c87190270845a1d",
+        "M4ROOT/CLIP/C0009M01.XML": "9642fda32fc06670add678853cf57b74aaece4273ece065a7effee6dc4342956",
+        "M4ROOT/THMBNL/C0009T01.JPG": "959dd7ddd9130f972c10384811d9d096240ea72efe022cf758fa6f8f7e5b7031"
+      },
+      "local_staged_payloads_rehashed": false,
+      "observations": {
+        "listed": null,
+        "thumbnail": null,
+        "plays_to_end": null,
+        "alternating_audio": null,
+        "seek": null
+      }
+    },
+    {
+      "card": "CFexpress Type A",
+      "layout": "M4ROOT",
+      "clip": "C0010",
+      "route": "temp",
+      "created": "2026-12-02T17:32:27+08:00",
+      "profile": "custom-1080-60000-35",
+      "x264_preset": "fast",
+      "average_mbps": 35,
+      "frames": 300,
+      "duration_seconds": 5.005,
+      "audio_sample_frames": 240240,
+      "db_movie_slot": 2047,
+      "snapshot_before": "backup/snap_20261202T173226_5a9b10f7a0",
+      "snapshot_after": "backup/snap_20261202T173235_fc8592cb42",
+      "receipt": "output/cf-late-allocation-20261202/2-verified.json",
+      "journal": "output/cf-late-allocation-20261202/2-journal.jsonl",
+      "catalog_sha256": {
+        "PRIVATE/DATABASE/DATABASE.BIN": "480fbb57e6a743bd2d401421f82c6f8f90fb38cc149781405b656b5b2b72fb85",
+        "M4ROOT/MEDIAPRO.XML": "1f219fdf591bbd0e83bb1c6441adff1ae4be261545c12ba37ada81a15a697a1c"
+      },
+      "asset_sha256_from_write_readback": {
+        "M4ROOT/CLIP/C0010.MP4": "f1d24d05984be4b726bcd4082a522073fa9a01aa5173e61f3edfacf2ce9bd4f7",
+        "M4ROOT/CLIP/C0010M01.XML": "2adf0f4777c141cc2bec98a8b6c2bbe15f609c393deba41d89ff0ea75b261ebc",
+        "M4ROOT/THMBNL/C0010T01.JPG": "21313dcbcc257d92555410217167c4017d6e7376d01ddf4fafeb15eb9c81f674"
+      },
+      "local_staged_payloads_rehashed": true,
+      "observations": {
+        "listed": null,
+        "thumbnail": null,
+        "plays_to_end": null,
+        "alternating_audio": null,
+        "seek": null
+      }
+    }
+  ]
+}

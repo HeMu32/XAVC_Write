@@ -72,3 +72,127 @@
 卡目录/编录验证、卷身份绑定和实际 I/O 错误处理仍然有效；不读取 Windows
 磁盘健康标签作为准入条件。这次 F: 存储连接中断不是卡型限制，换 USB
 接口后同卷已写入并在 ILCE-7M4 正确回放。读卡器、接口或驱动的具体根因未隔离。
+
+## 写卡流程重构
+
+上文的预先备份及一并暂存两份编录是旧 GUI 写卡路径。现在 GUI 的新作业按以下顺序执行，
+不复用 `commit_prepared` 的旧回放入口：
+
+1. 转码并验证媒体：编码到用户指定的本机临时目录，或在明确确认后直接编码到目标卷的
+   独占暂存目录。直接路径先检查最终提交所需的目录和编录文件是否存在，
+   不读取或备份正式编录，不分配正式片号。
+2. 提交时重新读取两份实时编录和 XAVC 目录；在同一写入声明下分配空号。
+   卡上其他普通目录也按文件和目录名称保留编号，但不纳入 XAVC 结构校验，
+   不进入系统保留目录或重解析目录。编录未引用的标准 MXF 文件占用片号，
+   不读取或改写其载荷。若当前编录含尚未建模的 MXF 引用，允许浏览，
+   在公布正式片段前停止提交；直接编码已生成的私有候选可能保留。
+3. 直接编码路径用同卷不覆盖改名；本机暂存路径先复制并读回校验，再在卡上改名。
+   按最终编号公布 MP4、旁车 XML 和 JPG。
+4. 将读到的两份未变更编录单独备份到本地，持久化并校验。
+5. 生成、校验并替换编录，顺序为 `DATABASE.BIN`、`MEDIAPRO.XML`；
+   读回核对新媒体、新编录和本地备份。两次替换仍不是原子事务。
+
+可选的本地编录验证报告记录双编录改前、改后哈希、备份路径和保留的既有编录缺项。
+它只在写卡确认成功后另行保存，不额外扫描卡上媒体，也不改变必要校验。
+报告保存失败不改变卡上已确认的提交结果。
+
+发布媒体后失败可能留下未编录资源。程序保留日志和待处理声明，不删除媒体或自动回滚。
+转码前只抽检流头与开头最多 32 个包；不会再次全片预解码，也不声称已检查输入中后段
+是否改变色彩或扫描模式。成品完整解码和比对保留。自定义分辨率、帧率、CBR 目标和 x264
+速度档在工程版中可选；当前 x264/封装约束要求三个码率值相等。
+双卡实机批次包含 1080p59.94、35 Mbps 的自定义组合，用户在 ILCE-7M4 上报告
+本轮播放及音频正常，不代表任意自定义组合已验证。
+详见[实机反馈与样本清单](gui-camera-playback-handoff.md)。
+
+## 当前验收边界
+
+- 工程实现：五步新流程已完成。工程版 `r32` 已在
+  [已配置的 Win10 来宾](gui-writer-verification.md#r32-signed-in-configured-guest-dual-route-writes)
+  用已登录的标准用户通过两类虚拟 exFAT 卷写入与只读重挂核对。
+- [`r33` 工程包](gui-writer-verification.md#r33-desktop-qt-packaging-trim)保持 UI 和写卡逻辑不变，
+  精简了未使用的 Qt 远程 WebGL 平台，免安装 ZIP 从 65.0 MB 减至 61.0 MB。
+  50 MB 是软目标；未移除 Qt 图形回退或随包源码。
+  同一 ZIP 通过[来宾标准用户双路径复验](gui-writer-verification.md#r33-signed-in-configured-guest-dual-route-writes)。
+- [原生 DPI 检查](gui-writer-verification.md#r33-native-dpi-bounds-on-a-small-guest-display)
+  实测 125% 和 200% 均生效，但在 1024×768 来宾桌面上初始窗口超出工作区。
+  保持 UI 冻结，不能把窗口收到正确 DPI 当作布局验收通过。
+  [`r34` 的 1920×1080 对照](gui-writer-verification.md#r34-native-dpi-bounds-at-1920-by-1080)
+  进一步确认 125% 初始布局放得下，200% 仍有底部操作区超出工作区的问题。
+- [新后端故障验收](gui-writer-verification.md#late-allocation-short-write-and-native-exfat-disk-full)
+  覆盖媒体复制短写，以及虚拟 exFAT 在预检后、媒体复制或编录暂存时实际空间耗尽。
+  [`r35` 补测卡上直接转码](gui-writer-verification.md#r35-direct-encoding-on-a-full-native-exfat-volume)：
+  工作目录创建、编码预检和 FFmpeg 实际写满三处均未公布正式媒体或改动编录；
+  释放空间后重试提交成功。均不等同于实卡拔出。
+- [同媒体双布局对照](gui-writer-verification.md#r33-identical-media-across-both-exfat-layouts)
+  已在虚拟 exFAT 上以新流程通过五档、两种布局，包含同一份 4K MP4 落盘哈希匹配。
+  这一步不替代阶段 C 的双实体卡同媒体回放对照。
+  [阶段 C 本地样本](gui-r34-paired-camera-handoff.md)已备好并通过旧快照预检；
+  当时两张实体卡未挂载，尚未获本次追加授权。
+  [r36 同媒体交接](gui-r36-paired-camera-handoff.md)用归档源码重新准备固定样本，
+  已用受控试验入口通过[原生虚拟卷对照](gui-r36-paired-camera-handoff.md#原生虚拟卷对照)，
+  包括旧预检拒绝及只读重挂；实体试验仍需重新接卡并授权。
+  [后续四档 1080p 样本](gui-r36-paired-camera-handoff.md#后续预设样本)已离线验证，
+  不替代首轮同样本双卡实机测试或任一预设的兼容性验收。
+- [原生盘符换绑对照](gui-writer-verification.md#r33-live-drive-letter-reassignment-on-virtual-exfat)
+  已在两个虚拟 exFAT 分区间测试媒体复制和首个编录替换时的实际换绑。
+  替换卷不变，应用停止；已开始的原卷操作仍可能落盘，不承诺回滚。
+- [提交中卸载虚拟 exFAT](gui-writer-verification.md#r33-virtual-exfat-detach-during-transfer)
+  验证公布媒体前及首次编录替换后两次系统卸载；只读重挂确认两种落盘状态。
+  未验证意外拔出或断电。
+- [`r34` 打包来源核对](gui-writer-verification.md#r34-local-native-input-provenance-guard)
+  拒绝无法匹配本地构建输入的原生文件，并归档逐文件证据。
+  不替代对应源码、上游构建来源和第三方再分发许可的核查。
+  [标准 ZIP 重压缩](gui-writer-verification.md#r34-standard-zip-recompression-control)
+  降至 59.35 MB，未改动任何包内文件；仍高于 50 MB 软目标。
+  [同主机离线复建](gui-writer-verification.md#r34-offline-rebuild-from-the-archived-source)
+  已用随包源码、全新构建环境及锁定缓存复验；两份 ZIP 并非逐字节相同，
+  也未覆盖独立发行环境。
+  [媒体工具源码重编](gui-writer-verification.md#r34-media-source-rebuild-and-encode-repeatability-control)
+  通过五档媒体验证；记录了多线程重复编码的哈希差异与单线程对照，
+  未将重编结果作为原二进制或实机证据的替代品。
+- [三分钟软件跳转对照](gui-writer-verification.md#r34-three-minute-software-seek-control)
+  已用 `r34` 源码和原包媒体工具验证长片的本地准备、全片解码及软件跳转，
+  不能替代阶段 C 的机内长片验收。
+- [原包工具边缘输入](gui-writer-verification.md#r34-edge-inputs-with-the-bundled-media-tools)
+  通过静音、BT.601 矩阵、4:3、隔行及组合测试的软件验证，未扩展实机兼容性结论。
+- [`r35` 待处理标记](gui-writer-verification.md#r35-local-claim-staging)
+  本地草稿先刷盘并读回，再独占发布 `.pending`；草稿失败不会留下阻塞重试的正式标记。
+  保持五步顺序和卡上操作不变，同内容压缩版 59.35 MB。
+  [实际模块加载](gui-writer-verification.md#r35-loaded-runtime-origins-in-the-configured-guest)
+  补齐已配置来宾的包内与系统加载路径证据，不能代替干净 Windows 验收。
+  [标准用户浏览验收](gui-writer-verification.md#r35-signed-in-guest-browser-and-explorer-acceptance)
+  在合成 SD 编录上通过媒体字段、缩略图、实际 Explorer 选中及扫描后变更拦截。
+- [`r36` 编码空间诊断](gui-writer-verification.md#r36-encode-workspace-diagnostics)
+  区分直接写入的目标卡与本地暂存空间，保留已失败退出的工具报错。
+  原生虚拟 exFAT 故障重跑通过，精简包通过标准用户双路径写入及只读重挂；
+  不改变五步写卡顺序或 UI。
+  [冻结版容量不足与重试](gui-writer-verification.md#r36-frozen-gui-capacity-refusal-and-retry)
+  验证了预检失败在界面上禁用提交、释放空间后同进程可继续写入；
+  不等同于从界面验证 FFmpeg 写满或实卡断开。
+- `r30` 冻结版已通过正常界面写入两类实卡并完成主机核验；
+  ILCE-7M4 确认正常识别和回放 SD `C0016` 与 CFexpress Type A `C0013`。
+  见[逐片结果](gui-r30-camera-playback-handoff.md)。该结果只归于 `r30`。
+- [7RM5 原生条目离线核查](gui-r36-rm5-catalog-evidence.md)确认
+  r36 追加预案保留混合 SD 编录中的四段 7RM5 条目；
+  尚无 7RM5 初始化的卡快照或 7RM5 机身回放结果。
+- [`r36` 发行输入核查](gui-r36-distribution-evidence.md)重新核对了
+  67 个原生文件、归档源码及声明，分列对应源码、再分发与干净系统
+  验收的剩余证据；未授权公开发布，也不改变工程 ZIP。
+  [源码归档压缩试验](gui-r36-distribution-evidence.md#源码归档压缩试验)
+  可无损减少约 1.48 MB，估算仍为 57.87 MB；工程包保持原样。
+  [从 r36 随包源码离线复建](gui-r36-distribution-evidence.md#从随包源码离线复建)
+  已在同一开发机的新环境通过对照和运行自检；不等同于独立主机或第三方源码验收。
+  [全新离线 Win10](gui-writer-verification.md#r36-fresh-offline-windows-10-runtime-control)
+  已以标准账户验证精简 ZIP 的启动、媒体成功/失败路径和无控制台窗口；
+  [交互双路径](gui-writer-verification.md#r36-fresh-windows-10-interactive-dual-route-writes)
+  也已在另一块新装 LTSC 系统盘上通过虚拟 exFAT 写入和只读重挂。
+  [干净 Win10 浏览验收](gui-r36-distribution-evidence.md#干净-win10-浏览验收)
+  覆盖标准账户的媒体列表、缩略图、真实 Explorer 定位及过期条目拒绝。
+  [软件 OpenGL 对照](gui-writer-verification.md#r36-packaged-software-opengl-on-fresh-windows-10)
+  在干净 LTSC 上用包内软件驱动绘制并核对像素；冻结版仅验证软件模式设置下的基本操作。
+- [`r36` 单屏原生缩放对照](gui-writer-verification.md#r36-native-windows-dpi-matrix-and-writer-reachability)
+  在 1920×1080 覆盖 100%/125%/150%/200%。150% 与 200% 初始布局仍超出工作区；
+  最大化并滚动能显示操作按钮，不代表初始布局或跨屏验收通过。
+- 尚未完成正式验收：ILCE-7RM5、完整机身配置矩阵、正式交付构建的验证、
+  硬件环境的自动图形回退、高缩放初始布局与跨屏切换、第三方分发与对应源码核查。
+  不把历史阶段的假设当作写卡门槛，也不把已验证的工程 ZIP 当作公开发行版。

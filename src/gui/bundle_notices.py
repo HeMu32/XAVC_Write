@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import base64
+from collections import defaultdict
 import hashlib
 import marshal
 import stat
@@ -16,6 +17,7 @@ PYQT5_SOURCE = "PyQt5-5.15.11.tar.gz"
 PYQT5_SOURCE_SHA256 = "fda45743ebb4a27b4b1a51c6d8ef455c4c1b5d610c90d2934c7802b5c1557c52"
 AGPL_SHA256 = "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0"
 NOTICE_LIMIT = 1024 * 1024
+NATIVE_SUFFIXES = {".exe", ".dll", ".pyd"}
 
 
 def sha256(path):
@@ -101,8 +103,10 @@ def _component(path):
         return "application + PyInstaller bootloader"
     if parts[0] != "_internal":
         raise ValueError(f"Unclassified native file: {path}")
-    if name.startswith("api-ms-win-") or name in {
-        "ucrtbase.dll", "vcruntime140.dll", "vcruntime140_1.dll",
+    if name == "ucrtbase.dll" or (name.startswith("api-ms-win-") and name.endswith(".dll")):
+        raise ValueError(f"Do not bundle Windows UCRT or API-set DLLs: {path}")
+    if name in {
+        "vcruntime140.dll", "vcruntime140_1.dll",
         "msvcp140.dll", "msvcp140_1.dll", "d3dcompiler_47.dll",
     }:
         return "Microsoft runtime (redistribution review pending)"
@@ -138,6 +142,73 @@ def _pe_imports(path):
         return {mode: sorted({entry.dll.decode("ascii").lower() for entry in
                               getattr(image, f"DIRECTORY_ENTRY_{suffix}", ())})
                 for mode, suffix in table.items()}
+
+
+def _pe_text_sha256(path):
+    import pefile
+
+    with pefile.PE(str(path), fast_load=True) as image:
+        sections = [section for section in image.sections if section.Name.rstrip(b"\x00") == b".text"]
+        if len(sections) != 1:
+            raise ValueError(f"Expected one PE text section: {path.name}")
+        return hashlib.sha256(sections[0].get_data()).hexdigest()
+
+
+def native_input_evidence(frozen, binaries, python_root, locked, media_hashes):
+    """Bind native output bytes to local inputs, without claiming publisher provenance."""
+    recorded = defaultdict(list)
+    for name, version in sorted(locked.items()):
+        dist = metadata.distribution(name)
+        if dist.version != version:
+            raise ValueError(f"Native binary input version differs from lock: {name}")
+        for item in dist.files or ():
+            checksum = item.hash
+            if (item.suffix.lower() not in NATIVE_SUFFIXES or item.is_absolute()
+                    or any(part in {"", ".", ".."} or ":" in part or "\\" in part for part in item.parts)
+                    or checksum is None or checksum.mode != "sha256"):
+                continue
+            recorded[item.name.casefold(), checksum.value].append((name, version, item, dist))
+
+    def wheel_sources(filename, digest):
+        key = base64.urlsafe_b64encode(bytes.fromhex(digest)).decode("ascii").rstrip("=")
+        matches = []
+        for name, version, item, dist in recorded[filename.casefold(), key]:
+            path = dist.locate_file(item)
+            if not path.is_file() or path.stat().st_size != item.size or sha256(path) != digest:
+                raise ValueError(f"Installed native file differs from its RECORD: {name}/{item}")
+            matches.append({"package": name, "version": version, "member": item.as_posix(), "sha256": digest})
+        return matches
+
+    known = {}
+    for row in binaries:
+        rel, digest = row["path"], row["sha256"]
+        path = PurePosixPath(rel)
+        if rel == "XAVCWriter.exe":
+            dist = metadata.distribution("pyinstaller")
+            member = "PyInstaller/bootloader/Windows-64bit-intel/runw.exe"
+            boot = dist.locate_file(member)
+            origins = [source for source in wheel_sources(boot.name, sha256(boot))
+                       if source["package"] == "pyinstaller" and source["member"] == member]
+            code = _pe_text_sha256(boot)
+            if not origins or _pe_text_sha256(frozen/rel) != code:
+                raise ValueError("Frozen executable code does not match the recorded PyInstaller bootloader")
+            known[rel] = {"kind": "pyinstaller-bootloader-text", "text_sha256": code, "sources": origins}
+        elif path.parent.as_posix() == "_internal/media-tools":
+            if media_hashes.get(path.name) != digest:
+                raise ValueError(f"Native file does not match the pinned media kit: {rel}")
+            known[rel] = {"kind": "media-kit", "sha256": digest}
+        else:
+            sources = wheel_sources(path.name, digest)
+            if sources:
+                known[rel] = {"kind": "installed-wheel-record", "sources": sources}
+                continue
+            sources = [candidate.relative_to(python_root).as_posix()
+                       for candidate in (python_root/path.name, python_root/"DLLs"/path.name)
+                       if path.parent.as_posix() == "_internal" and candidate.is_file() and sha256(candidate) == digest]
+            if not sources:
+                raise ValueError(f"No matching native build input: {rel}")
+            known[rel] = {"kind": "python-build-tree", "sha256": digest, "members": sources}
+    return known
 
 
 def reject_lab_modules(*inventories):
@@ -194,12 +265,13 @@ def frozen_inventory(frozen, project):
             continue
         rel = path.relative_to(frozen).as_posix()
         loose.append(rel)
-        if path.suffix.lower() not in {".exe", ".dll", ".pyd"}:
+        if path.suffix.lower() not in NATIVE_SUFFIXES:
             continue
+        component = _component(rel)
         imports = _pe_imports(path)
         if path.name.casefold() == "win32ui.pyd" or "mfc140u.dll" in imports["direct"] + imports["delay"]:
             raise ValueError(f"Unwanted optional MFC dependency in the frozen tree: {rel}")
-        binaries.append({"path": rel, "component": _component(rel), "sha256": sha256(path),
+        binaries.append({"path": rel, "component": component, "sha256": sha256(path),
                          "size": path.stat().st_size, "pe_imports": imports})
     exe, = (frozen/row["path"] for row in binaries if "/" not in row["path"])
     pkg = CArchiveReader(str(exe))

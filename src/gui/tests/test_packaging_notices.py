@@ -7,6 +7,7 @@ import unittest
 from importlib.metadata import PackagePath
 from pathlib import Path
 from types import SimpleNamespace
+from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import bundle_notices as bundle
@@ -51,6 +52,53 @@ class PackagingNoticesTests(unittest.TestCase):
         for path in ("helper.exe", "_internal/plugin.dll", "_internal/surprise.pyd"):
             with self.subTest(path=path), self.assertRaisesRegex(ValueError, "Unclassified"):
                 bundle._component(path)
+
+    def test_redundant_windows_runtime_is_rejected_regardless_of_its_bundle_location(self):
+        for path in ("_internal/ucrtbase.dll",
+                     "_internal/PyQt5/Qt5/bin/UCRTBASE.DLL",
+                     "_internal/api-ms-win-core-console-l1-1-0.dll",
+                     "_internal/PyQt5/Qt5/bin/API-MS-WIN-CRT-RUNTIME-L1-1-0.DLL"):
+            with self.subTest(path=path), self.assertRaisesRegex(ValueError, "Do not bundle Windows"):
+                bundle._component(path)
+
+    def test_native_input_evidence_requires_exact_wheel_record_or_local_python_bytes(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            site, python = root/"site", root/"python"
+            site.mkdir()
+            python.mkdir()
+            item = PackagePath("native.pyd")
+            content = b"wheel member"
+            data_hash = hashlib.sha256(content).digest()
+            item.hash = SimpleNamespace(mode="sha256", value=base64.urlsafe_b64encode(data_hash).decode().rstrip("="))
+            item.size = len(content)
+            (site/item).write_bytes(content)
+            (python/"VCRUNTIME140.dll").write_bytes(b"python input")
+            dist = SimpleNamespace(version="1", files=[item], locate_file=lambda path: site/path)
+            rows = [
+                {"path": "_internal/native.pyd", "sha256": data_hash.hex()},
+                {"path": "_internal/VCRUNTIME140.dll", "sha256": bundle.sha256(python/"VCRUNTIME140.dll")},
+            ]
+            with patch.object(bundle.metadata, "distribution", return_value=dist):
+                evidence = bundle.native_input_evidence(root, rows, python, {"demo": "1"}, {})
+                self.assertEqual(evidence[rows[0]["path"]]["sources"][0]["member"], "native.pyd")
+                self.assertEqual(evidence[rows[1]["path"]]["members"], ["VCRUNTIME140.dll"])
+                with self.assertRaisesRegex(ValueError, "No matching native build input"):
+                    bundle.native_input_evidence(root, [dict(rows[1], sha256="0"*64)], python, {"demo": "1"}, {})
+                (site/item).write_bytes(b"other member")
+                with self.assertRaisesRegex(ValueError, "differs from its RECORD"):
+                    bundle.native_input_evidence(root, rows, python, {"demo": "1"}, {})
+
+    def test_media_provenance_requires_matching_kit_hash_even_with_a_python_tree_match(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root/"ffmpeg.exe").write_bytes(b"not the approved kit binary")
+            digest = bundle.sha256(root/"ffmpeg.exe")
+            rows = [{"path": "_internal/media-tools/ffmpeg.exe", "sha256": digest}]
+            with self.assertRaisesRegex(ValueError, "pinned media kit"):
+                bundle.native_input_evidence(root, rows, root, {}, {"ffmpeg.exe": "0"*64})
+            self.assertEqual(bundle.native_input_evidence(root, rows, root, {}, {"ffmpeg.exe": digest}),
+                             {rows[0]["path"]: {"kind": "media-kit", "sha256": digest}})
 
 
 if __name__ == "__main__":

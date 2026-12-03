@@ -1,11 +1,11 @@
-# Licensing and source evidence for the engineering preview
+# Licensing and source evidence for the engineering build
 
 The new XAVC-S Writer application and its accompanying build and test code
 under `source/gui` are offered under `AGPL-3.0-only`. See
 `AGPL-3.0-only.txt` next to this file. This notice does not relicense other
 workspace projects or any third-party component. This ZIP is an engineering
-preview; no public distribution approval or card-writing capability is
-included.
+build, not a public release. `BUILD-MANIFEST.json` identifies the edition
+and declares whether card writing is enabled (`card_write`).
 
 | Component | What this preview provides | Before a public release |
 | --- | --- | --- |
@@ -27,7 +27,13 @@ frozen executable. The manifest's runtime inventory instead enumerates
 native binaries (including direct and delayed PE imports), the CPython
 base library archive and embedded Python entries actually observed in the
 build. Optional Win32 tracing and GUI bindings are excluded, and packaging
-rejects the previously observed MFC import. Labels are path-based
+rejects the previously observed MFC import. Where present,
+`runtime_inventory.native_input_evidence` maps exact native hashes to
+installed, lock-version wheel records, the local CPython build tree,
+or the sealed media kit. The generated executable records a match of
+its PE `.text` section to the local recorded PyInstaller bootloader,
+not equality of the complete executable. These local inputs are not
+publisher attestations or redistribution permissions. Labels are path-based
 groupings, not a complete legal SBOM. PE import tables do not show dynamic
 loads or prove that a clean Windows installation can run the application.
 Library code embedded in a native extension can require further inventory.

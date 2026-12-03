@@ -6,6 +6,13 @@ source app or a writer edition. The default portable preview and the old
 r17 ZIP do not write to cards. MXF is inventory-only; no existing clip is
 deleted or edited, and the tool does not initialize or repair a card.
 
+Camera compatibility targets are ILCE-7M4 and ILCE-7RM5. The user
+reported normal playback and audio on ILCE-7M4 for the two-card batch
+written by the refactored source backend, in addition to earlier
+workflow results. The frozen r28 ZIP did not write that physical batch.
+ILCE-7RM5 playback, older BIONZ X and newer BIONZ XR2 bodies have not
+been verified. Portable Windows checks do not establish camera playback.
+
 From the repository root:
 
 ```powershell
@@ -16,9 +23,23 @@ Set-Location src/gui
 The workbench makes no card reads at startup. Choose a card directory or a
 saved snapshot to inspect. On saved snapshots, files not included in the
 capture cannot be probed or located in Explorer. Jobs and settings go to
-`%LOCALAPPDATA%\XAVCWriter`. Choose the live target card during preparation
-and confirm a verified job before writing. The two catalog replacements are
-separate operations; interruption has no automatic rollback. The development
+`%LOCALAPPDATA%\XAVCWriter`. Encode into a selected local temporary directory
+or, after confirmation, directly into a private staging directory on the
+selected card. Neither choice reads the catalog during encoding. Confirm the
+second step to read the current catalog and allocate the clip number, move or
+copy and verify the media under its final name, then back up and replace the
+two catalog files. The replacements are separate operations; interruption
+has no automatic rollback and may leave an uncatalogued clip. For an error
+handled by the writer, the local journal can record the last durable phase
+and its error chain, including Windows I/O codes when available. A `complete`
+record followed by `failure` means the files passed final readback but final
+cleanup was not confirmed. Direct card preparation checks that the required
+layout paths exist before encoding, but reads the catalogs only at commit.
+An optional local JSON report, saved beside the journal after a verified
+commit, lists before/after catalog hashes, backup paths and preserved
+catalog gaps. It does not probe existing media or replace mandatory checks.
+An export error does not change a verified write into a failed write.
+The development
 executable directory defaults to `D:\MultiMediaTools\Bin`.
 `XAVC_DEV_MEDIA_TOOLS` can point to an explicit absolute local directory.
 Frozen builds never use that variable or the user's PATH for media tools.
@@ -29,11 +50,14 @@ the source path changes. The report separates the requested profile from
 the resolved input tags and from the fields that actually used the profile.
 Output remains limited-range SDR Rec.709 regardless of the input profile.
 
-Interlaced inputs are accepted only when decoded frames have a consistent
-field order and a stable native BWDIF format. Contradictory declarations,
-mixed scan modes and interlaced display matrices are rejected rather than
-silently retagging the material. Progressive flags alone cannot detect
-comb artifacts in mislabeled inputs.
+Input scan and color are checked against stream headers and the first
+32 demuxed packets, not a pre-encode full-file decode. Contradictory or
+changing flags in this sample and interlaced display matrices are rejected.
+Late scan or color changes can go undetected; the final output is still
+decoded and verified in full. The x264 speed preset is independent of
+bitrate. The supported writer profiles are CBR: average, minimum and
+maximum bitrate are linked and unequal values are rejected rather than
+silently mapped to CBR.
 
 Audio is aligned to the first decoded video timestamp. A single audio
 track is converted to stereo, and two compatible mono tracks are kept
@@ -49,9 +73,13 @@ PCM sample count derived from its encoded video frames.
 ```
 
 Browser tests include synthetic checks and optional private snapshots. The
-Qt checks are offline; `QT_QPA_PLATFORM=windows` enables native rendering
-and `QT_SCALE_FACTOR` sets a process-specific test scale. Setting
-`XAVC_UI_CAPTURE_DIR` saves two screenshots after the snapshot switch.
+Qt checks use the offscreen platform by default. For native Windows checks,
+use `QT_QPA_PLATFORM=windows` and leave `QT_SCALE_FACTOR` unset to test the
+system's actual display scale. `QT_SCALE_FACTOR` is a multiplier, not a
+target percentage: `1.5` on a 150% display yields an effective 225%.
+Avoid showing native test windows with forced multipliers. Setting
+`XAVC_UI_CAPTURE_DIR` saves two screenshots after the snapshot switch, named
+by their measured device pixel ratio (DPR).
 The transaction lab uses new disposable fixtures and cannot point at a card.
 It is not a native exFAT or camera qualification.
 
@@ -117,6 +145,6 @@ Before distribution, lock every direct and transitive build dependency
 with hashes in a clean Windows environment, verify media build provenance,
 provide exact corresponding source and build scripts and all third-party
 notices, and verify unpacking on clean Windows. AGPL-3.0-only applies to the
-new application sources, not all dependencies. See the [verification
-record](../../docs/gui-writer-verification.md#2026-12-02-gui-append-and-physical-media-trial)
-for the ILCE-7M4 SD and CFexpress playback evidence and outstanding tests.
+new application sources, not all dependencies. The complete historical
+evidence is in `docs/gui-writer-verification.md` in the repository, not
+in the portable ZIP.

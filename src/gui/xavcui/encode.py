@@ -13,7 +13,8 @@ from dataclasses import dataclass
 from fractions import Fraction
 from pathlib import Path
 
-from .paths import is_link
+from .encode_options import X264_PRESETS, custom_fields
+from .paths import ancestors_on_volume, is_link, volume_path_anchor
 
 
 @dataclass(frozen=True)
@@ -34,8 +35,14 @@ PRESETS = {
     "uhd60_2997": Preset(3840, 2160, 30000, 60, 51, 15),
 }
 
+
+def resolve_preset(key):
+    return PRESETS[key] if key in PRESETS else Preset(*custom_fields(key))
+
+
 LIMIT = 1 << 32
 MIB = 1 << 20
+PROBE_PACKETS = 32
 UNSPECIFIED_COLOR = (None, "unknown", "unspecified", "reserved")
 COLOR_FIELDS = ("color_space", "color_primaries", "color_transfer", "color_range")
 COLOR_ASSUMPTIONS = {
@@ -131,15 +138,17 @@ def validate_input_color(choice):
         raise ValueError("Unsupported input color assumption")
 
 
-def _local(path: Path) -> Path:
+def _local(path: Path, *, bound_volume=False) -> Path:
     path = Path(path)
-    if str(path).startswith(("\\\\", "//")):
+    guid = bound_volume and volume_path_anchor(path)
+    if str(path).startswith(("\\\\", "//")) and not guid:
         raise ValueError("Network and device paths are not local job files")
-    path = path.absolute()
+    if not guid:
+        path = path.absolute()
     if ".." in path.parts or (os.name == "nt" and any(
             ":" in part or Path(part).is_reserved() for part in path.parts[1:])):
         raise ValueError("Invalid local path")
-    for parent in (*reversed(path.parents), path):
+    for parent in ancestors_on_volume(path):
         try:
             if is_link(parent):
                 raise ValueError("Reparse points are not local job paths")
@@ -167,11 +176,16 @@ def _run(argv, *, timeout=60, guard=None, output_limit=MIB, reader=None, spool_d
             deadline = time.monotonic() + timeout
             try:
                 while True:
-                    if guard:
-                        guard()
+                    code = proc.poll()
                     if os.fstat(out.fileno()).st_size > output_limit or os.fstat(err.fileno()).st_size > MIB:
                         raise ValueError("Tool output exceeded local job bounds")
-                    if proc.poll() is not None:
+                    # A completed failure already has a diagnostic. The guard
+                    # still runs before accepting a successful result.
+                    if code or (code == 0 and reject_stderr and os.fstat(err.fileno()).st_size):
+                        break
+                    if guard:
+                        guard()
+                    if code == 0:
                         break
                     if time.monotonic() > deadline:
                         raise TimeoutError(f"{Path(argv[0]).name} timed out")
@@ -250,9 +264,9 @@ class Estimate:
 
 def estimate_bounds(duration: Fraction, preset_id: str) -> Estimate:
     """Conservative planning bound, not the actual size or duration of an encode."""
-    if preset_id not in PRESETS or duration <= 0:
-        raise ValueError("Unsupported preset or non-positive video duration")
-    p = PRESETS[preset_id]
+    p = resolve_preset(preset_id)
+    if duration <= 0:
+        raise ValueError("Non-positive video duration")
     frames = math.ceil(duration * p.fps_num / 1001) + 1
     # One full VBV burst, per-frame RTMD + index/packaging allowance, fixed headers.
     size = (math.ceil(Fraction(frames * 1001, p.fps_num) *
@@ -264,12 +278,13 @@ def estimate_bounds(duration: Fraction, preset_id: str) -> Estimate:
     return Estimate(frames, size, 4 * size + 64 * MIB)
 
 
-def _guard(directory, estimate, files):
+def _guard(directory, estimate, files, *, workspace_on_card=False):
     sizes = [f.stat().st_size for f in files if f.exists()]
     if any(n >= LIMIT or n > estimate.product_bytes for n in sizes):
         raise ValueError("Actual output exceeded the local size bound")
     if shutil.disk_usage(directory).free < estimate.workspace_bytes - sum(sizes):
-        raise OSError("Insufficient local workspace for encode, packaging and verification")
+        where = "the target card" if workspace_on_card else "the local workspace"
+        raise OSError(f"Insufficient space on {where} for encoding, packaging and verification: {directory}")
 
 
 def _hdr(side_data):
@@ -347,10 +362,11 @@ def _frame_field_mode(frame):
 
 
 def _scan_video(probe, source, stream, assumption, work, timeout, guard):
-    # Stream headers alone miss HDR side data, mixed scan and mid-clip changes.
-    # Decode only the selected video and read compact frame rows from disk.
+    # Inspect a bounded opening sample for color, field order and the first
+    # displayed timestamp. It cannot certify that input flags never change later.
     args = [probe, "-v", "error", *INPUT_OPTIONS, "-threads", "4", "-select_streams",
-            str(stream["index"]), "-show_frames", "-show_entries",
+            str(stream["index"]), "-read_intervals", f"%+#{PROBE_PACKETS}",
+            "-show_frames", "-show_entries",
             "frame=pix_fmt,color_space,color_transfer,color_primaries,color_range,"
             "interlaced_frame,top_field_first,best_effort_timestamp:frame_side_data=side_data_type",
             "-of", "compact=p=1:nk=0", source]
@@ -408,8 +424,8 @@ def _scan_video(probe, source, stream, assumption, work, timeout, guard):
         color = _ColorResolution(expected, tuple(field for field in COLOR_FIELDS if field in assumed))
         return _VideoScan(color, scan, frames, deinterlace_format, first_pts)
 
-    return _run(args, timeout=timeout, guard=guard, reader=validate, spool_dir=work,
-                output_limit=32*MIB, reject_stderr=True)
+    return _run(args, timeout=min(timeout, 15), guard=guard, reader=validate, spool_dir=work,
+                output_limit=MIB, reject_stderr=True)
 
 
 def _filters(p, source):
@@ -461,13 +477,16 @@ def _publish(staged, dest):
 
 
 def encode_local(input_file: Path, job_dir: Path, preset_id: str, input_color: str | None,
-                 ffmpeg: Path, ffprobe: Path) -> EncodedLocal:
-    """Create job_dir/base.mov; the caller supplies a computer-local job directory."""
-    if preset_id not in PRESETS:
-        raise ValueError(f"Unsupported preset: {preset_id}")
+                 ffmpeg: Path, ffprobe: Path, *, x264_preset="slow", guard_storage=None,
+                 workspace_on_card=False) -> EncodedLocal:
+    """Create job_dir/base.mov in the caller's exclusive staging directory."""
+    p = resolve_preset(preset_id)
+    if x264_preset not in X264_PRESETS:
+        raise ValueError("Unsupported x264 preset")
     validate_input_color(input_color)
     ffmpeg, ffprobe = _tool(ffmpeg, "ffmpeg"), _tool(ffprobe, "ffprobe")
-    source, job = _local(input_file), _local(job_dir)
+    source = _local(input_file)
+    job = _local(job_dir, bound_volume=guard_storage is not None)
     if source.suffix.casefold() == ".mxf":
         raise ValueError("MXF is inventory-only")
     if not source.is_file():
@@ -489,33 +508,34 @@ def encode_local(input_file: Path, job_dir: Path, preset_id: str, input_color: s
     if duration is None:
         duration = Fraction(info.get("format", {}).get("duration", "0"))
     estimate = estimate_bounds(duration, preset_id)
-    p = PRESETS[preset_id]
     w, h = p.width, p.height
     rate = f"{p.mbps}M"
     settings = (f"nal-hrd=cbr:filler=1:force-cfr=1:keyint={p.gop}:min-keyint={p.gop}:"
                 "scenecut=0:bframes=2:b-adapt=0:b-pyramid=none:ref=2:weightp=0:weightb=0:"
-                "open-gop=0:slices=4:aud=1:repeat-headers=0:deblock=0,0")
+                "open-gop=0:slices=4:aud=1:repeat-headers=0:deblock=0,0:cabac=1:8x8dct=1")
     base = [ffmpeg, "-nostdin", "-hide_banner", "-v", "error", "-xerror", "-n"]
     mov = ["-map_metadata", "-1", "-map_chapters", "-1", "-write_tmcd", "0",
            "-video_track_timescale", str(p.fps_num), "-movie_timescale", "240000", "-f", "mov"]
     job.mkdir(parents=True, exist_ok=True)
-    _guard(job, estimate, [])
+    _guard(job, estimate, [], workspace_on_card=workspace_on_card)
     timeout = max(90, int(duration * 60))
     with tempfile.TemporaryDirectory(dir=job, prefix=".encode-") as tmp:
         work = Path(tmp)
         picture, result = work / "picture.mov", work / "complete.mov"
 
         def guard():
+            if guard_storage:
+                guard_storage()
             if source_id() != identity:
                 raise ValueError("Input changed during the local encode")
-            _guard(job, estimate, [picture, result])
+            _guard(job, estimate, [picture, result], workspace_on_card=workspace_on_card)
 
         scan = _scan_video(ffprobe, source, video, input_color, work, timeout, guard)
         if audio.tracks and scan.first_pts is None:
             raise ValueError("Cannot align audio without the first decoded video timestamp")
         _run([*base, "-copyts", *INPUT_OPTIONS, "-threads", "4", "-i", source, "-map", f"0:{video['index']}",
               "-vf", _filters(p, scan), "-filter_threads", "4", "-c:v", "libx264", "-threads:v", "4",
-              "-preset", "slow", "-profile:v", "high", "-level:v", f"{p.level//10}.{p.level%10}",
+              "-preset", x264_preset, "-profile:v", "high", "-level:v", f"{p.level//10}.{p.level%10}",
               "-b:v", rate, "-minrate", rate, "-maxrate", rate, "-bufsize", rate,
               "-x264-params", settings, "-pix_fmt", "yuv420p", "-color_range", "tv",
               "-colorspace", "bt709", "-color_trc", "bt709", "-color_primaries", "bt709",

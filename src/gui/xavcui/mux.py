@@ -12,7 +12,7 @@ from pathlib import Path
 from xml.etree import ElementTree as ET
 
 from . import rtmd
-from .encode import PRESETS
+from .encode import resolve_preset
 from .mux_read import Movie, require
 from .paths import real_root, under
 
@@ -157,7 +157,7 @@ def _write(out, data):
 def _render(base, out, preset_id, stamp, qt, umid):
     from .avc import prepare_avc
 
-    p = PRESETS[preset_id]
+    p = resolve_preset(preset_id)
     require(len(base.tracks) == 2, "expected video and PCM tracks")
     v, a = base.tracks
     require(v.count >= 2, "At least two complete frames are required for NRT start/end timecodes")
@@ -218,17 +218,19 @@ def _render(base, out, preset_id, stamp, qt, umid):
     return xml
 
 
-def build_candidate(base_mov: Path, job_dir: Path, preset_id: str, clip: str, stamp: datetime) -> dict:
-    """Build exclusively in an existing host job directory. No card or catalog API."""
-    require(preset_id in PRESETS and re.fullmatch(r"C[0-9]{4}", clip) and clip != "C0000",
-            "invalid preset or clip stem")
+def build_candidate(base_mov: Path, job_dir: Path, preset_id: str, clip: str, stamp: datetime,
+                    *, unallocated=False, bound_volume=False) -> dict:
+    """Build in an existing job directory, not a catalogued media directory."""
+    resolve_preset(preset_id)
+    require(re.fullmatch(r"C[0-9]{4}", clip) and (clip == "C0000") == unallocated,
+            "invalid clip stem for the selected build mode")
     require(isinstance(stamp, datetime) and stamp.utcoffset() is not None, "timezone required")
     require(Path(base_mov).suffix.casefold() == ".mov", "expected local encoded MOV, not source media")
     stamp = stamp.replace(microsecond=0)
     qt = int(stamp.timestamp()) + 2082844800
     require(0 <= qt < 2**32 and stamp.utcoffset().total_seconds() % 60 == 0, "unsupported timestamp")
-    job = real_root(job_dir)
-    base_mov = under(real_root(Path(base_mov).parent), Path(base_mov).name)
+    job = real_root(job_dir, bound_volume=bound_volume)
+    base_mov = under(real_root(Path(base_mov).parent, bound_volume=bound_volume), Path(base_mov).name)
     mp4, xml_path = under(job, clip + ".MP4"), under(job, clip + "M01.XML")
     if mp4.exists() or xml_path.exists():
         raise FileExistsError("candidate destination already exists")

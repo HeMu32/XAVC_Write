@@ -248,22 +248,43 @@ try {
     $normal = @($reports | Where-Object { $_.job.status -ceq 'media_candidate' })
     $errorCase = @($reports | Where-Object { $_.job.status -ceq 'failed' })
     if ($normal.Count -ne 1 -or $errorCase.Count -ne 1 -or
-        $normal[0].job.clip -cne 'C0001' -or $normal[0].job.input_audio.mode -cne 'dual_mono' -or
+        $normal[0].job.input_audio.mode -cne 'dual_mono' -or
         $normal[0].job.media.frames -ne 10 -or $normal[0].job.media.decoder_video_frames -ne 10 -or
         $normal[0].job.media.audio_samples -ne 16016 -or
         $normal[0].job.media.decoder_pcm_sha256 -cnotmatch '\A[a-f0-9]{64}\z' -or
         -not ($errorCase[0].job.issues -match '^ffprobe\.exe failed: .+')) {
         throw 'New application job reports did not confirm the expected media success and rejection.'
     }
+    $assetDirectory = $normal[0].folder.FullName
+    if ($normal[0].job.PSObject.Properties['destination']) {
+        $sample = $normal[0].job.input_video_sample
+        $stem = 'C0000'
+        $assetDirectory = Join-Path $assetDirectory 'media'
+        if ($normal[0].job.destination -cne 'temp' -or $errorCase[0].job.destination -cne 'temp' -or
+            $normal[0].job.media.clip -cne $stem -or $normal[0].job.asset_dir -cne $assetDirectory -or
+            $sample.packet_limit -ne 32 -or $sample.frames_sampled -lt 1 -or
+            $sample.frames_sampled -gt $sample.packet_limit) {
+            throw 'The transfer self-test did not produce the expected bounded local candidate.'
+        }
+        $result.media_test_route = 'prepare-transfer'
+    } else {
+        $stem = 'C0001'
+        if ($normal[0].job.clip -cne $stem) { throw 'Unexpected legacy candidate clip.' }
+        $result.media_test_route = 'legacy-local'
+    }
+    if ($manifest.PSObject.Properties['media_self_test_route'] -and
+        $manifest.media_self_test_route -cne $result.media_test_route) {
+        throw 'The observed media self-test did not use the declared route.'
+    }
     $failedNames = @(Get-ChildItem -LiteralPath $errorCase[0].folder.FullName -Force | Select-Object -ExpandProperty Name)
     if ($failedNames.Count -ne 1 -or $failedNames[0] -cne 'report.json') {
         throw 'The failed job left unexpected output.'
     }
     foreach ($pair in @(
-            @{name='C0001.MP4'; fingerprint=$normal[0].job.media.mp4_fingerprint},
-            @{name='C0001M01.XML'; fingerprint=$normal[0].job.media.xml_fingerprint},
-            @{name='C0001T01.JPG'; fingerprint=$normal[0].job.media.thumbnail_fingerprint})) {
-        $asset = Get-PlainPath (Join-Path $normal[0].folder.FullName $pair.name)
+            @{name=($stem + '.MP4'); fingerprint=$normal[0].job.media.mp4_fingerprint},
+            @{name=($stem + 'M01.XML'); fingerprint=$normal[0].job.media.xml_fingerprint},
+            @{name=($stem + 'T01.JPG'); fingerprint=$normal[0].job.media.thumbnail_fingerprint})) {
+        $asset = Get-PlainPath (Join-Path $assetDirectory $pair.name)
         if ($asset.Length -ne $pair.fingerprint.size) { throw 'Candidate output size differs from its report.' }
         Confirm-Hash $asset $pair.fingerprint.sha256
     }

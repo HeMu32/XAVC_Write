@@ -1,6 +1,7 @@
 """Verify the pre-freeze snapshot and reopened ZIP checks without a frozen build."""
 import hashlib
 import io
+import os
 import sys
 import tempfile
 import unittest
@@ -15,6 +16,23 @@ from seal_media_kit import check_component_profile, read_source_lock, recipe_sta
 
 
 class PackagingSourceTests(unittest.TestCase):
+    def test_freeze_does_not_inherit_native_tool_search_paths_or_hook_overrides(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            base, win, cache = (root / name for name in ("python", "windows", "fresh-cache"))
+            system = win / "System32"
+            inherited = {"Path": "ambient-tools", "QT_PLUGIN_PATH": "ambient-plugins",
+                         "PYTHONHOME": "ambient-python", "PYINSTALLER_CONFIG_DIR": "old-cache",
+                         "_PYI_APPLICATION_HOME_DIR": "old-frozen-app", "CONDA_PREFIX": "conda",
+                         "VIRTUAL_ENV": "old-env", "TCL_LIBRARY": "old-tcl", "TEMP": temp}
+            env = build.freeze_environment(inherited, base, system, win, cache)
+            self.assertEqual(env, {
+                "TEMP": temp,
+                "PATH": os.pathsep.join(map(str, (base, base / "DLLs", system, win))),
+                "PYINSTALLER_CONFIG_DIR": str(cache),
+            })
+            self.assertEqual(inherited["Path"], "ambient-tools")
+
     def test_preview_build_clears_writer_setting_in_corresponding_source(self):
         with tempfile.TemporaryDirectory() as temp:
             project = Path(temp)
@@ -51,10 +69,13 @@ class PackagingSourceTests(unittest.TestCase):
             worker.write_bytes(b"before")
             (root/"xavcui"/"private.mp4").write_bytes(b"not source")
             (root/"tests"/"notes.md").write_bytes(b"test documentation")
+            hook = "packaging_hooks/hook-PyQt5.QtGui.py"
+            (root/hook).write_bytes(b"QtGui hook")
             files = build.snapshot_project(root, copy)
             worker.write_bytes(b"after!")
             self.assertEqual(files["source/gui/xavcui/frames.py"].read_bytes(), b"before")
-            self.assertEqual(set(files), {"source/gui/xavcui/frames.py", "source/gui/tests/notes.md"}
+            self.assertEqual(set(files), {"source/gui/xavcui/frames.py", "source/gui/tests/notes.md",
+                                          f"source/gui/{hook}"}
                              | {f"source/gui/{name}" for name in build.PROJECT_FILES})
             with self.assertRaisesRegex(ValueError, "outside the project"):
                 build.snapshot_project(root, root/"tests"/"would-recurse")

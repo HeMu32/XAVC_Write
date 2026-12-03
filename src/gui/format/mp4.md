@@ -1,8 +1,11 @@
 # Compact MP4 candidate
 
-`xavcui.mux.build_candidate(base_mov, job_dir, preset_id, clip, stamp)` requires a
-local, complete AVC + `pcm_s16be` MOV, an existing local staging directory, a
-`C0001` through `C9999` stem, and an offset-aware datetime. It is **not a
+`xavcui.mux.build_candidate(base_mov, job_dir, preset_id, clip, stamp, *,
+unallocated=False, bound_volume=False)` requires a complete local AVC +
+`pcm_s16be` MOV, an existing staging directory and an offset-aware datetime.
+Numbered candidates use `C0001` through `C9999`. The current transfer
+workflow starts with `C0000` and `unallocated=True`; the stem is allocated
+and published later at commit. It is **not a
 source transcoder, MXF reader/writer, catalog writer, or deployer**. MXF is
 inventory only. No installed Sony software, camera card, historical Python code,
 camera file, or template is used at runtime. Fields are serialized big-endian.
@@ -24,7 +27,10 @@ payload (including its version/flags); they are not absolute file positions.
 | VPRF (44 B) | `0:u32=0`, `4:u32=1` video track, `8:4cc=avc1`, `12..15:u8[4]=1,100,0,level_idc`, `16:u16=3`, `18:u16=2` (observed mode pair), `20/24:u32` nominal average/maximum kbps, `28/32:u32` same rate declaration, `36/38:u16` pixel width/height, `40/42:u16=1,1`. Rate declarations are the measured words `0x003bf0a6` or `0x001df853`; these are not timestamps or measured bitrates. |
 | APRF (36 B) | `0:u32=0`, `4:u32=2` audio track, `8:4cc=twos`, `12/16:u32=0`, `20/24:u32=1536` kbps, `28:u32=48000`, `32:u32=2`. The data stream is stereo, not two mono tracks. |
 
-| Preset | Dimensions | Timescale | Nominal kbps | AVC level / XML suffix | Frames/group |
+`xavcui.encode_options` defines the supported custom combinations in
+addition to these built-in presets.
+
+| Built-in preset | Dimensions | Timescale | Nominal kbps | AVC level / XML suffix | Frames/group |
 |---|---|---:|---:|---|---:|
 | hd25_5994 | 1920x1080 | 60000 | 25000 | 42 / L42 | 30 |
 | hd50_5994 | 1920x1080 | 60000 | 50000 | 42 / L42 | 30 |

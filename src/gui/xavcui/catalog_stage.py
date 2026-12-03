@@ -13,6 +13,7 @@ from xml.etree import ElementTree as ET
 from xml.parsers import expat
 
 from . import sidb as s
+from .encode_options import codec_name, custom_fields
 from .paths import checked_rel, is_mxf_main, occupied_clip_numbers
 
 
@@ -27,6 +28,19 @@ FORMATS = {
     "uhd60_2997": ("AVC_3840_2160_HP@L51", "29.97p"),
 }
 PATHS = ("CLIP/C****.MP4", "CLIP/C****M01.XML", "THMBNL/C****T01.JPG")
+
+
+def catalog_layout_paths(root):
+    directories = ("PRIVATE", "PRIVATE/DATABASE", root,
+                   *(f"{root}/{name}" for name in ("CLIP", "THMBNL", "SUB", "TAKE", "GENERAL")))
+    return directories, (DB_PATH, f"{root}/MEDIAPRO.XML")
+
+
+def _format(preset):
+    if preset in FORMATS:
+        return FORMATS[preset]
+    w, h, fps, _, level, _ = custom_fields(preset)
+    return codec_name(w, h, level), {30000: "29.97p", 60000: "59.94p"}[fps]
 
 
 @dataclass(frozen=True)
@@ -54,7 +68,7 @@ def _require(condition, message):
 
 
 def _spec(c):
-    _require(c.preset in FORMATS, "unknown encoding preset")
+    _format(c.preset)
     _require(all(type(v) is int and 0 < v < 2**32 for v in
                  (c.mp4_size, c.thumbnail_size, c.frames)), "invalid size/frame count")
     _require(isinstance(c.umid, str) and re.fullmatch("[a-fA-F0-9]{64}", c.umid)
@@ -159,8 +173,11 @@ def _names(items):
     return result
 
 
-def _preflight(database, mediapro, root, model, files, directories, clip):
+def _preflight(database, mediapro, root, model, files, directories, clip, reserved_numbers=()):
     _spec(clip)
+    reserved_numbers = tuple(reserved_numbers)
+    _require(all(type(n) is int and 1 <= n <= 9999 for n in reserved_numbers),
+             "invalid reserved clip number")
     _require(root in s.ROOTS and model in MODELS, "unknown layout/model")
     fs, dirs = _names(files), _names(directories)
     _require(not fs.intersection(dirs), "file/directory alias")
@@ -168,9 +185,9 @@ def _preflight(database, mediapro, root, model, files, directories, clip):
     other = next(r for r in s.ROOTS if r != root)
     _require(not any(x == other or x.startswith(other + "/") for x in fs | dirs),
              "conflicting media roots")
-    _require({"PRIVATE", "PRIVATE/DATABASE", root, *(f"{root}/{n}" for n in
-              ("CLIP", "THMBNL", "SUB", "TAKE", "GENERAL"))} <= dirs and
-             {DB_PATH, root + "/MEDIAPRO.XML"} <= fs, "incomplete XAVC initialization")
+    required_dirs, required_files = catalog_layout_paths(root)
+    _require(set(required_dirs) <= dirs and set(required_files) <= fs,
+             "incomplete XAVC initialization")
     xml = _XML(mediapro)
     _require(model == xml.model, "model differs from MEDIAPRO systemKind")
     db = s.Database(database)
@@ -254,6 +271,7 @@ def _preflight(database, mediapro, root, model, files, directories, clip):
                 without_xml=sorted((mains | cataloged.keys()) - entries.keys()),
                 without_database=sorted((mains | entries.keys()) - cataloged.keys()))
     used = occupied_clip_numbers(fs | dirs | cataloged.keys() | entries.keys(), (root,))
+    used.update(reserved_numbers)
     number = next((i for i in range(1, 10000) if i not in used), None)
     _require(number is not None, "no free clip number")
     return db, xml, number, gaps
@@ -333,7 +351,7 @@ def _xml_stamp(clip):
 
 def _extend_xml(xml, n, c, root):
     name = f"C{n:04d}"
-    video, fps = FORMATS[c.preset]
+    video, fps = _format(c.preset)
     el = ET.Element("Material", uri=f"./CLIP/{name}.MP4", type="MP4", videoType=video,
                     audioType="LPCM16", fps=fps, dur=str(c.frames), ch="2",
                     aspectRatio="16:9", offset="0", umid=c.umid.upper(), status="none")
@@ -436,7 +454,7 @@ def _verify_xml(old, new_data, root, n, c):
     _require(len(new.contents) == len(old.contents) + 1 and
              new.root.get("createdAt") == _xml_stamp(c), "incorrect material count/root date")
     clip = f"C{n:04d}"
-    video, fps = FORMATS[c.preset]
+    video, fps = _format(c.preset)
     el = new.contents[-1]
     _require(el.tag == "Material" and el.attrib == {
         "uri": f"./CLIP/{clip}.MP4", "type": "MP4", "videoType": video, "fps": fps,
@@ -497,15 +515,25 @@ def _report(database, mediapro, after_db, after_xml, root, number, clip, db, xml
 
 
 def verify_catalog(before_db, before_xml, after_db, after_xml, *, root, model, files,
-                   directories, clip) -> dict:
+                   directories, clip, reserved_numbers=()) -> dict:
     """Re-read input and proposed bytes. Does not invoke the append generators."""
-    db, xml, n, gaps = _preflight(before_db, before_xml, root, model, files, directories, clip)
+    db, xml, n, gaps = _preflight(before_db, before_xml, root, model, files, directories, clip,
+                                  reserved_numbers)
     return _report(before_db, before_xml, after_db, after_xml, root, n, clip, db, xml, gaps)
 
 
+def inspect_append_target(database, mediapro, *, root, files, directories, clip, reserved_numbers=()):
+    """Validate the original catalog and reserve a number without changing it."""
+    model = _XML(mediapro).model
+    _, _, number, _ = _preflight(database, mediapro, root, model, files, directories, clip,
+                                   reserved_numbers)
+    return model, number
+
+
 def stage_catalog(database: bytes, mediapro: bytes, *, root: str, model: str,
-                  files, directories, clip: ClipSpec) -> StagedCatalog:
-    db, xml, n, gaps = _preflight(database, mediapro, root, model, files, directories, clip)
+                  files, directories, clip: ClipSpec, reserved_numbers=()) -> StagedCatalog:
+    db, xml, n, gaps = _preflight(database, mediapro, root, model, files, directories, clip,
+                                  reserved_numbers)
     binary = _append(database, db, root, n, clip)
     markup = _extend_xml(xml, n, clip, root)
     report = _report(database, mediapro, binary, markup, root, n, clip, db, xml, gaps)

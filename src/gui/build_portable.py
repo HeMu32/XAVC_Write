@@ -16,7 +16,8 @@ import zipfile
 from importlib import metadata
 from pathlib import Path
 
-from bundle_notices import PYQT5_SOURCE, PYQT5_SOURCE_SHA256, collect, frozen_inventory
+from bundle_notices import (PYQT5_SOURCE, PYQT5_SOURCE_SHA256, collect, frozen_inventory,
+                            native_input_evidence)
 from seal_media_kit import X264_COMMIT, check_tool_profile, read_source_lock, recipe_stamp
 
 PROJECT = Path(__file__).resolve().parent
@@ -26,7 +27,7 @@ PROJECT_FILES = (".gitattributes", "COPYING", "README.md", "THIRD-PARTY.md",
                  "build_portable.py", "bundle_notices.py", "build_media_tools.sh",
                  "x264-pkg-config.sh", "seal_media_kit.py", "media-sources.lock", "requirements-windows.in",
                  "requirements-windows.lock")
-PROJECT_DIRS = ("xavcui", "tests", "format")
+PROJECT_DIRS = ("xavcui", "tests", "format", "packaging_hooks")
 MEDIA_FILES = (*TOOLS, "media-build.json", "MEDIA-LICENSES.txt")
 PINNED = {
     "PyQt5": "5.15.11", "PyQt5-Qt5": "5.15.2", "PyQt5-sip": "12.17.2",
@@ -213,6 +214,18 @@ def approved_tools(directory, project):
     return manifest
 
 
+def freeze_environment(inherited, python_base, system_dir, windows_dir, cache_dir):
+    """Keep dependency discovery off the developer's general tool search path."""
+    prefixes = ("PYTHON", "PYINSTALLER_", "_PYI_", "QT_", "QML", "CONDA_")
+    excluded = {"PATH", "VIRTUAL_ENV", "TCL_LIBRARY", "TK_LIBRARY"}
+    isolated = {key: value for key, value in inherited.items()
+                if key.upper() not in excluded and not key.upper().startswith(prefixes)}
+    directories = (python_base, python_base / "DLLs", system_dir, windows_dir)
+    isolated["PATH"] = os.pathsep.join(str(path) for path in directories)
+    isolated["PYINSTALLER_CONFIG_DIR"] = str(cache_dir)
+    return isolated
+
+
 def main():
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("--output", required=True, type=Path)
@@ -246,6 +259,9 @@ def main():
     pyqt5_input = under(real_root(arg.pyqt5_source.parent), PYQT5_SOURCE)
     with tempfile.TemporaryDirectory(prefix="xavc-builder-",dir=host) as temp:
         build = Path(temp)
+        freeze_env = freeze_environment(os.environ, Path(sys.base_prefix),
+                                        Path(win32api.GetSystemDirectory()),
+                                        Path(win32api.GetWindowsDirectory()), build/"freeze-cache")
         project = build/"project"
         files = snapshot_project(PROJECT, project)
         configure_edition(project, arg.enable_card_writing)
@@ -263,7 +279,7 @@ def main():
             sys.executable, "-I", "-B", "-m", "PyInstaller", "--clean", "--noconfirm",
             "--onedir", "--windowed", "--name", APP, "--paths", str(project),
             "--distpath", str(frozen.parent), "--workpath", str(build/"work"),
-            "--specpath", str(build),
+            "--specpath", str(build), "--additional-hooks-dir", str(project/"packaging_hooks"),
         ]
         for module in ("pythonwin", "pywin", "win32ui", "win32trace", "win32event", "win32timezone"):
             argv.extend(("--exclude-module", module))
@@ -277,14 +293,22 @@ def main():
             argv.extend(("--add-data",str(bundle)+os.pathsep+"media-tools"))
         inventory = source_inventory(files)
         argv.append(str(project/"xavcui/__main__.py"))
-        subprocess.run(argv,check=True,cwd=build)
+        subprocess.run(argv, check=True, cwd=build, env=freeze_env)
+        platforms = frozen/"_internal"/"PyQt5"/"Qt5"/"plugins"/"platforms"
+        require((platforms/"qwindows.dll").is_file() and not (platforms/"qwebgl.dll").exists(),
+                "Expected the native Windows Qt platform without the remote WebGL plugin")
         if kit:
             for name in MEDIA_FILES:
                 require(digest(frozen/"_internal"/"media-tools"/name) == digest(bundle/name),
                         f"Packaged runtime media input differs from staged kit: {name}")
+        runtime_inventory = frozen_inventory(frozen, project)
+        runtime_inventory["native_input_evidence"] = native_input_evidence(
+            frozen, runtime_inventory["native_binaries"], Path(sys.base_prefix), locked,
+            manifest["sha256"] if manifest else {})
         edition_test = ("--self-test-writer-edition" if arg.enable_card_writing
                         else "--self-test-preview-edition")
-        subprocess.run([str(frozen/(APP+".exe")), edition_test], cwd=build, check=True, timeout=30)
+        subprocess.run([str(frozen/(APP+".exe")), edition_test], cwd=build, env=freeze_env,
+                       check=True, timeout=30)
         notice = "CARD-WRITER.txt" if arg.enable_card_writing else "OFFLINE-PREVIEW.txt"
         description = ("Engineering writer. Physical append requires a verified job and explicit confirmation.\n"
                        if arg.enable_card_writing else
@@ -295,15 +319,17 @@ def main():
         versions = dict(mode="engineering-writer" if arg.enable_card_writing else "engineering-preview",
                         packages=locked, media=manifest, dependency_lock_sha256=digest(lock),
                         python=sys.version, card_write=arg.enable_card_writing, edition_self_test=edition_test,
+                        freeze_search_path="python-base-dlls-and-windows-v1",
                         public_release_ready=False, wheels=wheels,
                         self_test="--self-test-media" if kit else "--self-test",
                         media_failure_self_test="--self-test-media-errors" if kit else None,
+                        media_self_test_route="prepare-transfer" if kit else None,
                         licenses={name: hashlib.sha256(payload).hexdigest()
                                   for name, payload in notices.items()},
                         corresponding_source=inventory,
                         pyqt5_source=dict(path=f"source/third-party/{PYQT5_SOURCE}",
                                           sha256=PYQT5_SOURCE_SHA256),
-                        runtime_inventory=frozen_inventory(frozen, project))
+                        runtime_inventory=runtime_inventory)
         manifest_bytes = json.dumps(versions,indent=2).encode("utf-8")
         (frozen/"BUILD-MANIFEST.json").write_bytes(manifest_bytes)
         require((frozen/(APP+".exe")).stat().st_size>0,"Missing workbench")
@@ -314,7 +340,7 @@ def main():
         expected_members = {f"{APP}/{name}" for name in (*frozen_files, *files, *notices)}
         require(len(expected_members) == len(frozen_files) + len(files) + len(notices),
                 "Build namespaces overlap")
-        with zipfile.ZipFile(staged,"x",zipfile.ZIP_DEFLATED,compresslevel=5) as output:
+        with zipfile.ZipFile(staged,"x",zipfile.ZIP_DEFLATED,compresslevel=9) as output:
             for name, file in frozen_files.items():
                 output.write(file,f"{APP}/{name}")
             for name, file in sorted(files.items()):

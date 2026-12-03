@@ -66,10 +66,10 @@ def _exif(preview):
     return b"\xff\xe1" + struct.pack(">H", len(payload) + 2) + payload
 
 
-def make_thumbnail(base_mov: Path, dest: Path, ffmpeg: Path) -> None:
+def make_thumbnail(base_mov: Path, dest: Path, ffmpeg: Path, *, bound_volume=False) -> None:
     """Create a new 1280x720 JPEG with a letterboxed, embedded 160x120 JPEG."""
     tool = _tool(ffmpeg, "ffmpeg")
-    source, dest = _local(base_mov), _local(dest)
+    source, dest = (_local(path, bound_volume=bound_volume) for path in (base_mov, dest))
     if not source.is_file():
         raise FileNotFoundError(source)
     if dest.exists():

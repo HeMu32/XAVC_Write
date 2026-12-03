@@ -11,7 +11,7 @@ def _media_error_self_test(backend, ff, folder):
 
     bad = folder / "malformed.mov"
     bad.write_bytes(b"Not an ISO base media file.")
-    report = backend.prepare_local(str(bad), "hd16_2997", "rec709_tv")
+    report = backend.prepare_transfer(str(bad), "hd16_2997", "rec709_tv")
     prefix = "ffprobe.exe failed:"
     if (report["status"] != "failed" or report["writable"]
             or not any(message.startswith(prefix) and message[len(prefix):].strip()
@@ -89,8 +89,11 @@ def main():
                                 "-c:v","libx264","-threads","2","-c:a","pcm_s16le",str(source)],check=True,timeout=30,
                                stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL,
                                stderr=subprocess.PIPE,creationflags=subprocess.CREATE_NO_WINDOW)
-                result=backend.prepare_local(str(source),"hd16_2997","rec709_tv")
+                result=backend.prepare_transfer(str(source),"hd16_2997","rec709_tv")
                 if (result["status"]!="media_candidate" or result["writable"]
+                        or result["destination"]!="temp" or result["media"]["clip"]!="C0000"
+                        or not 0 < result["input_video_sample"]["frames_sampled"]
+                        <= result["input_video_sample"]["packet_limit"] == 32
                         or result["input_audio"]["mode"]!="dual_mono"
                         or result["input_audio"]["source_track_indices"]!=[1,2]
                         or result["media"]["audio_samples"]!=16016):

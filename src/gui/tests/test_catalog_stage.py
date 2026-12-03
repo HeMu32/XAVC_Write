@@ -12,7 +12,7 @@ import sys
 import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from xavcui.catalog_stage import ClipSpec, stage_catalog, verify_catalog
+from xavcui.catalog_stage import ClipSpec, inspect_append_target, stage_catalog, verify_catalog
 from xavcui.sidb import inspect_db
 
 
@@ -89,6 +89,24 @@ class SyntheticCatalogTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.db, cls.xml = empty_db(), empty_xml()
+
+    def test_reserved_numbers_match_across_preflight_generator_and_verifier(self):
+        for root in (SD, CF):
+            with self.subTest(root=root):
+                k = args(root)
+                inspect = {name: value for name, value in k.items() if name != "model"}
+                self.assertEqual(inspect_append_target(
+                    self.db, self.xml, **inspect, reserved_numbers=iter((1, 2))), (MODEL, 3))
+                candidate = stage_catalog(self.db, self.xml, **k, reserved_numbers=iter((1, 2)))
+                self.assertEqual(candidate.number, 3)
+                self.assertEqual(candidate.report, verify_catalog(
+                    self.db, self.xml, candidate.database, candidate.mediapro, **k,
+                    reserved_numbers=iter((1, 2))))
+                with self.assertRaises(ValueError):
+                    verify_catalog(self.db, self.xml, candidate.database, candidate.mediapro, **k)
+        for bad in (True, 0, -1, 10000, "1"):
+            with self.assertRaisesRegex(ValueError, "invalid reserved clip number"):
+                stage_catalog(self.db, self.xml, **args(), reserved_numbers=(bad,))
 
     def test_first_and_second_append_on_both_layouts(self):
         for root in (SD, CF):

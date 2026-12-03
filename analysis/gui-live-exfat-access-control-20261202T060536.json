@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "created_at": "2026-12-01T22:05:36.305854+00:00",
+  "base_report": "gui-live-exfat-identity-20261202T060427.json",
+  "observation": "GENERIC_READ control on two MEDIAPRO XML files only",
+  "files": {
+    "F": {
+      "relative_path": "M4ROOT/MEDIAPRO.XML",
+      "matches_attribute_access": {
+        "python_path": true,
+        "legacy": true,
+        "file_id_info": true
+      },
+      "python_path_matches_handle": true,
+      "legacy_index_matches_python_inode": true,
+      "generic_read": {
+        "python_handle": {
+          "status": "ok",
+          "device": 1748337965,
+          "inode": 8914688
+        },
+        "legacy": {
+          "status": "ok",
+          "volume_serial": 1748337965,
+          "file_index": "0000000000880700"
+        },
+        "file_id_info": {
+          "status": "unavailable",
+          "winerror": 87
+        },
+        "bytes": 11321,
+        "sha256": "b32f80fceff6ee9c2128c0c47c7e814e2d7462f300c6d0b8f45f6253fa6ff443",
+        "python_path": {
+          "status": "ok",
+          "device": 1748337965,
+          "inode": 8914688
+        }
+      }
+    },
+    "G": {
+      "relative_path": "PRIVATE/M4ROOT/MEDIAPRO.XML",
+      "matches_attribute_access": {
+        "python_path": true,
+        "legacy": true,
+        "file_id_info": true
+      },
+      "python_path_matches_handle": true,
+      "legacy_index_matches_python_inode": true,
+      "generic_read": {
+        "python_handle": {
+          "status": "ok",
+          "device": 1616145859,
+          "inode": 8389088
+        },
+        "legacy": {
+          "status": "ok",
+          "volume_serial": 1616145859,
+          "file_index": "00000000008001e0"
+        },
+        "file_id_info": {
+          "status": "unavailable",
+          "winerror": 87
+        },
+        "bytes": 22528,
+        "sha256": "ebd85db5393f01b84390009bdb036c68bfa8d86c9b8457a0794f8630ed2fa63c",
+        "python_path": {
+          "status": "ok",
+          "device": 1616145859,
+          "inode": 8389088
+        }
+      }
+    }
+  }
+}

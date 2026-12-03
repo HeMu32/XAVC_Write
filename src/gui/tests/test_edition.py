@@ -35,3 +35,20 @@ class EditionTests(unittest.TestCase):
                     call()
             job_path.assert_not_called()
             card_path.assert_not_called()
+
+    def test_preview_refuses_transfer_before_path_resolution_or_tool_lookup(self):
+        with patch.object(sys, "frozen", True, create=True), \
+                patch.object(edition, "_FROZEN_CARD_WRITE", False), \
+                patch.object(backend, "real_root") as job_path, \
+                patch.object(backend, "_confirmed_local") as local_path, \
+                patch.object(backend, "tools") as tools:
+            for call in (
+                lambda: backend.prepare_transfer("clip.mov", "hd16_2997", None, "X:/",
+                                                 destination="card"),
+                lambda: backend.commit_transfer(None, None, "X:/", None),
+            ):
+                with self.assertRaisesRegex(ValueError, "disabled in this preview"):
+                    call()
+            job_path.assert_not_called()
+            local_path.assert_not_called()
+            tools.assert_not_called()

@@ -12,10 +12,13 @@ import tempfile
 from datetime import datetime
 from pathlib import Path
 
-from .batch_commit import Payload, _card_scope, commit_card
+from .batch_commit import Payload, _absent, _card_scope, commit_card
 from .browser import inspect_clip, reveal_clip, scan_card, thumbnail_bytes
 from .edition import card_write_enabled, require_card_write
-from .encode import PRESETS as VIDEO_PRESETS, encode_local, validate_input_color
+from .encode import (PRESETS as VIDEO_PRESETS, PROBE_PACKETS, encode_local, resolve_preset,
+                     validate_input_color)
+from .encode_options import (CUSTOM_BITRATES, CUSTOM_FRAME_RATES, CUSTOM_RESOLUTIONS,
+                             X264_PRESETS, custom_preset_id)
 from .paths import (app_data, artifact_version, checked_rel, limited, read_local_artifact,
                     real_root, tools, under, volume_id)
 
@@ -23,6 +26,7 @@ PRESETS = {
     key: f"{p.width} × {p.height} · {p.fps_num / 1001:.2f}p · {p.mbps} Mbps"
     for key, p in VIDEO_PRESETS.items()
 }
+PRESET_OPTIONS = {key: (p.height, p.fps_num, p.mbps) for key, p in VIDEO_PRESETS.items()}
 _PRESERVABLE_CF_GAPS = {"Media file absent", "No XML Material", "No DB record",
                         "Referenced thumbnail absent"}
 
@@ -118,7 +122,7 @@ def write_journal_dir(card_root):
 
 
 def commit_prepared(job_dir, receipt_sha256, card_root, expected_volume):
-    """Write the last locally verified job, with a new pre-write capture."""
+    """Legacy verified-replay interface; new GUI jobs use commit_transfer."""
     from .preview_manifest import verify_review
 
     require_card_write()
@@ -142,6 +146,197 @@ def commit_prepared(job_dir, receipt_sha256, card_root, expected_volume):
     result = commit_card(card_root, write_journal_dir(card_root), expected_volume=expected_volume,
                          layout=scan["layout"], clips=(clip,), payloads=payloads, before=before)
     return dict(result, snapshot=scan["snapshot"])
+
+
+def _transfer_stage(job, destination, temp_dir, card):
+    from .transfer import _stage_identity
+
+    if destination == "card":
+        stage = card.new_stage()
+    elif temp_dir:
+        folder = real_root(temp_dir)
+        if os.name == "nt":
+            import win32file
+            if win32file.GetDriveType(folder.anchor) != 3:
+                raise ValueError("Choose a temporary directory on a fixed local drive")
+        if card and (volume_id(folder) == card.mount or folder.is_relative_to(card.root)):
+            raise ValueError("Temporary files cannot use the selected card volume")
+        stage = real_root(tempfile.mkdtemp(prefix="xavc-media-", dir=folder))
+    else:
+        stage = job / "media"
+        stage.mkdir()
+    return stage, _stage_identity(stage)
+
+
+def prepare_transfer(input_file, preset_id, input_color, card_root=None, detailed=False, *,
+                     x264_preset="slow", destination="temp", temp_dir=None,
+                     min_mbps=None, max_mbps=None):
+    """Encode and certify media before reading either catalog or allocating a clip."""
+    if destination == "card":
+        require_card_write()
+
+    from .mux import build_candidate
+    from .preview_manifest import fingerprint
+    from .thumbnail import make_thumbnail, validate_thumbnail
+    from .transfer import CardTarget, MEDIA_NAMES, _durable_new, _stage_identity, claim_path
+
+    profile = resolve_preset(preset_id)
+    if any(value is not None and (type(value) is not int or value != profile.mbps)
+           for value in (min_mbps, max_mbps)):
+        raise ValueError("XAVC-S CBR requires equal average, minimum and maximum bitrates")
+    if x264_preset not in X264_PRESETS:
+        raise ValueError("Unsupported x264 preset")
+    if destination not in {"temp", "card"} or (destination == "card" and (not card_root or temp_dir)):
+        raise ValueError("Invalid encode destination")
+    if Path(input_file).suffix.casefold() == ".mxf":
+        raise ValueError("MXF is inventory-only")
+    validate_input_color(input_color)
+    jobs = _confirmed_local(card_root)
+    ff, probe = tools()
+    card = None
+    if card_root and card_write_enabled():
+        card = CardTarget.open(card_root)
+    # Initialization preflight checks names only, never reads or backs up a catalog.
+    if destination == "card":
+        from .catalog_stage import catalog_layout_paths
+        from .snapshot import ROOTS
+
+        roots = [root for root in ROOTS if under(card.storage, root).exists()]
+        if len(roots) != 1:
+            raise ValueError("Initialize the card in the camera first")
+        directories, files = catalog_layout_paths(roots[0])
+        for names, check in ((directories, Path.is_dir), (files, Path.is_file)):
+            for name in names:
+                if not check(under(card.storage, name)):
+                    raise ValueError(f"Initialize the card in the camera first: missing or invalid {name}")
+        claim = claim_path(write_journal_dir(card.root), card.mount)
+        if not _absent(claim):
+            raise ValueError(f"An earlier write to this card is unresolved: {claim}")
+    stamp = datetime.now().astimezone().replace(microsecond=0)
+    if card and (not 1900 <= stamp.year <= 2155
+                 or stamp.utcoffset().total_seconds() % 1800
+                 or not 0 <= int(stamp.timestamp()) + 2082844800 < (1 << 32)):
+        raise ValueError("Current timezone or date is not representable in the camera catalog")
+    job = Path(tempfile.mkdtemp(prefix="job-", dir=jobs))
+    issues, files = [], []
+    result = dict(job_dir=str(job), status="failed", issues=issues, files=files, writable=False,
+                  destination=destination, requested_input_color_assumption=input_color,
+                  encoding=dict(profile=preset_id, x264_preset=x264_preset,
+                                average_mbps=profile.mbps, min_mbps=profile.mbps, max_mbps=profile.mbps))
+    stage, identity = None, None
+    try:
+        stage, identity = _transfer_stage(job, destination, temp_dir, card)
+        direct = destination == "card"
+        result["asset_dir"] = str(stage)
+
+        def check_stage():
+            if direct:
+                card.check()
+            if _stage_identity(stage) != identity:
+                raise ValueError("Encode destination changed")
+
+        with tempfile.TemporaryDirectory(dir=stage, prefix=".encode-work-") as name:
+            work = Path(name)
+            check_stage()
+            encoded = encode_local(Path(input_file), work, preset_id, input_color, ff, probe,
+                                   x264_preset=x264_preset, guard_storage=check_stage,
+                                   workspace_on_card=direct)
+            result["resolved_input_color"] = encoded.source.color.report()
+            result["input_audio"] = encoded.audio.report(encoded.source.first_pts)
+            result["input_video_sample"] = dict(
+                field_mode=encoded.source.field_mode, frames_sampled=encoded.source.decoded_frames,
+                packet_limit=PROBE_PACKETS, deinterlace_format=encoded.source.deinterlace_format)
+            check_stage()
+            media = build_candidate(encoded.path, stage, preset_id, "C0000", stamp,
+                                    unallocated=True, bound_volume=direct)
+            thumbnail = stage / MEDIA_NAMES[2]
+            make_thumbnail(encoded.path, thumbnail, ff, bound_volume=direct)
+            expected = (media["mp4_fingerprint"], media["xml_fingerprint"],
+                        validate_thumbnail(thumbnail))
+            files.extend(str(stage / name) for name in MEDIA_NAMES)
+            versions = [artifact_version(stage / name) for name in MEDIA_NAMES]
+            signatures = []
+            for path, label in ((encoded.path, "base"), (Path(media["mp4"]), "candidate")):
+                check_stage()
+                digest = work / (label + ".framemd5")
+                _decode(ff, path, digest)
+                signatures.append(_frame_signature(digest))
+                if _pcm_signature(ff, path) != media["pcm_sha256"]:
+                    raise ValueError("Decoded PCM differs from the structurally verified payload")
+            if signatures[0] != signatures[1]:
+                raise ValueError("Decoded video differs from the intermediate")
+            check_stage()
+            assets = {name: fingerprint(stage, name, expected_version=version)
+                      for name, version in zip(MEDIA_NAMES, versions)}
+            if tuple(assets.values()) != expected:
+                raise ValueError("Encoded assets changed after validation")
+        media.update(decoder_video_frames=signatures[0][0], decoder_video_sha256=signatures[0][1],
+                     decoder_pcm_sha256=media["pcm_sha256"], thumbnail_fingerprint=expected[2])
+        result.update(status="media_candidate", media=media)
+        if card:
+            card.check()
+            raw = json.dumps(dict(schema=1, stage=str(stage), identity=identity,
+                                  destination=destination, root=str(card.root), volume=card.mount,
+                                  assets=assets, preset_id=preset_id, frames=media["frames"],
+                                  umid=media["umid"], created=media["creation_time"],
+                                  detailed=bool(detailed)), sort_keys=True).encode("utf-8")
+            receipt = job / "transfer.json"
+            _durable_new(receipt, raw)
+            result.update(status="transfer_ready", write_target=dict(root=str(card.root), volume=card.mount),
+                          offline_review=dict(path=str(receipt), sha256=hashlib.sha256(raw).hexdigest()))
+            files.append(str(receipt))
+        if not card and card_root:
+            issues.append("This edition only prepares media, without reading or changing the selected catalog.")
+    except (OSError, ValueError, RuntimeError, KeyError, TypeError, subprocess.SubprocessError) as exc:
+        result["status"] = "failed"
+        issues.append(str(exc)[:4000])
+        if stage is not None and identity is not None:
+            try:
+                check_stage()
+                stage.rmdir()  # An owned empty directory only; never delete partial media.
+                result.pop("asset_dir", None)
+            except (OSError, ValueError):
+                issues.append(f"Staging artifacts may remain at: {stage}")
+    finally:
+        report = job / "report.json"
+        files.append(str(report))
+        with report.open("x", encoding="utf-8") as stream:
+            json.dump(result, stream, ensure_ascii=False, indent=2)
+    return result
+
+
+def commit_transfer(job_dir, receipt_sha256, card_root, expected_volume, *, expected_catalogs=None):
+    from .catalog_stage import ClipSpec
+    from .transfer import CardTarget, MEDIA_NAMES, place_and_update
+
+    require_card_write()
+    job = real_root(job_dir)
+    if job.parent != _confirmed_local(card_root):
+        raise ValueError("Select a job prepared by this application")
+    raw = read_local_artifact(under(job, "transfer.json"), 64 << 10)
+    if hashlib.sha256(raw).hexdigest() != receipt_sha256:
+        raise ValueError("Transfer receipt changed")
+    receipt = json.loads(raw)
+    if not isinstance(receipt, dict) or type(receipt.get("detailed")) is not bool:
+        raise ValueError("Invalid transfer receipt: expected a boolean detailed flag")
+    detailed = receipt["detailed"]
+    card = CardTarget.open(card_root, expected_volume)
+    if (receipt["schema"] != 1 or receipt["root"] != str(card.root)
+            or tuple(receipt["volume"]) != card.mount or receipt["destination"] not in {"card", "temp"}):
+        raise ValueError("Card or transfer selection changed")
+    direct = receipt["destination"] == "card"
+    stage = real_root(receipt["stage"], bound_volume=direct)
+    if not direct and (volume_id(stage) == card.mount or stage.is_relative_to(card.root)):
+        raise ValueError("Temporary stage is on the target card")
+    assets = {name: (receipt["assets"][name]["size"], receipt["assets"][name]["sha256"])
+              for name in MEDIA_NAMES}
+    spec = ClipSpec(receipt["preset_id"], receipt["frames"], receipt["umid"],
+                    assets[MEDIA_NAMES[0]][0], assets[MEDIA_NAMES[2]][0],
+                    datetime.fromisoformat(receipt["created"]),
+                    datetime.now().astimezone().replace(microsecond=0))
+    return place_and_update(card, write_journal_dir(card.root), stage, receipt["identity"],
+                            assets, spec, direct=direct, detailed=detailed,
+                            expected_catalogs=expected_catalogs)
 
 
 def prepare_local(input_file, preset_id, input_color, card_root=None, detailed=False):
@@ -171,9 +366,9 @@ def prepare_local(input_file, preset_id, input_color, card_root=None, detailed=F
         encoded = encode_local(Path(input_file), job, preset_id, input_color, ff, probe)
         base = encoded.path
         result["resolved_input_color"] = encoded.source.color.report()
-        result["input_video_scan"] = {"field_mode": encoded.source.field_mode,
-                                      "decoded_frames": encoded.source.decoded_frames,
-                                      "deinterlace_format": encoded.source.deinterlace_format}
+        result["input_video_sample"] = dict(
+            field_mode=encoded.source.field_mode, frames_sampled=encoded.source.decoded_frames,
+            packet_limit=PROBE_PACKETS, deinterlace_format=encoded.source.deinterlace_format)
         result["input_audio"] = encoded.audio.report(encoded.source.first_pts)
         files.append(str(base))
         media = build_candidate(base, job, preset_id, clip, stamp)

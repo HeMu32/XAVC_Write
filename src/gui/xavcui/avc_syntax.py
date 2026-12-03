@@ -2,6 +2,8 @@
 
 from dataclasses import dataclass
 
+from .encode_options import custom_fields
+
 
 class AvcError(ValueError):
     pass
@@ -27,8 +29,10 @@ PRESETS = {
 
 
 def preset_fields(name):
-    require(name in PRESETS, f"Unknown AVC preset: {name}")
-    return PRESETS[name]
+    if name in PRESETS:
+        return PRESETS[name]
+    w, h, fps, mbps, level, gop = custom_fields(name)
+    return w, h, fps, level, mbps * 1_000_000, gop
 
 
 class Bits:

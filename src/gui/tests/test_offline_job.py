@@ -347,7 +347,8 @@ print(json.dumps(verify_review(job, sys.argv[3]), sort_keys=True))
                 report = backend.prepare_local(str(source), "hd25_5994", None)
             self.assertEqual(report["status"], "media_candidate", report["issues"])
             self.assertFalse(report["writable"])
-            self.assertEqual(report["input_video_scan"], {"field_mode": "tff", "decoded_frames": 5,
+            self.assertEqual(report["input_video_sample"], {"field_mode": "tff", "frames_sampled": 5,
+                                                          "packet_limit": 32,
                                                           "deinterlace_format": "yuv420p"})
             media = report["media"]
             self.assertEqual((media["frames"], media["decoder_video_frames"], media["audio_samples"]),

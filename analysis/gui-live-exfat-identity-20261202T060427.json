@@ -1,0 +1,312 @@
+{
+  "schema": 1,
+  "created_at": "2026-12-01T22:04:27.411986+00:00",
+  "observation": "read-only already-mounted exFAT, catalog attributes only",
+  "mount_changed_by_experiment": false,
+  "replacement_performed": false,
+  "disk_writing_tested": false,
+  "volumes": {
+    "F": {
+      "kind": "CFexpress Type A",
+      "volume_id": [
+        "\\\\?\\Volume{350aed83-0000-0000-0000-100000000000}\\",
+        1748337965
+      ],
+      "previous_snapshot": "snap_20261202T042131_8cf42e5b86",
+      "fresh_snapshot": "snap_20261202T060003_c1bf658fb0",
+      "logical_sector_bytes": 512,
+      "sectors_per_cluster": 256,
+      "allocation_unit_bytes": 131072,
+      "manifest_diffs_ignoring_atime": {
+        "_metadata_manifest.csv": {
+          "added": 0,
+          "removed": 0,
+          "changed": 0
+        },
+        "_skipped_media_manifest.csv": {
+          "added": 0,
+          "removed": 0,
+          "changed": 0
+        },
+        "_dir_state.csv": {
+          "added": 0,
+          "removed": 0,
+          "changed": 0
+        }
+      },
+      "catalogs": {
+        "M4ROOT/MEDIAPRO.XML": {
+          "previous_sha256": "b32f80fceff6ee9c2128c0c47c7e814e2d7462f300c6d0b8f45f6253fa6ff443",
+          "captured_sha256": "b32f80fceff6ee9c2128c0c47c7e814e2d7462f300c6d0b8f45f6253fa6ff443",
+          "post_probe_live_sha256": "b32f80fceff6ee9c2128c0c47c7e814e2d7462f300c6d0b8f45f6253fa6ff443",
+          "all_three_hashes_equal": true,
+          "observations": [
+            {
+              "python_path": {
+                "status": "ok",
+                "device": 1748337965,
+                "inode": 8914688
+              },
+              "legacy": {
+                "status": "ok",
+                "volume_serial": 1748337965,
+                "file_index": "0000000000880700"
+              },
+              "file_id_info": {
+                "status": "unavailable",
+                "winerror": 87
+              },
+              "bytes": 11321
+            },
+            {
+              "python_path": {
+                "status": "ok",
+                "device": 1748337965,
+                "inode": 8914688
+              },
+              "legacy": {
+                "status": "ok",
+                "volume_serial": 1748337965,
+                "file_index": "0000000000880700"
+              },
+              "file_id_info": {
+                "status": "unavailable",
+                "winerror": 87
+              },
+              "bytes": 11321
+            },
+            {
+              "python_path": {
+                "status": "ok",
+                "device": 1748337965,
+                "inode": 8914688
+              },
+              "legacy": {
+                "status": "ok",
+                "volume_serial": 1748337965,
+                "file_index": "0000000000880700"
+              },
+              "file_id_info": {
+                "status": "unavailable",
+                "winerror": 87
+              },
+              "bytes": 11321
+            }
+          ],
+          "repeat_handles_equal": true
+        },
+        "PRIVATE/DATABASE/DATABASE.BIN": {
+          "previous_sha256": "adec343338ae29ef3a6b48322fe0ac886ae53dc77c6e85f1e41d2b03448bc785",
+          "captured_sha256": "adec343338ae29ef3a6b48322fe0ac886ae53dc77c6e85f1e41d2b03448bc785",
+          "post_probe_live_sha256": "adec343338ae29ef3a6b48322fe0ac886ae53dc77c6e85f1e41d2b03448bc785",
+          "all_three_hashes_equal": true,
+          "observations": [
+            {
+              "python_path": {
+                "status": "ok",
+                "device": 1748337965,
+                "inode": 17432576
+              },
+              "legacy": {
+                "status": "ok",
+                "volume_serial": 1748337965,
+                "file_index": "00000000010a0000"
+              },
+              "file_id_info": {
+                "status": "unavailable",
+                "winerror": 87
+              },
+              "bytes": 9670656
+            },
+            {
+              "python_path": {
+                "status": "ok",
+                "device": 1748337965,
+                "inode": 17432576
+              },
+              "legacy": {
+                "status": "ok",
+                "volume_serial": 1748337965,
+                "file_index": "00000000010a0000"
+              },
+              "file_id_info": {
+                "status": "unavailable",
+                "winerror": 87
+              },
+              "bytes": 9670656
+            },
+            {
+              "python_path": {
+                "status": "ok",
+                "device": 1748337965,
+                "inode": 17432576
+              },
+              "legacy": {
+                "status": "ok",
+                "volume_serial": 1748337965,
+                "file_index": "00000000010a0000"
+              },
+              "file_id_info": {
+                "status": "unavailable",
+                "winerror": 87
+              },
+              "bytes": 9670656
+            }
+          ],
+          "repeat_handles_equal": true
+        }
+      }
+    },
+    "G": {
+      "kind": "SD",
+      "volume_id": [
+        "\\\\?\\Volume{cc2d138a-0000-0000-0000-000100000000}\\",
+        1616145859
+      ],
+      "previous_snapshot": "snap_20261202T042132_936bb792a8",
+      "fresh_snapshot": "snap_20261202T060004_1e0bcd9f64",
+      "logical_sector_bytes": 512,
+      "sectors_per_cluster": 256,
+      "allocation_unit_bytes": 131072,
+      "manifest_diffs_ignoring_atime": {
+        "_metadata_manifest.csv": {
+          "added": 0,
+          "removed": 0,
+          "changed": 0
+        },
+        "_skipped_media_manifest.csv": {
+          "added": 0,
+          "removed": 0,
+          "changed": 0
+        },
+        "_dir_state.csv": {
+          "added": 0,
+          "removed": 0,
+          "changed": 0
+        }
+      },
+      "catalogs": {
+        "PRIVATE/M4ROOT/MEDIAPRO.XML": {
+          "previous_sha256": "ebd85db5393f01b84390009bdb036c68bfa8d86c9b8457a0794f8630ed2fa63c",
+          "captured_sha256": "ebd85db5393f01b84390009bdb036c68bfa8d86c9b8457a0794f8630ed2fa63c",
+          "post_probe_live_sha256": "ebd85db5393f01b84390009bdb036c68bfa8d86c9b8457a0794f8630ed2fa63c",
+          "all_three_hashes_equal": true,
+          "observations": [
+            {
+              "python_path": {
+                "status": "ok",
+                "device": 1616145859,
+                "inode": 8389088
+              },
+              "legacy": {
+                "status": "ok",
+                "volume_serial": 1616145859,
+                "file_index": "00000000008001e0"
+              },
+              "file_id_info": {
+                "status": "unavailable",
+                "winerror": 87
+              },
+              "bytes": 22528
+            },
+            {
+              "python_path": {
+                "status": "ok",
+                "device": 1616145859,
+                "inode": 8389088
+              },
+              "legacy": {
+                "status": "ok",
+                "volume_serial": 1616145859,
+                "file_index": "00000000008001e0"
+              },
+              "file_id_info": {
+                "status": "unavailable",
+                "winerror": 87
+              },
+              "bytes": 22528
+            },
+            {
+              "python_path": {
+                "status": "ok",
+                "device": 1616145859,
+                "inode": 8389088
+              },
+              "legacy": {
+                "status": "ok",
+                "volume_serial": 1616145859,
+                "file_index": "00000000008001e0"
+              },
+              "file_id_info": {
+                "status": "unavailable",
+                "winerror": 87
+              },
+              "bytes": 22528
+            }
+          ],
+          "repeat_handles_equal": true
+        },
+        "PRIVATE/DATABASE/DATABASE.BIN": {
+          "previous_sha256": "70dd01c37a957a4c144f2cd77a446751d3cde930a342939db6f1d7edc6f2f680",
+          "captured_sha256": "70dd01c37a957a4c144f2cd77a446751d3cde930a342939db6f1d7edc6f2f680",
+          "post_probe_live_sha256": "70dd01c37a957a4c144f2cd77a446751d3cde930a342939db6f1d7edc6f2f680",
+          "all_three_hashes_equal": true,
+          "observations": [
+            {
+              "python_path": {
+                "status": "ok",
+                "device": 1616145859,
+                "inode": 8257536
+              },
+              "legacy": {
+                "status": "ok",
+                "volume_serial": 1616145859,
+                "file_index": "00000000007e0000"
+              },
+              "file_id_info": {
+                "status": "unavailable",
+                "winerror": 87
+              },
+              "bytes": 9670656
+            },
+            {
+              "python_path": {
+                "status": "ok",
+                "device": 1616145859,
+                "inode": 8257536
+              },
+              "legacy": {
+                "status": "ok",
+                "volume_serial": 1616145859,
+                "file_index": "00000000007e0000"
+              },
+              "file_id_info": {
+                "status": "unavailable",
+                "winerror": 87
+              },
+              "bytes": 9670656
+            },
+            {
+              "python_path": {
+                "status": "ok",
+                "device": 1616145859,
+                "inode": 8257536
+              },
+              "legacy": {
+                "status": "ok",
+                "volume_serial": 1616145859,
+                "file_index": "00000000007e0000"
+              },
+              "file_id_info": {
+                "status": "unavailable",
+                "winerror": 87
+              },
+              "bytes": 9670656
+            }
+          ],
+          "repeat_handles_equal": true
+        }
+      }
+    }
+  }
+}

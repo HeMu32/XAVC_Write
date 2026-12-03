@@ -1,8 +1,15 @@
 # Sony XAVC-S 写卡研究
 
-当前状态：2026-12-02。独立 [GUI](src/gui/README.md) 可向已初始化的
+当前状态：2026-12-03。独立 [GUI](src/gui/README.md) 可向已初始化的
 SD 和 CFexpress Type A 卡追加 XAVC-S MP4。用户已在 ILCE-7M4 上确认
-本轮 SD 与 CFexpress 测试片段可回放；具体范围见[验证记录](docs/gui-writer-verification.md#2026-12-02-gui-append-and-physical-media-trial)。
+[上一版流程](docs/gui-writer-verification.md#2026-12-02-gui-append-and-physical-media-trial)的双卡测试片段可回放。
+[重构版](docs/gui-camera-playback-handoff.md)在两类实卡上分别走通卡上直接编码和本地暂存，
+用户在 ILCE-7M4 上报告本轮播放与音频正常；该批样本不是由 `r28` 冻结版写入。
+`r30` 冻结版另行写入两张实体卡；用户确认 SD `C0016`、CFexpress Type A `C0013`
+均在 ILCE-7M4 上[正常识别和回放](docs/gui-r30-camera-playback-handoff.md)。
+当前 [`r36` 免安装工程包](docs/gui-writer-verification.md#r36-encode-workspace-diagnostics)
+区分目标卡与本地编码空间不足，并保留已退出的编码工具的错误；
+同内容压缩版约 59.35 MB，仍不是公开发行版。
 ILCE-7RM5 尚未验证；更老的 BIONZ X 和更新的 BIONZ XR2 未测试。
 下面的 11 月研究、工具和复现手册针对旧 SD 流程。
 
