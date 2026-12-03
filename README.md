@@ -10,6 +10,20 @@ SD 和 CFexpress Type A 卡追加 XAVC-S MP4。用户已在 ILCE-7M4 上确认
 当前 [`r36` 免安装工程包](docs/gui-writer-verification.md#r36-encode-workspace-diagnostics)
 区分目标卡与本地编码空间不足，并保留已退出的编码工具的错误；
 同内容压缩版约 59.35 MB，仍不是公开发行版。
+[`r42` 紧凑运行包](docs/gui-r42-compact-packaging-handoff.md)把程序本体
+改成单文件 EXE，解包后 45,825,914 B（43.71 MiB），低于 50 MiB 目标；
+对应源码另放一个 ZIP。它保留完整 Qt、软件 OpenGL 回退和媒体工具，
+已通过 272 项源码测试及本机启动、媒体成功/失败、离屏自检，但尚未
+重新做实机、干净 Windows 或跨屏验收。
+[`r57` 紧凑 onedir](docs/gui-r53-compact-onedir-handoff.md)以 r36 为基准，
+保留解压一次后直接运行、不会在启动时复制完整目录的布局；运行
+`_internal` 为 43,785,947 B，完整运行 ZIP 解包总量为 47,972,198 B，
+两者都低于 50,000,000 B 的磁盘目标。随包源码改为独立 ZIP，解包为
+16,482,269 B，并与运行 ZIP 配对交付。持久构建输入放在仓库根目录的 `build-inputs/`，
+不再依赖会被清理的 `output/`。它保留 Qt 软件 OpenGL、离屏平台、JPEG 和
+FFmpeg/ffprobe，通过 279 项源码测试及四个冻结程序自检。较早一次同机
+GUI 采样工作集约 78 MB，不能把该数值和 50 MB 磁盘预算混为一谈；
+尚未重做实机、干净 Windows 或跨屏验收。
 ILCE-7RM5 尚未验证；更老的 BIONZ X 和更新的 BIONZ XR2 未测试。
 下面的 11 月研究、工具和复现手册针对旧 SD 流程。
 

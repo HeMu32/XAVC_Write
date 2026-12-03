@@ -100,6 +100,55 @@ class PackagingNoticesTests(unittest.TestCase):
             self.assertEqual(bundle.native_input_evidence(root, rows, root, {}, {"ffmpeg.exe": digest}),
                              {rows[0]["path"]: {"kind": "media-kit", "sha256": digest}})
 
+    def test_packed_native_evidence_binds_packed_and_original_hashes(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            source = root/"source.dll"
+            source.write_bytes(b"original input")
+            original = bundle.sha256(source)
+            rows = [{"path": "_internal/source.dll", "sha256": "p"*64}]
+            packed = {"_internal/source.dll": {
+                "original_sha256": original,
+                "packed_sha256": "p"*64,
+            }}
+            evidence = bundle.native_input_evidence(
+                root, rows, root, {}, {}, packed)
+            self.assertEqual(evidence["_internal/source.dll"]["kind"], "python-build-tree")
+            with self.assertRaisesRegex(ValueError, "Packed native hash differs"):
+                bundle.native_input_evidence(
+                    root, rows, root, {}, {}, {"_internal/source.dll": {
+                        "original_sha256": original, "packed_sha256": "0"*64}})
+
+    def test_archive_native_input_evidence_uses_the_same_wheel_and_media_binding(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            site, python = root/"site", root/"python"
+            site.mkdir()
+            python.mkdir()
+            item = PackagePath("native.pyd")
+            content = b"wheel member"
+            data_hash = hashlib.sha256(content).digest()
+            item.hash = SimpleNamespace(
+                mode="sha256",
+                value=base64.urlsafe_b64encode(data_hash).decode().rstrip("="),
+            )
+            item.size = len(content)
+            (site/item).write_bytes(content)
+            dist = SimpleNamespace(version="1", files=[item], locate_file=lambda path: site/path)
+            rows = {
+                "PIL/native.pyd": {"sha256": data_hash.hex()},
+                "media-tools/ffmpeg.exe": {"sha256": "1"*64},
+            }
+            with patch.object(bundle.metadata, "distribution", return_value=dist):
+                evidence = bundle.archive_native_input_evidence(
+                    rows, python, {"demo": "1"}, {"ffmpeg.exe": "1"*64})
+                self.assertEqual(evidence["media-tools/ffmpeg.exe"],
+                                 {"kind": "media-kit", "sha256": "1"*64})
+                self.assertEqual(evidence["PIL/native.pyd"]["kind"], "installed-wheel-record")
+                with self.assertRaisesRegex(ValueError, "pinned media kit"):
+                    bundle.archive_native_input_evidence(
+                        rows, python, {"demo": "1"}, {"ffmpeg.exe": "0"*64})
+
 
 if __name__ == "__main__":
     unittest.main()

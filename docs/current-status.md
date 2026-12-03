@@ -46,6 +46,7 @@ SD 和 CFexpress Type A 的实机回放反馈，见[短片双卡验证](gui-writ
 随后在两个虚拟 exFAT 分区通过，并完成各自只读重挂核对；不是实体卡或干净 Windows 验收。
 2026-12-03 的 [`r33` 工程 ZIP](gui-writer-verification.md#r33-desktop-qt-packaging-trim)
 仅精简打包依赖与调整压缩，约 61.0 MB；保留 Qt 桌面与图形回退、媒体工具和随包源码。
+这是 r33 当时的布局，后续 r57 已改为运行 ZIP 与独立源码 ZIP 配对交付。
 257 项源码测试和本机冻结版验收通过。
 同一 ZIP 也通过了[已配置 Win10 来宾的标准用户双路径写入与只读重挂](gui-writer-verification.md#r33-signed-in-configured-guest-dual-route-writes)；
 未重做实体卡测试，不等同于干净 Windows 验收。
@@ -65,6 +66,26 @@ SD 和 CFexpress Type A 的实机回放反馈，见[短片双卡验证](gui-writ
 [`r34` 工程 ZIP](gui-writer-verification.md#r34-local-native-input-provenance-guard)
 增加 67 个原生文件的本地构建输入核对，60.99 MB；应用源码和原生依赖未变。
 261 项源码测试及本机冻结版验收通过，不等同于公开发行许可或重新实测。
+[`r42` 紧凑运行包](gui-r42-compact-packaging-handoff.md)改用单文件 EXE，
+运行时 ZIP 45,138,723 B，解包 45,825,914 B（43.71 MiB），低于 50 MiB 目标；
+完整 Qt、`opengl32sw.dll` 软件渲染回退和固定 FFmpeg/ffprobe 均在 EXE 内。
+对应源码单独为 15,699,576 B ZIP，不混入运行时体积。272 项源码测试、
+writer edition、媒体成功/失败及离屏 Qt 自检通过。
+这是本机打包与软件证据；r42 尚未重做实体卡回放、干净 Windows、跨屏或图形自动回退验收。
+[`r57` 紧凑 onedir](gui-r53-compact-onedir-handoff.md)随后以 r36 为基准
+保留直接运行的目录结构，删除未用 OpenSSL/Qt 载荷，并只对固定白名单执行
+UPX 5.3.1 压缩。`r57` 延续该布局，但把完整源码从运行 ZIP 移到独立
+源码 ZIP：运行包为 32,166,903 B，运行 ZIP 完整解包 47,972,198 B，
+`_internal` 为 43,785,947 B；源码 ZIP 为 15,706,925 B、解包 16,482,269 B。
+运行 ZIP 因此满足用户要求的 50,000,000 B 解包门槛，且不牺牲 UI、Qt 平台插件、
+JPEG、软件 OpenGL 或 FFmpeg/ffprobe。持久输入已移到仓库根目录的 `build-inputs/`，
+并由 `tools/prepare_gui_build_inputs.py`、`tools/run_media_build.ps1`
+与 `tools/build_gui_portable.py` 复用。最终 ZIP 独立解包后的 writer edition、媒体成功、
+媒体失败和离屏媒体自检通过，源码全量回归 279 项和打包专项 33 项通过。
+较早一次同机 GUI 启动采样工作集约 78 MB、私有提交约 66 MB；这是磁盘
+解包体积之外的另一项观测，不是 r57 冻结程序的新测量，也不等于 100 MB、
+峰值或跨机器保证。
+r57 尚未重做实体卡回放、干净 Windows、跨屏或图形自动回退验收。
 [从 `r34` 随包源码离线复建](gui-writer-verification.md#r34-offline-rebuild-from-the-archived-source)
 已在本机新建构建环境通过。冻结代码、标准库文件和原生依赖匹配，ZIP 总哈希不同；
 尚不是独立主机复建或干净 Windows 验收。

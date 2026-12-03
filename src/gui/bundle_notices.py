@@ -154,7 +154,8 @@ def _pe_text_sha256(path):
         return hashlib.sha256(sections[0].get_data()).hexdigest()
 
 
-def native_input_evidence(frozen, binaries, python_root, locked, media_hashes):
+def native_input_evidence(frozen, binaries, python_root, locked, media_hashes,
+                          packed=None):
     """Bind native output bytes to local inputs, without claiming publisher provenance."""
     recorded = defaultdict(list)
     for name, version in sorted(locked.items()):
@@ -180,8 +181,17 @@ def native_input_evidence(frozen, binaries, python_root, locked, media_hashes):
         return matches
 
     known = {}
+    packed = packed or {}
     for row in binaries:
         rel, digest = row["path"], row["sha256"]
+        packed_record = packed.get(rel)
+        if packed_record is not None:
+            if packed_record.get("packed_sha256") != digest:
+                raise ValueError(f"Packed native hash differs from frozen bytes: {rel}")
+            packed_hash = packed_record.get("original_sha256")
+            if not isinstance(packed_hash, str) or not packed_hash:
+                raise ValueError(f"Packed native original hash is missing: {rel}")
+            digest = packed_hash
         path = PurePosixPath(rel)
         if rel == "XAVCWriter.exe":
             dist = metadata.distribution("pyinstaller")
@@ -208,6 +218,54 @@ def native_input_evidence(frozen, binaries, python_root, locked, media_hashes):
             if not sources:
                 raise ValueError(f"No matching native build input: {rel}")
             known[rel] = {"kind": "python-build-tree", "sha256": digest, "members": sources}
+    return known
+
+
+def archive_native_input_evidence(binaries, python_root, locked, media_hashes):
+    """Bind onefile-extracted natives to the same local inputs as onedir."""
+    recorded = defaultdict(list)
+    for name, version in sorted(locked.items()):
+        dist = metadata.distribution(name)
+        if dist.version != version:
+            raise ValueError(f"Native binary input version differs from lock: {name}")
+        for item in dist.files or ():
+            checksum = item.hash
+            if (item.suffix.lower() not in NATIVE_SUFFIXES or item.is_absolute()
+                    or any(part in {"", ".", ".."} or ":" in part or "\\" in part for part in item.parts)
+                    or checksum is None or checksum.mode != "sha256"):
+                continue
+            recorded[item.name.casefold(), checksum.value].append((name, version, item, dist))
+
+    def wheel_sources(filename, digest):
+        key = base64.urlsafe_b64encode(bytes.fromhex(digest)).decode("ascii").rstrip("=")
+        matches = []
+        for name, version, item, dist in recorded[filename.casefold(), key]:
+            path = dist.locate_file(item)
+            if not path.is_file() or path.stat().st_size != item.size or sha256(path) != digest:
+                raise ValueError(f"Installed native file differs from its RECORD: {name}/{item}")
+            matches.append({"package": name, "version": version,
+                            "member": item.as_posix(), "sha256": digest})
+        return matches
+
+    known = {}
+    for rel, row in sorted(binaries.items()):
+        digest = row["sha256"]
+        path = PurePosixPath(rel)
+        if path.parts and path.parts[0] == "media-tools":
+            if media_hashes.get(path.name) != digest:
+                raise ValueError(f"Native file does not match the pinned media kit: {rel}")
+            known[rel] = {"kind": "media-kit", "sha256": digest}
+            continue
+        sources = wheel_sources(path.name, digest)
+        if sources:
+            known[rel] = {"kind": "installed-wheel-record", "sources": sources}
+            continue
+        candidates = [candidate.relative_to(python_root).as_posix()
+                      for candidate in (python_root/path.name, python_root/"DLLs"/path.name)
+                      if candidate.is_file() and sha256(candidate) == digest]
+        if not candidates:
+            raise ValueError(f"No matching native build input: {rel}")
+        known[rel] = {"kind": "python-build-tree", "sha256": digest, "members": candidates}
     return known
 
 

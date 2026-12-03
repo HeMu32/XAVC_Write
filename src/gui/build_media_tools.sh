@@ -26,6 +26,8 @@ mkdir prefix kit
 [[ ! -e x264/.git && ! -e ffmpeg-8.0.3/.git ]]
 prefix="$(cygpath -am "$work/prefix")"
 jobs=6
+windres=$(command -v windres)
+[[ -n $windres ]]
 (
     cd x264
     ./configure --prefix="$prefix" --host=x86_64-w64-mingw32 \
@@ -38,6 +40,7 @@ export XAVC_X264_PREFIX="$prefix"
 (
     cd ffmpeg-8.0.3
     ./configure --arch=x86_64 --target-os=mingw32 --cc=gcc --ar=ar \
+        --windres="$windres" \
         --disable-autodetect --disable-doc --disable-debug --disable-asm \
         --enable-static --disable-shared --disable-network --disable-ffplay \
         --disable-everything --enable-gpl --enable-libx264 \
@@ -51,7 +54,10 @@ export XAVC_X264_PREFIX="$prefix"
         --enable-filter=setpts,asetpts,setparams,bwdif,scale,pad,fps,colorspace,format,setsar,aresample,aformat,apad,atrim,anullsrc,trim,null,anull,join,select,extractplanes,sine,testsrc2,color,drawbox,tinterlace,concat,sidedata \
         --pkg-config="$XAVC_RECIPE_DIR/x264-pkg-config.sh" \
         --extra-ldflags=-static
-    make -j"$jobs" RESPONSE_FILES=no ffmpeg.exe ffprobe.exe
+    # MinGW 2.37 windres fails through its normal popen path on this host.
+    # Override only the recipe invocation; leave the extracted archives untouched.
+    make -j"$jobs" RESPONSE_FILES=no WINDRES="$windres --use-temp-file" \
+        ffmpeg.exe ffprobe.exe
     cp ffmpeg.exe ffprobe.exe ../kit/
 )
 {

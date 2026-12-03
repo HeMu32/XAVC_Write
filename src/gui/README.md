@@ -94,7 +94,38 @@ the development host and its console provider, not clean-Windows evidence.
 
 ## Packaging boundary
 
-`build_portable.py` creates portable engineering ZIPs, not public releases.
+`build_portable.py --compact` creates a onefile runtime ZIP plus a separate
+corresponding-source ZIP. The runtime ZIP contains `XAVCWriter.exe`,
+`BUILD-MANIFEST.json`, the edition notice and license texts. The EXE embeds
+the full Qt runtime, including the Windows software OpenGL fallback, and the
+validated FFmpeg/ffprobe kit when supplied. Keeping source and runtime as
+separate archives reduces the extracted runtime below the 50 MiB engineering
+budget; the source archive is still required for the exact build.
+
+`build_portable.py --compact-onedir` is the r36-style alternative. It keeps
+the onedir layout and runs directly after a one-time extraction, so it does not
+recreate the whole runtime in a temporary directory at launch. The builder
+removes only reviewed unused OpenSSL/Qt payloads and applies a pinned UPX 5.3.1
+allowlist; Qt platform plugins, software OpenGL, JPEG, FFmpeg and ffprobe stay
+unpacked. It writes corresponding source to a separate ZIP, so the runtime ZIP
+contains only the executable, manifest and notices. The r57 handoff records
+43,785,947 B for `_internal` and 47,972,198 B for the complete runtime ZIP's
+unpacked members. That total, rather than `_internal` alone, is the 50,000,000 B
+gate. Size is disk usage, not working-set or private-commit memory.
+
+The pinned build inputs are kept under the repository's `build-inputs/` tree,
+outside the disposable `output/` tree. `tools/prepare_gui_build_inputs.py`
+downloads and verifies the PyQt5 source archive, FFmpeg/x264 source archives,
+UPX executable and existing media kit; with `--prepare-env` it also creates a
+hash-locked Python 3.11.13 environment and verifies the current ZIP hashes.
+`tools/run_media_build.ps1` compiles and seals the media kit into a new output
+path; `-ReplacePersistent -Confirm` is the explicit publication step for the
+persistent kit. Do not treat a cached wheel, an arbitrary FFmpeg install, or the
+developer `test311` environment as equivalent inputs. See
+`docs/gui-r53-compact-onedir-handoff.md` and `build-inputs/README.md` for exact
+paths and hashes.
+
+Both ZIPs are portable engineering artifacts, not public releases.
 Physical card writes are disabled by default. Use `--media-kit ... --enable-card-writing`
 for a writer edition; a media-free `--preview-no-media-tools` build cannot
 enable writing. The builder compiles the selected capability into the
@@ -110,13 +141,44 @@ nonfree components and `--disable-shared`. The kit also requires
 `ffmpeg_source`, `libx264_source`, `build_recipe`, `compiler`, and `review`.
 The developer's shared FFmpeg directory is not a release kit.
 
+The compact build uses a generated PyInstaller spec so UCRT/API-set DLLs are
+filtered during `Analysis()` rather than patched into an already linked EXE.
+Its post-build gate requires `qwindows.dll`, `opengl32sw.dll`, the validated
+media kit and the exact corresponding-source inventory. It records the
+uncompressed runtime size with the manifest included and fails when the
+result exceeds `--max-runtime-bytes` (50 MiB by default). UPX is not used:
+the earlier trial produced reproducible crashes in media self-tests.
+
+The compact onedir profile keeps the direct-launch layout and uses UPX only for
+the reviewed native allowlist. It requires the pinned `--upx`, a new
+`--source-output`, and fails when either `_internal` or the complete runtime ZIP's
+unpacked total exceeds `--max-onedir-bytes` (50,000,000 B by default). The
+complete source ZIP remains a paired delivery artifact but is not a member of the
+runtime ZIP. The four post-UPX self-tests cover writer edition, media success,
+media failure and offscreen media. See
+`docs/gui-r53-compact-onedir-handoff.md` for the exact r57 build command,
+hashes, excluded files and unverified boundaries.
+
+Example from the repository root:
+
+Use `tools/build_gui_portable.py` after preparing `build-inputs/` with
+`tools/prepare_gui_build_inputs.py`; the wrapper verifies the final runtime ZIP
+member count and unpacked size. The exact current command and input hashes are in
+`docs/gui-r53-compact-onedir-handoff.md`.
+
+For the compact onedir profile, add `--compact-onedir`, the pinned
+`--upx 'build-inputs/tools/upx-5.3.1-win64/upx.exe'` argument, and a
+retained candidate path such as
+`--retain-onedir-candidate 'output/r57-compact-onedir/candidate/XAVCWriter'`.
+The complete current command is in the handoff above.
+
 The builder copies the selected project files to a private snapshot before
-freezing and includes those same files under `source/gui`. It packages
-the source archives from the validated snapshot and reopens the ZIP to
-compare the exact source inventory, lengths and SHA-256 hashes. The
-builder also compares the frozen application code objects to the staged
-source. The transaction laboratory is included as source only, not in
-the executable.
+freezing. For compact-onedir it writes those files under `source/gui` in the
+separate source ZIP, reopens both archives, and compares the exact source
+inventory, lengths and SHA-256 hashes. The runtime manifest still records that
+inventory even though the runtime ZIP does not contain it. The builder also
+compares the frozen application code objects to the staged source. The transaction
+laboratory is included as source only, not in the executable.
 
 The static media recipe builds pinned FFmpeg 8.0.3 and x264
 `b35605ace3ddf7c1a5d67a2eb553f034aef41d55` from the two archives in

@@ -29,3 +29,31 @@ path中有mingw, 偶尔你可能会需要做精确操作或者比对. 避免用p
 ffmpeg的二进制 (dlls) 已经在系统path. 
 
 你运行在一个管理员权限的账户上, 被允许使用管理员身份执行应用程序; 被允许下载所需的工具, MCP, 插件; 被允许逆向分析相机固件和以上提到的应用程序.
+
+## 打包为紧凑发行包
+
+当前打包方式、固定输入、已知边界和完整命令以
+[`docs/gui-r53-compact-onedir-handoff.md`](docs/gui-r53-compact-onedir-handoff.md)
+为准。该文件名保留历史编号，但正文描述当前的 r57 紧凑 onedir 流程；
+若正文与脚本冲突，先核对 `tools/build_gui_portable.py`、
+`build-inputs/input-manifest.json` 和实际产物，再同步修正文档。
+
+- 可复用打包入口是 `tools/build_gui_portable.py`。首次恢复或核对输入先运行
+  `tools/prepare_gui_build_inputs.py`；需要重编媒体工具时使用
+  `tools/run_media_build.ps1`。不要绕过这些入口临时拼装 FFmpeg、UPX 或 wheel。
+- PyQt5 上游源码、FFmpeg/x264 源码、固定 UPX、锁定 Python 环境和媒体 kit
+  均放在 `build-inputs/`。它是持久构建输入，不得随着 `output/` 清理而删除；
+  `output/` 只放可重新生成的构建结果和验证证据。
+- 构建必须使用 `build-inputs/env/Scripts/python.exe`（Python 3.11.13 且按锁文件
+  安装依赖）。环境 `test311` 只能作为准备脚本的启动器；它的版本即使接近锁文件，
+  也不能代替经过 `requirements-windows.lock` 校验的构建环境。
+- 50 MB 门槛按**完整运行 ZIP 所有成员解包后的总字节数**计算，不能只看
+  `_internal`。运行 ZIP 与独立源码 ZIP 必须配对交付；运行 ZIP 不包含
+  `source/`，但 manifest 必须记录完整源码清单和哈希。
+- 精简不得删除或破坏 UI、Qt 平台插件、软件 OpenGL 回退、JPEG、
+  FFmpeg/ffprobe 或写卡功能。任何排除项都必须有明确代码路径依据，并重新通过
+  打包专项测试和四个冻结自检：writer edition、媒体成功、媒体失败、离屏媒体。
+- 默认构建命令为
+  `& build-inputs\env\Scripts\python.exe -B tools\build_gui_portable.py --revision <新编号>`。
+  使用新的 revision 和新的输出目录，不覆盖既有产物；具体输入哈希、验证结果及
+  未证明边界见上述打包指引。

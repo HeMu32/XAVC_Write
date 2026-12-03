@@ -1,0 +1,5 @@
+# Large, reproducible build inputs stay local; the manifest and README are tracked.
+*
+!.gitignore
+!README.md
+!input-manifest.json

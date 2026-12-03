@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "environment": {
+    "python": "3.11.13",
+    "dependency_lock": "src/gui/requirements-windows.lock",
+    "dependency_install": "uv pip sync --require-hashes --only-binary :all:"
+  },
+  "sources": [
+    {
+      "name": "PyQt5-5.15.11.tar.gz",
+      "url": "https://files.pythonhosted.org/packages/source/P/PyQt5/PyQt5-5.15.11.tar.gz",
+      "path": "build-inputs/sources/PyQt5-5.15.11.tar.gz",
+      "bytes": 3216775,
+      "sha256": "fda45743ebb4a27b4b1a51c6d8ef455c4c1b5d610c90d2934c7802b5c1557c52"
+    },
+    {
+      "name": "ffmpeg-8.0.3.tar.xz",
+      "url": "https://ffmpeg.org/releases/ffmpeg-8.0.3.tar.xz",
+      "path": "build-inputs/sources/ffmpeg-8.0.3.tar.xz",
+      "bytes": 11407656,
+      "sha256": "6136812ea6d4e68bdba27e33c2a94382711cdf4f8602ffef056ff792bd6f9818"
+    },
+    {
+      "name": "x264-b35605ac.tar.xz",
+      "commit": "b35605ace3ddf7c1a5d67a2eb553f034aef41d55",
+      "url": "https://codeload.github.com/mirror/x264/tar.gz/b35605ace3ddf7c1a5d67a2eb553f034aef41d55",
+      "path": "build-inputs/sources/x264-b35605ac.tar.xz",
+      "bytes": 750656,
+      "sha256": "1d97faaff11402671cc05941417b7ef2ffeb902b7b55f4bb0a83cb1a267125eb",
+      "recompression": "tar --sort=name --format=pax --mtime=@1744078808 --owner=0 --group=0 --numeric-owner; xz -6 -T0"
+    }
+  ],
+  "tools": [
+    {
+      "name": "UPX",
+      "version": "5.3.1",
+      "url": "https://github.com/upx/upx/releases/download/v5.3.1/upx-5.3.1-win64.zip",
+      "path": "build-inputs/tools/upx-5.3.1-win64/upx.exe",
+      "bytes": 644608,
+      "sha256": "ec61b675940c2dae13d1fbff06dfce064f189ec046eb80a2319812f0a13956cb"
+    }
+  ],
+  "media_kit": {
+    "path": "build-inputs/media-kit-bundle/kit",
+    "source_archives": [
+      "build-inputs/media-kit-bundle/ffmpeg-8.0.3.tar.xz",
+      "build-inputs/media-kit-bundle/x264-b35605ac.tar.xz"
+    ],
+    "build_entry": "tools/run_media_build.ps1",
+    "validated_work_tree": "build-inputs/media-build-final",
+    "build_recipe_sha256": "67e14aaf5ecf3eee5ef7a3a23c599e35f82a20e1c3610b63dac7e733a8835450",
+    "compiler": "MinGW-w64 GCC 11.2.0",
+    "tools": {
+      "ffmpeg.exe": "466958cf58a89f15d5566b99185705f556fef3018dc420b979e58b5111907689",
+      "ffprobe.exe": "69e643aa5101f23c38c7d0fb310afd3abafa8eeec621d4411cd654ff4b641bfd"
+    },
+    "tool_bytes": {
+      "ffmpeg.exe": 8509952,
+      "ffprobe.exe": 8305152
+    },
+    "manifest_sha256": "4419aa14a06f918ec8a59bd4e6b0b28543f0d3b7f19836b35ff954464de9536c",
+    "licenses_sha256": "43cbc6bce47d3a0c568ce3e649551bead6dc96315bc1f4a832a1b300ccdccbe3",
+    "reproducibility": "Hash-identical only within this pinned source/compiler/toolchain recipe; fresh rebuilds are validated by manifest and source hashes, not by asserting a byte-identical executable."
+  },
+  "verified_output": {
+    "revision": "r57j",
+    "runtime_zip": "output/r57j-compact-onedir/XAVC-S-Writer-win64-r57j-compact-onedir.zip",
+    "runtime_bytes": 32166903,
+    "runtime_sha256": "f8b2b26f1b35b38d0b164fd1fd4838d4c22be9f7ca602e19a05b529371816bdc",
+    "source_zip": "output/r57j-compact-onedir/XAVC-S-Writer-win64-r57j-source.zip",
+    "source_bytes": 15706925,
+    "source_sha256": "067b3a5956a703905ce91e0ebfbc35ed70e31c137f3ccc373dd8d0d31257994f",
+    "internal_bytes": 43785947,
+    "internal_file_count": 54,
+    "candidate_runtime_bytes": 47644160,
+    "candidate_runtime_file_count": 57,
+    "candidate_source_bytes": 16482269,
+    "candidate_non_internal_bytes": 3858213,
+    "runtime_zip_uncompressed_bytes": 47972198,
+    "runtime_zip_member_count": 82,
+    "size_limit": 50000000,
+    "size_margin": 2027802,
+    "runtime_contains_source": false,
+    "self_tests": {
+      "writer-edition": 0,
+      "media": 0,
+      "media-errors": 0,
+      "media-offscreen": 0
+    }
+  }
+}
